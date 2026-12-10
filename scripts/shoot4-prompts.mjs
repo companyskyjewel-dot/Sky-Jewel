@@ -1,0 +1,68 @@
+// Gemini prompts for the fourth shoot (Sky Diamond Monday shoot): 5 navy scenes per piece.
+// Same recipe as shoot2/3 (pair / necklace scenes live in localStorage.sjcP); this file adds the
+// 51 new descriptions and a single-bracelet scene set (from the bangles-v2 recipe).
+// usage: node scripts/shoot4-prompts.mjs   -> JSON {D, S} to merge into localStorage.sjcP
+export const D = {
+  "classic-tennis-bracelet-white": ["bracelet", "a white gold tennis bracelet: one continuous line of large round brilliant diamonds, each in four claws, with a hidden box clasp", "white gold"],
+  "rainbow-emerald-cut-bracelet": ["bracelet", "a yellow gold line bracelet of emerald-cut (rectangular step-cut) sapphires running through a rainbow (yellow, green, teal, blue, violet, pink, red, orange), each framed by a border of small round white diamonds, with a box clasp", "yellow gold"],
+  "slim-tennis-bracelet-white": ["bracelet", "a slim white gold tennis bracelet: one fine line of small round brilliant diamonds in square four-claw settings, with a box clasp", "white gold"],
+  "scatter-cut-bracelet-yellow": ["bracelet", "a yellow gold bracelet of pear, marquise and round white diamonds set at alternating playful angles along a fine yellow gold link, with a box clasp", "yellow gold"],
+  "double-row-tennis-bracelet-white": ["bracelet", "a white gold tennis bracelet with two parallel rows of round brilliant diamonds side by side in shared claws, with a box clasp", "white gold"],
+  "rainbow-tennis-bracelet": ["bracelet", "a yellow gold tennis bracelet of round sapphires fading through the rainbow (yellow, green, blue, violet, pink, red, orange), set between two fine rails of tiny white diamonds, with a box clasp", "yellow gold"],
+  "classic-tennis-bracelet-yellow": ["bracelet", "a yellow gold tennis bracelet: one continuous line of round brilliant white diamonds in yellow gold claws, with a box clasp", "yellow gold"],
+  "double-row-tennis-bracelet-rose": ["bracelet", "a slim rose gold bracelet with two parallel rows of small round white diamonds, with a box clasp", "rose gold"],
+  "illusion-tennis-bracelet-yellow": ["bracelet", "a yellow gold tennis bracelet: a line of round white diamonds each in a white gold illusion setting that makes it look larger, linked by yellow gold, with a box clasp", "yellow gold"],
+  "pink-baguette-cluster-bracelet": ["bracelet", "a white gold bracelet alternating long pink baguette (rectangular step-cut) sapphires and round clusters of small white diamonds, with a box clasp", "white gold"],
+  "baguette-round-tennis-bracelet": ["bracelet", "a white gold tennis bracelet alternating rectangular baguette diamonds set crosswise and round brilliant diamonds, with a box clasp", "white gold"],
+  "bezel-station-link-bracelet": ["bracelet", "a white gold bracelet of flat square polished links, every other link set with a single round diamond in a bezel at its centre, with a box clasp", "white gold"],
+  "marquise-garland-bracelet": ["bracelet", "a wide white gold bracelet of two rows of marquise, pear and round white diamonds woven together like a garland, with a box clasp", "white gold"],
+  "flexible-tennis-bangle-yellow": ["bracelet", "a flexible yellow gold tennis bangle: a single row of round white diamonds in square yellow gold settings all the way round, springing into a circle", "yellow gold"],
+  "pave-bar-bangle-yellow": ["bracelet", "a polished yellow gold oval bangle with a wide flat bar of pavé white diamonds across the front, framed by small gold end caps, with a hinge", "yellow gold"],
+  "slim-tennis-bangle-yellow": ["bracelet", "a slim yellow gold bangle set with a fine row of small round white diamonds along the front, with a hinge", "yellow gold"],
+  "wave-cluster-bangle": ["bracelet", "a slim polished yellow gold bangle with a wave of graduated round white diamonds in white gold settings rising and falling across the front, with a hinge", "yellow gold"],
+  "slim-tennis-bangle-white": ["bracelet", "a slim white gold bangle set all the way round with small round white diamonds, with a discreet hinge", "white gold"],
+  "t-bar-diamond-bangle": ["bracelet", "a yellow gold bangle with a row of round white diamonds along one half, closing with a bold polished yellow gold T-bar", "yellow gold"],
+  "crown-set-bangle": ["bracelet", "a rigid yellow gold bangle set all the way round with round white diamonds in raised pointed crown settings along the outer edge", "yellow gold"],
+  "channel-eternity-bangle": ["bracelet", "a yellow gold eternity bangle with round white diamonds channel-set all the way round between two polished yellow gold rails", "yellow gold"],
+  "graduated-bar-pendant": ["necklace", "a fine rose gold cable chain with a slim vertical drop pendant of round white diamonds graduating from small at the top to larger at the tip", "rose gold"],
+  "open-circle-cluster-pendant": ["necklace", "a white gold chain with an open circle pendant made of baguette, marquise and round white diamonds set at angles around the ring", "white gold"],
+  "rainbow-sapphire-bar-necklace": ["necklace", "a yellow gold chain with a gentle curved bar of oval sapphires in a rainbow (aqua, green, yellow, orange, red, pink, purple, blue), each set at an angle with a small diamond accent", "yellow gold"],
+  "two-stone-drop-pendant": ["necklace", "a white gold chain with a drop pendant of two round brilliant diamonds one above the other, the lower one larger", "white gold"],
+  "wishbone-solitaire-pendant": ["necklace", "a white gold chain with a crossed white gold wishbone (V) pendant holding a round brilliant diamond at its point", "white gold"],
+  "double-circle-halo-pendant": ["necklace", "a rose gold chain with a pendant of two concentric circles of round white diamonds hanging from a pavé bail", "rose gold and white gold"],
+  "pear-halo-pendant": ["necklace", "a rose gold chain with a pear-shaped diamond (point up) in a halo of small diamonds below a pavé bail", "rose gold and white gold"],
+  "swan-pendant": ["necklace", "a rose gold chain with a little polished rose gold swan pendant whose body is a pear-shaped white diamond", "rose gold"],
+  "oval-solitaire-pendant": ["necklace", "a rose gold chain with a single oval diamond (long axis vertical) in four rose gold claws below a plain bail", "rose gold"],
+  "petal-cluster-pendant": ["necklace", "a rose gold chain with a pendant of pear and marquise white diamonds gathered like petals around flowing polished rose gold stems", "rose gold"],
+  "pear-solitaire-pendant-rose": ["necklace", "a rose gold chain with a single pear-shaped diamond (point down) in a rose gold setting below a plain bail", "rose gold"],
+  "rainbow-wave-pendant": ["necklace", "a rose gold chain with a tall gently curved bar pendant: three columns of square sapphires running from pink at the top through purple, blue, green and yellow to orange, framed by small white diamonds", "rose gold and white gold"],
+  "pink-cushion-halo-pendant": ["necklace", "a chain with a large pink cushion-cut stone framed by a halo of round white diamonds in white gold, below a white gold bail", "white gold"],
+  "cushion-solitaire-pendant": ["necklace", "a rose gold chain with a single cushion-cut diamond in four rose gold claws below a plain bail", "rose gold"],
+  "ruby-halo-pendant": ["necklace", "a chain with a rich red octagonal ruby framed by a halo of round white diamonds in yellow gold, below a yellow gold bail", "yellow gold"],
+  "swirl-pave-pendant": ["necklace", "a rose gold chain with a sculptural teardrop pendant: ribbons of pavé white diamonds swirling around polished rose gold bands", "rose gold and white gold"],
+  "emerald-halo-pendant": ["necklace", "a chain with a deep green cushion-cut emerald framed by a halo of round white diamonds in yellow gold, below a yellow gold bail", "yellow gold"],
+  "citrine-halo-pendant": ["necklace", "a chain with a large golden-yellow emerald-cut stone framed by a rectangular halo of round white diamonds in white gold, below a white gold bail", "white gold"],
+  "pink-round-halo-pendant": ["necklace", "a chain with a large round pink stone framed by a halo of round white diamonds in white gold, below a white gold bail", "white gold"],
+  "pink-emerald-cut-halo-pendant": ["necklace", "a chain with a large pink emerald-cut stone framed by a rectangular halo of round white diamonds in white gold, below a white gold bail", "white gold"],
+  "pink-round-halo-studs": ["pair", "stud earrings: each a round pink stone framed by a halo of round white diamonds in white gold, on a post with a butterfly back", "white gold"],
+  "pink-cushion-halo-studs": ["pair", "stud earrings: each a cushion-cut pink stone framed by a halo of round white diamonds in white gold, on a post with a butterfly back", "white gold"],
+  "love-knot-studs": ["pair", "stud earrings: each a round white diamond at the centre of a knot of interlacing polished and pavé yellow gold loops, on a post", "yellow gold"],
+  "mixed-cluster-studs": ["pair", "stud earrings: each a cluster of a pear, a princess and a marquise white diamond set close together in yellow gold claws, on a post", "yellow gold"],
+  "pink-emerald-cut-halo-studs": ["pair", "stud earrings: each a long pink emerald-cut stone framed by a rectangular halo of round white diamonds in white gold, on a post", "white gold"],
+  "ruby-heart-halo-studs": ["pair", "stud earrings: each a heart-shaped red ruby framed by a halo of round white diamonds in yellow gold, on a post", "yellow gold"],
+  "emerald-pear-drop-earrings": ["pair", "drop earrings: each a small square emerald stud in a diamond halo from which hangs a long pear-shaped green emerald edged in small white diamonds, in yellow gold", "yellow gold"],
+  "sapphire-pear-drop-earrings": ["pair", "drop earrings: each a pavé white gold hoop from which hangs a large pear-shaped deep blue sapphire framed by small white diamonds", "white gold"],
+  "mint-emerald-cut-drop-earrings": ["pair", "drop earrings: each a pavé white gold hoop with a small diamond link from which hangs a soft mint-green emerald-cut stone framed by small white diamonds", "white gold"],
+  "sapphire-emerald-cut-drop-earrings": ["pair", "drop earrings: each a pavé white gold hoop with a small diamond link from which hangs a deep blue emerald-cut sapphire framed by small white diamonds", "white gold"],
+};
+
+// one bracelet or bangle (the bangles-v2 recipe: spotlight pedestal, water light, wrist, branch, stone)
+export const BRACELET = {
+  "A-spotlight": "the bracelet resting on top of a tall deep navy blue cylinder pedestal under a single overhead spotlight beam in a dark navy studio, a dramatic soft cone of light, the diamonds sparkling brilliantly.",
+  "B-water": "the bracelet lying on rich deep navy blue velvet with soft rippling caustic light patterns, like sunlight through water, playing across the velvet and the piece; the diamonds sparkling brilliantly.",
+  "C-wrist": "the bracelet worn on the wrist of an elegant Indian woman, her hand resting gracefully with natural nude manicured nails, a deep navy blue velvet sleeve just visible at the edge of frame; deep navy blue velvet backdrop with a soft gradient and a soft warm spotlight on the hand; realistic bracelet size. No face.",
+  "D-branch": "the bracelet draped over a gnarled, weathered driftwood branch that crosses the frame diagonally; deep navy blue studio background with a soft gradient, darker at the edges; one soft key light from the upper left, gentle rim light, crisp diamond sparkle.",
+  "E-stone": "the bracelet resting on a smooth pale grey stone that sits on a deep navy blue surface; deep navy backdrop with a soft gradient, darker at the edges; a soft spotlight from the upper left with a gentle shadow; the diamonds sparkling brilliantly.",
+};
+
+if (process.argv[1]?.endsWith("shoot4-prompts.mjs")) console.log(JSON.stringify({ D, S: { bracelet: BRACELET } }));

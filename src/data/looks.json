@@ -1,0 +1,1520 @@
+{
+  "cascade-pear-necklace": {
+    "images": [
+      "/products/cascade-pear-necklace/look-1-926eb325.webp",
+      "/products/cascade-pear-necklace/look-2-387d0855.webp",
+      "/products/cascade-pear-necklace/look-3-108a4a7c.webp",
+      "/products/cascade-pear-necklace/look-4-97260698.webp",
+      "/products/cascade-pear-necklace/look-5-6d119d3d.webp"
+    ],
+    "card": "/products/cascade-pear-necklace/card-look-b37c5bf3.webp",
+    "hover": "/products/cascade-pear-necklace/card-look-alt-8130e5d4.webp"
+  },
+  "cascade-pear-earrings": {
+    "images": [
+      "/products/cascade-pear-earrings/look-1-30d1cda1.webp",
+      "/products/cascade-pear-earrings/look-2-23797b18.webp",
+      "/products/cascade-pear-earrings/look-3-56e87aef.webp",
+      "/products/cascade-pear-earrings/look-4-d66cbdc9.webp",
+      "/products/cascade-pear-earrings/look-5-5145de4e.webp"
+    ],
+    "card": "/products/cascade-pear-earrings/card-look-b76888cb.webp",
+    "hover": "/products/cascade-pear-earrings/card-look-alt-54242380.webp"
+  },
+  "soleil-fringe-necklace": {
+    "images": [
+      "/products/soleil-fringe-necklace/look-1-632d3f80.webp",
+      "/products/soleil-fringe-necklace/look-2-1a7fa1fa.webp",
+      "/products/soleil-fringe-necklace/look-3-708b3fd4.webp",
+      "/products/soleil-fringe-necklace/look-4-227f4a50.webp",
+      "/products/soleil-fringe-necklace/look-5-6db57544.webp"
+    ],
+    "card": "/products/soleil-fringe-necklace/card-look-e8e10549.webp",
+    "hover": "/products/soleil-fringe-necklace/card-look-alt-95751ff7.webp"
+  },
+  "emerald-teardrop-necklace": {
+    "images": [
+      "/products/emerald-teardrop-necklace/look-1-b406ee2c.webp",
+      "/products/emerald-teardrop-necklace/look-2-c2f11368.webp",
+      "/products/emerald-teardrop-necklace/look-3-132f5527.webp",
+      "/products/emerald-teardrop-necklace/look-4-7f187ca7.webp",
+      "/products/emerald-teardrop-necklace/look-5-5ced780e.webp"
+    ],
+    "card": "/products/emerald-teardrop-necklace/card-look-fa091fd6.webp",
+    "hover": "/products/emerald-teardrop-necklace/card-look-alt-01cf4930.webp"
+  },
+  "grand-waterfall-necklace": {
+    "images": [
+      "/products/grand-waterfall-necklace/look-1-ae3e5809.webp",
+      "/products/grand-waterfall-necklace/look-2-1c0fb179.webp",
+      "/products/grand-waterfall-necklace/look-3-ee2beb71.webp",
+      "/products/grand-waterfall-necklace/look-4-18d93ae9.webp",
+      "/products/grand-waterfall-necklace/look-5-d5d262a8.webp"
+    ],
+    "card": "/products/grand-waterfall-necklace/card-look-e494f4f3.webp",
+    "hover": "/products/grand-waterfall-necklace/card-look-alt-740bd748.webp"
+  },
+  "graduated-riviera-necklace": {
+    "images": [
+      "/products/graduated-riviera-necklace/look-1-c8b477da.webp",
+      "/products/graduated-riviera-necklace/look-2-1da10140.webp",
+      "/products/graduated-riviera-necklace/look-3-a22c6024.webp",
+      "/products/graduated-riviera-necklace/look-4-fcabeb27.webp",
+      "/products/graduated-riviera-necklace/look-5-2f468db6.webp"
+    ],
+    "card": "/products/graduated-riviera-necklace/card-look-0cca2469.webp",
+    "hover": "/products/graduated-riviera-necklace/card-look-alt-affaec76.webp"
+  },
+  "marquise-riviera-necklace": {
+    "images": [
+      "/products/marquise-riviera-necklace/look-1-b0ab3c6b.webp",
+      "/products/marquise-riviera-necklace/look-2-f8948f6e.webp",
+      "/products/marquise-riviera-necklace/look-3-7db47b3a.webp",
+      "/products/marquise-riviera-necklace/look-4-628cba0b.webp",
+      "/products/marquise-riviera-necklace/look-5-a9df48b5.webp"
+    ],
+    "card": "/products/marquise-riviera-necklace/card-look-aaa50eea.webp",
+    "hover": "/products/marquise-riviera-necklace/card-look-alt-56db20d4.webp"
+  },
+  "pear-riviera-necklace": {
+    "images": [
+      "/products/pear-riviera-necklace/look-1-a46cbedb.webp",
+      "/products/pear-riviera-necklace/look-2-1cf1774e.webp",
+      "/products/pear-riviera-necklace/look-3-e0e16a8c.webp",
+      "/products/pear-riviera-necklace/look-4-556783a9.webp",
+      "/products/pear-riviera-necklace/look-5-fe42a4cb.webp"
+    ],
+    "card": "/products/pear-riviera-necklace/card-look-28306f0d.webp",
+    "hover": "/products/pear-riviera-necklace/card-look-alt-b8b8d8d6.webp"
+  },
+  "solitaire-drop-tennis-necklace": {
+    "images": [
+      "/products/solitaire-drop-tennis-necklace/look-1-e0e0e365.webp",
+      "/products/solitaire-drop-tennis-necklace/look-2-0784b0b3.webp",
+      "/products/solitaire-drop-tennis-necklace/look-3-5aaffaaf.webp",
+      "/products/solitaire-drop-tennis-necklace/look-4-e2ffbb3b.webp",
+      "/products/solitaire-drop-tennis-necklace/look-5-525be940.webp"
+    ],
+    "card": "/products/solitaire-drop-tennis-necklace/card-look-9f4ae5a3.webp",
+    "hover": "/products/solitaire-drop-tennis-necklace/card-look-alt-51bbf439.webp"
+  },
+  "classic-tennis-necklace": {
+    "images": [
+      "/products/classic-tennis-necklace/look-1-9740e6b1.webp",
+      "/products/classic-tennis-necklace/look-2-d5ae9f54.webp",
+      "/products/classic-tennis-necklace/look-3-75599fb6.webp",
+      "/products/classic-tennis-necklace/look-4-4d695331.webp",
+      "/products/classic-tennis-necklace/look-5-dc17e8a0.webp"
+    ],
+    "card": "/products/classic-tennis-necklace/card-look-f51ba55b.webp",
+    "hover": "/products/classic-tennis-necklace/card-look-alt-3d94d7f1.webp"
+  },
+  "orbit-halo-earrings": {
+    "images": [
+      "/products/orbit-halo-earrings/look-1-283ab96f.webp",
+      "/products/orbit-halo-earrings/look-2-3241b70e.webp",
+      "/products/orbit-halo-earrings/look-3-82e9393d.webp",
+      "/products/orbit-halo-earrings/look-4-6facf253.webp",
+      "/products/orbit-halo-earrings/look-5-ad6a5b62.webp"
+    ],
+    "card": "/products/orbit-halo-earrings/card-look-17784eee.webp",
+    "hover": "/products/orbit-halo-earrings/card-look-alt-7b148bac.webp"
+  },
+  "inside-out-hoop-earrings": {
+    "images": [
+      "/products/inside-out-hoop-earrings/look-1-f05db8ac.webp",
+      "/products/inside-out-hoop-earrings/look-2-525f09d0.webp",
+      "/products/inside-out-hoop-earrings/look-3-1e3c4b44.webp",
+      "/products/inside-out-hoop-earrings/look-4-3d00f834.webp",
+      "/products/inside-out-hoop-earrings/look-5-70e137ad.webp"
+    ],
+    "card": "/products/inside-out-hoop-earrings/card-look-2eb0ce7b.webp",
+    "hover": "/products/inside-out-hoop-earrings/card-look-alt-bc434347.webp"
+  },
+  "line-drop-earrings": {
+    "images": [
+      "/products/line-drop-earrings/look-1-02f03646.webp",
+      "/products/line-drop-earrings/look-2-2a53c757.webp",
+      "/products/line-drop-earrings/look-3-509e15de.webp",
+      "/products/line-drop-earrings/look-4-2a8879ac.webp",
+      "/products/line-drop-earrings/look-5-e08a3f0e.webp"
+    ],
+    "card": "/products/line-drop-earrings/card-look-01a401ed.webp",
+    "hover": "/products/line-drop-earrings/card-look-alt-5595d725.webp"
+  },
+  "tennis-bangle-pair": {
+    "images": [
+      "/products/tennis-bangle-pair/look-1-0163b805.webp",
+      "/products/tennis-bangle-pair/look-2-4bdf4760.webp",
+      "/products/tennis-bangle-pair/look-3-e6e8236b.webp",
+      "/products/tennis-bangle-pair/look-4-07463e90.webp",
+      "/products/tennis-bangle-pair/look-5-161e1444.webp"
+    ],
+    "card": "/products/tennis-bangle-pair/card-look-c169872f.webp",
+    "hover": "/products/tennis-bangle-pair/card-look-alt-860927db.webp"
+  },
+  "lattice-bangle-pair": {
+    "images": [
+      "/products/lattice-bangle-pair/look-1-ef2dc35f.webp",
+      "/products/lattice-bangle-pair/look-2-fb9f4352.webp",
+      "/products/lattice-bangle-pair/look-3-668b068e.webp",
+      "/products/lattice-bangle-pair/look-4-f819b5b8.webp",
+      "/products/lattice-bangle-pair/look-5-5507c13a.webp"
+    ],
+    "card": "/products/lattice-bangle-pair/card-look-748c8509.webp",
+    "hover": "/products/lattice-bangle-pair/card-look-alt-ae0a6804.webp"
+  },
+  "emerald-pear-cluster-earrings": {
+    "images": [
+      "/products/emerald-pear-cluster-earrings/look-1-24984e6a.webp",
+      "/products/emerald-pear-cluster-earrings/look-2-9a3947ba.webp",
+      "/products/emerald-pear-cluster-earrings/look-3-963f9556.webp",
+      "/products/emerald-pear-cluster-earrings/look-4-3e4a641e.webp",
+      "/products/emerald-pear-cluster-earrings/look-5-ab743d6c.webp"
+    ],
+    "card": "/products/emerald-pear-cluster-earrings/card-look-d3138262.webp",
+    "hover": "/products/emerald-pear-cluster-earrings/card-look-alt-85ff01d6.webp"
+  },
+  "twin-solitaire-drop-earrings": {
+    "images": [
+      "/products/twin-solitaire-drop-earrings/look-1-3a69e789.webp",
+      "/products/twin-solitaire-drop-earrings/look-2-a56941de.webp",
+      "/products/twin-solitaire-drop-earrings/look-3-812de685.webp",
+      "/products/twin-solitaire-drop-earrings/look-4-9132d30c.webp",
+      "/products/twin-solitaire-drop-earrings/look-5-79f90f6a.webp"
+    ],
+    "card": "/products/twin-solitaire-drop-earrings/card-look-cd0e5f9b.webp",
+    "hover": "/products/twin-solitaire-drop-earrings/card-look-alt-fd832c39.webp"
+  },
+  "rainbow-baguette-huggies": {
+    "images": [
+      "/products/rainbow-baguette-huggies/look-1-ad081e48.webp",
+      "/products/rainbow-baguette-huggies/look-2-6b7a46c2.webp",
+      "/products/rainbow-baguette-huggies/look-3-7161178a.webp",
+      "/products/rainbow-baguette-huggies/look-4-afd45e77.webp",
+      "/products/rainbow-baguette-huggies/look-5-d3340e33.webp"
+    ],
+    "card": "/products/rainbow-baguette-huggies/card-look-0fa26bb1.webp",
+    "hover": "/products/rainbow-baguette-huggies/card-look-alt-a8178373.webp"
+  },
+  "rose-inside-out-hoops": {
+    "images": [
+      "/products/rose-inside-out-hoops/look-1-6553796e.webp",
+      "/products/rose-inside-out-hoops/look-2-1b522ba6.webp",
+      "/products/rose-inside-out-hoops/look-3-c075e702.webp",
+      "/products/rose-inside-out-hoops/look-4-8fa5f0e6.webp",
+      "/products/rose-inside-out-hoops/look-5-48b82945.webp"
+    ],
+    "card": "/products/rose-inside-out-hoops/card-look-e76da498.webp",
+    "hover": "/products/rose-inside-out-hoops/card-look-alt-e9d5d615.webp"
+  },
+  "clover-pave-studs": {
+    "images": [
+      "/products/clover-pave-studs/look-1-e2627ff9.webp",
+      "/products/clover-pave-studs/look-2-1ccbb810.webp",
+      "/products/clover-pave-studs/look-3-3c0ac63d.webp",
+      "/products/clover-pave-studs/look-4-56e279e1.webp",
+      "/products/clover-pave-studs/look-5-5c089e05.webp"
+    ],
+    "card": "/products/clover-pave-studs/card-look-3044e92b.webp",
+    "hover": "/products/clover-pave-studs/card-look-alt-296ae22b.webp"
+  },
+  "crescent-swirl-studs": {
+    "images": [
+      "/products/crescent-swirl-studs/look-1-9ceee21e.webp",
+      "/products/crescent-swirl-studs/look-2-e37357b2.webp",
+      "/products/crescent-swirl-studs/look-3-b64a1f8e.webp",
+      "/products/crescent-swirl-studs/look-4-0092598d.webp",
+      "/products/crescent-swirl-studs/look-5-dfc76147.webp"
+    ],
+    "card": "/products/crescent-swirl-studs/card-look-f842e5ac.webp",
+    "hover": "/products/crescent-swirl-studs/card-look-alt-9c720ecb.webp"
+  },
+  "hexagon-halo-studs": {
+    "images": [
+      "/products/hexagon-halo-studs/look-1-e8b85716.webp",
+      "/products/hexagon-halo-studs/look-2-b0b85e7f.webp",
+      "/products/hexagon-halo-studs/look-3-814e7da8.webp",
+      "/products/hexagon-halo-studs/look-4-17fc45ba.webp",
+      "/products/hexagon-halo-studs/look-5-7b6b957a.webp"
+    ],
+    "card": "/products/hexagon-halo-studs/card-look-30ff0e0a.webp",
+    "hover": "/products/hexagon-halo-studs/card-look-alt-756c39a2.webp"
+  },
+  "baguette-princess-studs": {
+    "images": [
+      "/products/baguette-princess-studs/look-1-8161ada0.webp",
+      "/products/baguette-princess-studs/look-2-42b46f8d.webp",
+      "/products/baguette-princess-studs/look-3-0f2466aa.webp",
+      "/products/baguette-princess-studs/look-4-9ccfe045.webp",
+      "/products/baguette-princess-studs/look-5-74e49b36.webp"
+    ],
+    "card": "/products/baguette-princess-studs/card-look-72a2ffcc.webp",
+    "hover": "/products/baguette-princess-studs/card-look-alt-fc78e74e.webp"
+  },
+  "flower-cluster-studs": {
+    "images": [
+      "/products/flower-cluster-studs/look-1-1a5d1d39.webp",
+      "/products/flower-cluster-studs/look-2-06748ad1.webp",
+      "/products/flower-cluster-studs/look-3-e1a71963.webp",
+      "/products/flower-cluster-studs/look-4-eeee19e3.webp",
+      "/products/flower-cluster-studs/look-5-1be37cd8.webp"
+    ],
+    "card": "/products/flower-cluster-studs/card-look-1eeb4bcf.webp",
+    "hover": "/products/flower-cluster-studs/card-look-alt-3920edb9.webp"
+  },
+  "elephant-trio-brooch": {
+    "images": [
+      "/products/elephant-trio-brooch/look-1-aa78827f.webp",
+      "/products/elephant-trio-brooch/look-2-cf43513f.webp",
+      "/products/elephant-trio-brooch/look-3-e5324ff6.webp",
+      "/products/elephant-trio-brooch/look-4-3646fe33.webp",
+      "/products/elephant-trio-brooch/look-5-5cec1e5f.webp"
+    ],
+    "card": "/products/elephant-trio-brooch/card-look-947da1ae.webp",
+    "hover": "/products/elephant-trio-brooch/card-look-alt-f360bf38.webp"
+  },
+  "hummingbird-brooch": {
+    "images": [
+      "/products/hummingbird-brooch/look-1-7495fcb2.webp",
+      "/products/hummingbird-brooch/look-2-cc409411.webp",
+      "/products/hummingbird-brooch/look-3-fa0f3be0.webp",
+      "/products/hummingbird-brooch/look-4-9e7e1901.webp",
+      "/products/hummingbird-brooch/look-5-91c863cb.webp"
+    ],
+    "card": "/products/hummingbird-brooch/card-look-9a4ce1fb.webp",
+    "hover": "/products/hummingbird-brooch/card-look-alt-3ada7cc9.webp"
+  },
+  "pear-solitaire-studs": {
+    "images": [
+      "/products/pear-solitaire-studs/look-1-ebb12e23.webp",
+      "/products/pear-solitaire-studs/look-2-72346e11.webp",
+      "/products/pear-solitaire-studs/look-3-abecfaae.webp",
+      "/products/pear-solitaire-studs/look-4-77c9ccfc.webp",
+      "/products/pear-solitaire-studs/look-5-5c5d82a1.webp"
+    ],
+    "card": "/products/pear-solitaire-studs/card-look-b92c364d.webp",
+    "hover": "/products/pear-solitaire-studs/card-look-alt-30755ee1.webp"
+  },
+  "emerald-cut-solitaire-studs": {
+    "images": [
+      "/products/emerald-cut-solitaire-studs/look-1-83143a01.webp",
+      "/products/emerald-cut-solitaire-studs/look-2-69e21813.webp",
+      "/products/emerald-cut-solitaire-studs/look-3-1e646052.webp",
+      "/products/emerald-cut-solitaire-studs/look-4-d0fd0cbb.webp",
+      "/products/emerald-cut-solitaire-studs/look-5-0766a98d.webp"
+    ],
+    "card": "/products/emerald-cut-solitaire-studs/card-look-4c19ec7a.webp",
+    "hover": "/products/emerald-cut-solitaire-studs/card-look-alt-35f5f9f8.webp"
+  },
+  "marquise-solitaire-studs": {
+    "images": [
+      "/products/marquise-solitaire-studs/look-1-7e018041.webp",
+      "/products/marquise-solitaire-studs/look-2-55b790f3.webp",
+      "/products/marquise-solitaire-studs/look-3-bd125e95.webp",
+      "/products/marquise-solitaire-studs/look-4-fb14e3fe.webp",
+      "/products/marquise-solitaire-studs/look-5-30326082.webp"
+    ],
+    "card": "/products/marquise-solitaire-studs/card-look-7e200d0c.webp",
+    "hover": "/products/marquise-solitaire-studs/card-look-alt-843af918.webp"
+  },
+  "round-solitaire-studs-white": {
+    "images": [
+      "/products/round-solitaire-studs-white/look-1-d4a294bd.webp",
+      "/products/round-solitaire-studs-white/look-2-21241a63.webp",
+      "/products/round-solitaire-studs-white/look-3-dfa59ca4.webp",
+      "/products/round-solitaire-studs-white/look-4-1009d05d.webp",
+      "/products/round-solitaire-studs-white/look-5-668a03d5.webp"
+    ],
+    "card": "/products/round-solitaire-studs-white/card-look-16711a8e.webp",
+    "hover": "/products/round-solitaire-studs-white/card-look-alt-3666d7b4.webp"
+  },
+  "oval-solitaire-studs": {
+    "images": [
+      "/products/oval-solitaire-studs/look-1-35509cd9.webp",
+      "/products/oval-solitaire-studs/look-2-2a5de179.webp",
+      "/products/oval-solitaire-studs/look-3-eebbf7fe.webp",
+      "/products/oval-solitaire-studs/look-4-c9af9f9f.webp",
+      "/products/oval-solitaire-studs/look-5-3fff89f5.webp"
+    ],
+    "card": "/products/oval-solitaire-studs/card-look-38b9aa2c.webp",
+    "hover": "/products/oval-solitaire-studs/card-look-alt-ab1fe121.webp"
+  },
+  "half-bezel-solitaire-studs": {
+    "images": [
+      "/products/half-bezel-solitaire-studs/look-1-719b4d00.webp",
+      "/products/half-bezel-solitaire-studs/look-2-be652ed5.webp",
+      "/products/half-bezel-solitaire-studs/look-3-036b1473.webp",
+      "/products/half-bezel-solitaire-studs/look-4-953f1458.webp",
+      "/products/half-bezel-solitaire-studs/look-5-573d0ff3.webp"
+    ],
+    "card": "/products/half-bezel-solitaire-studs/card-look-c003e7b8.webp",
+    "hover": "/products/half-bezel-solitaire-studs/card-look-alt-d7508855.webp"
+  },
+  "bezel-pear-drop-earrings": {
+    "images": [
+      "/products/bezel-pear-drop-earrings/look-1-0fa96b63.webp",
+      "/products/bezel-pear-drop-earrings/look-2-a073dd6d.webp",
+      "/products/bezel-pear-drop-earrings/look-3-2b949f02.webp",
+      "/products/bezel-pear-drop-earrings/look-4-1bed0790.webp",
+      "/products/bezel-pear-drop-earrings/look-5-92d1330c.webp"
+    ],
+    "card": "/products/bezel-pear-drop-earrings/card-look-6f0ee458.webp",
+    "hover": "/products/bezel-pear-drop-earrings/card-look-alt-9caa85df.webp"
+  },
+  "trillion-halo-studs": {
+    "images": [
+      "/products/trillion-halo-studs/look-1-177638c6.webp",
+      "/products/trillion-halo-studs/look-2-6b0baee1.webp",
+      "/products/trillion-halo-studs/look-3-e62e0751.webp",
+      "/products/trillion-halo-studs/look-4-b9307243.webp",
+      "/products/trillion-halo-studs/look-5-45b371be.webp"
+    ],
+    "card": "/products/trillion-halo-studs/card-look-6c8ff3b3.webp",
+    "hover": "/products/trillion-halo-studs/card-look-alt-a8309f95.webp"
+  },
+  "emerald-halo-studs": {
+    "images": [
+      "/products/emerald-halo-studs/look-1-f80659da.webp",
+      "/products/emerald-halo-studs/look-2-36e427be.webp",
+      "/products/emerald-halo-studs/look-3-d01f8a49.webp",
+      "/products/emerald-halo-studs/look-4-2aa7e72f.webp",
+      "/products/emerald-halo-studs/look-5-4cf0027e.webp"
+    ],
+    "card": "/products/emerald-halo-studs/card-look-06454c28.webp",
+    "hover": "/products/emerald-halo-studs/card-look-alt-65f6ddde.webp"
+  },
+  "emerald-illusion-studs": {
+    "images": [
+      "/products/emerald-illusion-studs/look-1-852538fc.webp",
+      "/products/emerald-illusion-studs/look-2-431723d1.webp",
+      "/products/emerald-illusion-studs/look-3-cf185937.webp",
+      "/products/emerald-illusion-studs/look-4-85db9e7d.webp",
+      "/products/emerald-illusion-studs/look-5-d95d5ae5.webp"
+    ],
+    "card": "/products/emerald-illusion-studs/card-look-722e3659.webp",
+    "hover": "/products/emerald-illusion-studs/card-look-alt-3e16c6e7.webp"
+  },
+  "yellow-inside-out-hoops": {
+    "images": [
+      "/products/yellow-inside-out-hoops/look-1-c39fb082.webp",
+      "/products/yellow-inside-out-hoops/look-2-0a9102a9.webp",
+      "/products/yellow-inside-out-hoops/look-3-236e0110.webp",
+      "/products/yellow-inside-out-hoops/look-4-1c39d296.webp",
+      "/products/yellow-inside-out-hoops/look-5-a1e5d9ac.webp"
+    ],
+    "card": "/products/yellow-inside-out-hoops/card-look-c8195198.webp",
+    "hover": "/products/yellow-inside-out-hoops/card-look-alt-025f8ab8.webp"
+  },
+  "rainbow-channel-hoops": {
+    "images": [
+      "/products/rainbow-channel-hoops/look-1-53cae02c.webp",
+      "/products/rainbow-channel-hoops/look-2-03707cb6.webp",
+      "/products/rainbow-channel-hoops/look-3-66121e84.webp",
+      "/products/rainbow-channel-hoops/look-4-57fed1c1.webp",
+      "/products/rainbow-channel-hoops/look-5-c90dcd1d.webp"
+    ],
+    "card": "/products/rainbow-channel-hoops/card-look-6ab340a4.webp",
+    "hover": "/products/rainbow-channel-hoops/card-look-alt-a1132e10.webp"
+  },
+  "graduated-drop-earrings": {
+    "images": [
+      "/products/graduated-drop-earrings/look-1-3402768a.webp",
+      "/products/graduated-drop-earrings/look-2-66991df7.webp",
+      "/products/graduated-drop-earrings/look-3-d699737b.webp",
+      "/products/graduated-drop-earrings/look-4-0c7e5d4f.webp",
+      "/products/graduated-drop-earrings/look-5-e4351265.webp"
+    ],
+    "card": "/products/graduated-drop-earrings/card-look-84bc7999.webp",
+    "hover": "/products/graduated-drop-earrings/card-look-alt-1e5c67d6.webp"
+  },
+  "sapphire-halo-ring": {
+    "images": [
+      "/products/sapphire-halo-ring/look-1-5c5dd90c.webp",
+      "/products/sapphire-halo-ring/look-2-08e07997.webp",
+      "/products/sapphire-halo-ring/look-3-56049320.webp",
+      "/products/sapphire-halo-ring/look-4-bbddc0da.webp",
+      "/products/sapphire-halo-ring/look-5-555fc035.webp"
+    ],
+    "card": "/products/sapphire-halo-ring/card-look-4086165c.webp",
+    "hover": "/products/sapphire-halo-ring/card-look-alt-ae03e51a.webp"
+  },
+  "oval-drop-huggies": {
+    "images": [
+      "/products/oval-drop-huggies/look-1-be8e3fd0.webp",
+      "/products/oval-drop-huggies/look-2-00282924.webp",
+      "/products/oval-drop-huggies/look-3-cdc3d1c3.webp",
+      "/products/oval-drop-huggies/look-4-98b24ac0.webp",
+      "/products/oval-drop-huggies/look-5-7c2c88db.webp"
+    ],
+    "card": "/products/oval-drop-huggies/card-look-17c7b8d3.webp",
+    "hover": "/products/oval-drop-huggies/card-look-alt-b483065e.webp"
+  },
+  "pear-solitaire-necklace": {
+    "images": [
+      "/products/pear-solitaire-necklace/look-1-53086a32.webp",
+      "/products/pear-solitaire-necklace/look-2-6e996685.webp",
+      "/products/pear-solitaire-necklace/look-3-90f4654a.webp",
+      "/products/pear-solitaire-necklace/look-4-a737f6a5.webp",
+      "/products/pear-solitaire-necklace/look-5-757196c2.webp"
+    ],
+    "card": "/products/pear-solitaire-necklace/card-look-ae7fa41a.webp",
+    "hover": "/products/pear-solitaire-necklace/card-look-alt-0d57fef2.webp"
+  },
+  "emerald-baguette-halo-ring": {
+    "images": [
+      "/products/emerald-baguette-halo-ring/look-1-88762194.webp",
+      "/products/emerald-baguette-halo-ring/look-2-90a1ee68.webp",
+      "/products/emerald-baguette-halo-ring/look-3-3a5c1643.webp",
+      "/products/emerald-baguette-halo-ring/look-4-5cd13380.webp",
+      "/products/emerald-baguette-halo-ring/look-5-0016992d.webp"
+    ],
+    "card": "/products/emerald-baguette-halo-ring/card-look-cc8754ca.webp",
+    "hover": "/products/emerald-baguette-halo-ring/card-look-alt-e4103ab6.webp"
+  },
+  "rainbow-sapphire-eternity-ring": {
+    "images": [
+      "/products/rainbow-sapphire-eternity-ring/look-1-ac031b66.webp",
+      "/products/rainbow-sapphire-eternity-ring/look-2-7788de17.webp",
+      "/products/rainbow-sapphire-eternity-ring/look-3-c73dc7d7.webp",
+      "/products/rainbow-sapphire-eternity-ring/look-4-09177b0f.webp",
+      "/products/rainbow-sapphire-eternity-ring/look-5-8b25058e.webp"
+    ],
+    "card": "/products/rainbow-sapphire-eternity-ring/card-look-24bc7096.webp",
+    "hover": "/products/rainbow-sapphire-eternity-ring/card-look-alt-6ca3d0ea.webp"
+  },
+  "cushion-halo-ring-rose": {
+    "images": [
+      "/products/cushion-halo-ring-rose/look-1-671cd68e.webp",
+      "/products/cushion-halo-ring-rose/look-2-bc059749.webp",
+      "/products/cushion-halo-ring-rose/look-3-85af9ace.webp",
+      "/products/cushion-halo-ring-rose/look-4-8c3cc5be.webp",
+      "/products/cushion-halo-ring-rose/look-5-2491e18b.webp"
+    ],
+    "card": "/products/cushion-halo-ring-rose/card-look-2774e723.webp",
+    "hover": "/products/cushion-halo-ring-rose/card-look-alt-a7f7f619.webp"
+  },
+  "frosted-band-white": {
+    "images": [
+      "/products/frosted-band-white/look-1-451d433e.webp",
+      "/products/frosted-band-white/look-2-0fda9a3c.webp",
+      "/products/frosted-band-white/look-3-0e704373.webp",
+      "/products/frosted-band-white/look-4-f5c80445.webp",
+      "/products/frosted-band-white/look-5-d94d4eb3.webp"
+    ],
+    "card": "/products/frosted-band-white/card-look-abdfb83e.webp",
+    "hover": "/products/frosted-band-white/card-look-alt-87ecd758.webp"
+  },
+  "wide-band-solitaire-yellow": {
+    "images": [
+      "/products/wide-band-solitaire-yellow/look-1-0c3c710f.webp",
+      "/products/wide-band-solitaire-yellow/look-2-77c04997.webp",
+      "/products/wide-band-solitaire-yellow/look-3-e0a77abf.webp",
+      "/products/wide-band-solitaire-yellow/look-4-598bc92d.webp",
+      "/products/wide-band-solitaire-yellow/look-5-5ec4aac7.webp"
+    ],
+    "card": "/products/wide-band-solitaire-yellow/card-look-9e55451a.webp",
+    "hover": "/products/wide-band-solitaire-yellow/card-look-alt-71efde7d.webp"
+  },
+  "yellow-sapphire-baguette-halo-ring": {
+    "images": [
+      "/products/yellow-sapphire-baguette-halo-ring/look-1-c718a885.webp",
+      "/products/yellow-sapphire-baguette-halo-ring/look-2-15f42aca.webp",
+      "/products/yellow-sapphire-baguette-halo-ring/look-3-6686ce59.webp",
+      "/products/yellow-sapphire-baguette-halo-ring/look-4-0afb70d2.webp",
+      "/products/yellow-sapphire-baguette-halo-ring/look-5-d9741851.webp"
+    ],
+    "card": "/products/yellow-sapphire-baguette-halo-ring/card-look-18a29eb4.webp",
+    "hover": "/products/yellow-sapphire-baguette-halo-ring/card-look-alt-4561ab0d.webp"
+  },
+  "oval-halo-ring-rose": {
+    "images": [
+      "/products/oval-halo-ring-rose/look-1-af86e669.webp",
+      "/products/oval-halo-ring-rose/look-2-5c5c17a3.webp",
+      "/products/oval-halo-ring-rose/look-3-8ec8fc0d.webp",
+      "/products/oval-halo-ring-rose/look-4-7734a01d.webp",
+      "/products/oval-halo-ring-rose/look-5-51b88896.webp"
+    ],
+    "card": "/products/oval-halo-ring-rose/card-look-22654b32.webp",
+    "hover": "/products/oval-halo-ring-rose/card-look-alt-073af5f1.webp"
+  },
+  "emerald-bezel-baguette-ring": {
+    "images": [
+      "/products/emerald-bezel-baguette-ring/look-1-3c2bcb0a.webp",
+      "/products/emerald-bezel-baguette-ring/look-2-1aee0c72.webp",
+      "/products/emerald-bezel-baguette-ring/look-3-f4ebb6ca.webp",
+      "/products/emerald-bezel-baguette-ring/look-4-ef4b933f.webp",
+      "/products/emerald-bezel-baguette-ring/look-5-a36f1460.webp"
+    ],
+    "card": "/products/emerald-bezel-baguette-ring/card-look-e03c2044.webp",
+    "hover": "/products/emerald-bezel-baguette-ring/card-look-alt-c092366a.webp"
+  },
+  "sapphire-deco-ring": {
+    "images": [
+      "/products/sapphire-deco-ring/look-1-bc6efb22.webp",
+      "/products/sapphire-deco-ring/look-2-227536e0.webp",
+      "/products/sapphire-deco-ring/look-3-d0b39d79.webp",
+      "/products/sapphire-deco-ring/look-4-eb0b9ae6.webp",
+      "/products/sapphire-deco-ring/look-5-f2a5cd25.webp"
+    ],
+    "card": "/products/sapphire-deco-ring/card-look-342bfdb4.webp",
+    "hover": "/products/sapphire-deco-ring/card-look-alt-a34752ba.webp"
+  },
+  "ruby-halo-ring": {
+    "images": [
+      "/products/ruby-halo-ring/look-1-47e1dd4a.webp",
+      "/products/ruby-halo-ring/look-2-0b8bdd97.webp",
+      "/products/ruby-halo-ring/look-3-b1a164b6.webp",
+      "/products/ruby-halo-ring/look-4-7aaa8b4a.webp",
+      "/products/ruby-halo-ring/look-5-ea2c803d.webp"
+    ],
+    "card": "/products/ruby-halo-ring/card-look-17fd3f36.webp",
+    "hover": "/products/ruby-halo-ring/card-look-alt-46c182f3.webp"
+  },
+  "flush-solitaire-band-white": {
+    "images": [
+      "/products/flush-solitaire-band-white/look-1-4f8fabd9.webp",
+      "/products/flush-solitaire-band-white/look-2-23a12d6e.webp",
+      "/products/flush-solitaire-band-white/look-3-417ce65e.webp",
+      "/products/flush-solitaire-band-white/look-4-6c0e9afc.webp",
+      "/products/flush-solitaire-band-white/look-5-f19180a8.webp"
+    ],
+    "card": "/products/flush-solitaire-band-white/card-look-5bfc6e43.webp",
+    "hover": "/products/flush-solitaire-band-white/card-look-alt-8e0686d5.webp"
+  },
+  "crossover-pave-ring": {
+    "images": [
+      "/products/crossover-pave-ring/look-1-52ccc856.webp",
+      "/products/crossover-pave-ring/look-2-8a3a24bd.webp",
+      "/products/crossover-pave-ring/look-3-ae217313.webp",
+      "/products/crossover-pave-ring/look-4-ca0f474c.webp",
+      "/products/crossover-pave-ring/look-5-66315fbb.webp"
+    ],
+    "card": "/products/crossover-pave-ring/card-look-4dc4dce2.webp",
+    "hover": "/products/crossover-pave-ring/card-look-alt-b74b9bb8.webp"
+  },
+  "twist-pave-band": {
+    "images": [
+      "/products/twist-pave-band/look-1-cea69249.webp",
+      "/products/twist-pave-band/look-2-44d7a6fb.webp",
+      "/products/twist-pave-band/look-3-7defe143.webp",
+      "/products/twist-pave-band/look-4-78bd2c9e.webp",
+      "/products/twist-pave-band/look-5-b9ae9424.webp"
+    ],
+    "card": "/products/twist-pave-band/card-look-73823761.webp",
+    "hover": "/products/twist-pave-band/card-look-alt-9843542a.webp"
+  },
+  "twist-solitaire-ring": {
+    "images": [
+      "/products/twist-solitaire-ring/look-1-8277253f.webp",
+      "/products/twist-solitaire-ring/look-2-ddbb5e10.webp",
+      "/products/twist-solitaire-ring/look-3-79d2f556.webp",
+      "/products/twist-solitaire-ring/look-4-4f552ec4.webp",
+      "/products/twist-solitaire-ring/look-5-3fe36fc4.webp"
+    ],
+    "card": "/products/twist-solitaire-ring/card-look-e65571ee.webp",
+    "hover": "/products/twist-solitaire-ring/card-look-alt-142ab008.webp"
+  },
+  "princess-channel-ring": {
+    "images": [
+      "/products/princess-channel-ring/look-1-5e33e497.webp",
+      "/products/princess-channel-ring/look-2-efb5b2d5.webp",
+      "/products/princess-channel-ring/look-3-5b239721.webp",
+      "/products/princess-channel-ring/look-4-bacdaee5.webp",
+      "/products/princess-channel-ring/look-5-ba2b1a1e.webp"
+    ],
+    "card": "/products/princess-channel-ring/card-look-320c3660.webp",
+    "hover": "/products/princess-channel-ring/card-look-alt-9f9ed40f.webp"
+  },
+  "cushion-halo-ring-yellow": {
+    "images": [
+      "/products/cushion-halo-ring-yellow/look-1-ec69d59f.webp",
+      "/products/cushion-halo-ring-yellow/look-2-1f390e5b.webp",
+      "/products/cushion-halo-ring-yellow/look-3-9940d9ab.webp",
+      "/products/cushion-halo-ring-yellow/look-4-959b02c1.webp",
+      "/products/cushion-halo-ring-yellow/look-5-1fdedaf0.webp"
+    ],
+    "card": "/products/cushion-halo-ring-yellow/card-look-e811b399.webp",
+    "hover": "/products/cushion-halo-ring-yellow/card-look-alt-bbcde6c2.webp"
+  },
+  "rose-solitaire-ring": {
+    "images": [
+      "/products/rose-solitaire-ring/look-1-1cac09c8.webp",
+      "/products/rose-solitaire-ring/look-2-0b6183b8.webp",
+      "/products/rose-solitaire-ring/look-3-cf5ed988.webp",
+      "/products/rose-solitaire-ring/look-4-8dd6a9df.webp",
+      "/products/rose-solitaire-ring/look-5-50e26847.webp"
+    ],
+    "card": "/products/rose-solitaire-ring/card-look-9d12292c.webp",
+    "hover": "/products/rose-solitaire-ring/card-look-alt-bbcf4c7d.webp"
+  },
+  "flower-halo-ring": {
+    "images": [
+      "/products/flower-halo-ring/look-1-6c5b5499.webp",
+      "/products/flower-halo-ring/look-2-b65625c6.webp",
+      "/products/flower-halo-ring/look-3-0968d3b3.webp",
+      "/products/flower-halo-ring/look-4-f992860a.webp",
+      "/products/flower-halo-ring/look-5-feea6d77.webp"
+    ],
+    "card": "/products/flower-halo-ring/card-look-8c1e8fc9.webp",
+    "hover": "/products/flower-halo-ring/card-look-alt-ae391327.webp"
+  },
+  "half-eternity-band-yellow": {
+    "images": [
+      "/products/half-eternity-band-yellow/look-1-271c1d3a.webp",
+      "/products/half-eternity-band-yellow/look-2-a10b0b5e.webp",
+      "/products/half-eternity-band-yellow/look-3-d9408d2c.webp",
+      "/products/half-eternity-band-yellow/look-4-9ad78d38.webp",
+      "/products/half-eternity-band-yellow/look-5-3780e6ea.webp"
+    ],
+    "card": "/products/half-eternity-band-yellow/card-look-bf7a9f35.webp",
+    "hover": "/products/half-eternity-band-yellow/card-look-alt-58dcc995.webp"
+  },
+  "pave-shoulder-solitaire-rose": {
+    "images": [
+      "/products/pave-shoulder-solitaire-rose/look-1-c77aa576.webp",
+      "/products/pave-shoulder-solitaire-rose/look-2-ac6ccb6e.webp",
+      "/products/pave-shoulder-solitaire-rose/look-3-6fa5f1a0.webp",
+      "/products/pave-shoulder-solitaire-rose/look-4-9d574469.webp",
+      "/products/pave-shoulder-solitaire-rose/look-5-46683000.webp"
+    ],
+    "card": "/products/pave-shoulder-solitaire-rose/card-look-4ae7f04f.webp",
+    "hover": "/products/pave-shoulder-solitaire-rose/card-look-alt-02c818dc.webp"
+  },
+  "cushion-pave-solitaire-yellow": {
+    "images": [
+      "/products/cushion-pave-solitaire-yellow/look-1-98b483c3.webp",
+      "/products/cushion-pave-solitaire-yellow/look-2-aa7047da.webp",
+      "/products/cushion-pave-solitaire-yellow/look-3-1bc7b17b.webp",
+      "/products/cushion-pave-solitaire-yellow/look-4-f2b5a987.webp",
+      "/products/cushion-pave-solitaire-yellow/look-5-d9ba9a27.webp"
+    ],
+    "card": "/products/cushion-pave-solitaire-yellow/card-look-fcfe57dd.webp",
+    "hover": "/products/cushion-pave-solitaire-yellow/card-look-alt-e065dbf7.webp"
+  },
+  "bypass-halo-ring": {
+    "images": [
+      "/products/bypass-halo-ring/look-1-18caf69c.webp",
+      "/products/bypass-halo-ring/look-2-e56d4f4b.webp",
+      "/products/bypass-halo-ring/look-3-9c45d1d7.webp",
+      "/products/bypass-halo-ring/look-4-02b52cc1.webp",
+      "/products/bypass-halo-ring/look-5-1b33295e.webp"
+    ],
+    "card": "/products/bypass-halo-ring/card-look-f651c634.webp",
+    "hover": "/products/bypass-halo-ring/card-look-alt-b6d80699.webp"
+  },
+  "yellow-sapphire-three-stone-ring": {
+    "images": [
+      "/products/yellow-sapphire-three-stone-ring/look-1-3fa36323.webp",
+      "/products/yellow-sapphire-three-stone-ring/look-2-2b98421b.webp",
+      "/products/yellow-sapphire-three-stone-ring/look-3-37bda094.webp",
+      "/products/yellow-sapphire-three-stone-ring/look-4-51668e0d.webp",
+      "/products/yellow-sapphire-three-stone-ring/look-5-901d0cd5.webp"
+    ],
+    "card": "/products/yellow-sapphire-three-stone-ring/card-look-ca75fb9a.webp",
+    "hover": "/products/yellow-sapphire-three-stone-ring/card-look-alt-2f2dba3d.webp"
+  },
+  "sunburst-halo-ring": {
+    "images": [
+      "/products/sunburst-halo-ring/look-1-4ec78b83.webp",
+      "/products/sunburst-halo-ring/look-2-3ce8edea.webp",
+      "/products/sunburst-halo-ring/look-3-7ac31fde.webp",
+      "/products/sunburst-halo-ring/look-4-a9da829c.webp",
+      "/products/sunburst-halo-ring/look-5-2e8021e6.webp"
+    ],
+    "card": "/products/sunburst-halo-ring/card-look-947a26aa.webp",
+    "hover": "/products/sunburst-halo-ring/card-look-alt-90f156da.webp"
+  },
+  "triple-row-solitaire-ring": {
+    "images": [
+      "/products/triple-row-solitaire-ring/look-1-123046f8.webp",
+      "/products/triple-row-solitaire-ring/look-2-98b27a52.webp",
+      "/products/triple-row-solitaire-ring/look-3-85198e0d.webp",
+      "/products/triple-row-solitaire-ring/look-4-242ba7be.webp",
+      "/products/triple-row-solitaire-ring/look-5-cad6533b.webp"
+    ],
+    "card": "/products/triple-row-solitaire-ring/card-look-0136a05e.webp",
+    "hover": "/products/triple-row-solitaire-ring/card-look-alt-6b7ef602.webp"
+  },
+  "pink-crossover-cocktail-ring": {
+    "images": [
+      "/products/pink-crossover-cocktail-ring/look-1-a603a23b.webp",
+      "/products/pink-crossover-cocktail-ring/look-2-66b775a5.webp",
+      "/products/pink-crossover-cocktail-ring/look-3-b02ec187.webp",
+      "/products/pink-crossover-cocktail-ring/look-4-25fa0c1f.webp",
+      "/products/pink-crossover-cocktail-ring/look-5-bc7d8bcf.webp"
+    ],
+    "card": "/products/pink-crossover-cocktail-ring/card-look-76742516.webp",
+    "hover": "/products/pink-crossover-cocktail-ring/card-look-alt-e7ef087c.webp"
+  },
+  "pear-halo-ring-rose": {
+    "images": [
+      "/products/pear-halo-ring-rose/look-1-ec7bc491.webp",
+      "/products/pear-halo-ring-rose/look-2-fdcd77b2.webp",
+      "/products/pear-halo-ring-rose/look-3-bad4be00.webp",
+      "/products/pear-halo-ring-rose/look-4-4e3775c7.webp",
+      "/products/pear-halo-ring-rose/look-5-77f10a68.webp"
+    ],
+    "card": "/products/pear-halo-ring-rose/card-look-0e9a5962.webp",
+    "hover": "/products/pear-halo-ring-rose/card-look-alt-79071cef.webp"
+  },
+  "radiant-vintage-ring": {
+    "images": [
+      "/products/radiant-vintage-ring/look-1-f1a3c251.webp",
+      "/products/radiant-vintage-ring/look-2-b15d41c0.webp",
+      "/products/radiant-vintage-ring/look-3-b64c2a35.webp",
+      "/products/radiant-vintage-ring/look-4-4677f2f2.webp",
+      "/products/radiant-vintage-ring/look-5-d812beca.webp"
+    ],
+    "card": "/products/radiant-vintage-ring/card-look-453996ba.webp",
+    "hover": "/products/radiant-vintage-ring/card-look-alt-dc20294a.webp"
+  },
+  "oval-pave-solitaire-yellow": {
+    "images": [
+      "/products/oval-pave-solitaire-yellow/look-1-b2ff2307.webp",
+      "/products/oval-pave-solitaire-yellow/look-2-26bbda24.webp",
+      "/products/oval-pave-solitaire-yellow/look-3-58cafa32.webp",
+      "/products/oval-pave-solitaire-yellow/look-4-87ef40b0.webp",
+      "/products/oval-pave-solitaire-yellow/look-5-deeacc0c.webp"
+    ],
+    "card": "/products/oval-pave-solitaire-yellow/card-look-2c680833.webp",
+    "hover": "/products/oval-pave-solitaire-yellow/card-look-alt-9555555c.webp"
+  },
+  "split-shank-solitaire": {
+    "images": [
+      "/products/split-shank-solitaire/look-1-478bec55.webp",
+      "/products/split-shank-solitaire/look-2-2ebf6f8c.webp",
+      "/products/split-shank-solitaire/look-3-26d6ec07.webp",
+      "/products/split-shank-solitaire/look-4-11987e4a.webp",
+      "/products/split-shank-solitaire/look-5-9c1db7ad.webp"
+    ],
+    "card": "/products/split-shank-solitaire/card-look-624fdbde.webp",
+    "hover": "/products/split-shank-solitaire/card-look-alt-d5d7b754.webp"
+  },
+  "emerald-cut-halo-ring": {
+    "images": [
+      "/products/emerald-cut-halo-ring/look-1-00ee2ea8.webp",
+      "/products/emerald-cut-halo-ring/look-2-89403565.webp",
+      "/products/emerald-cut-halo-ring/look-3-a5025851.webp",
+      "/products/emerald-cut-halo-ring/look-4-c35c288a.webp",
+      "/products/emerald-cut-halo-ring/look-5-ac216051.webp"
+    ],
+    "card": "/products/emerald-cut-halo-ring/card-look-c5394172.webp",
+    "hover": "/products/emerald-cut-halo-ring/card-look-alt-a6e4b591.webp"
+  },
+  "sculpted-pave-ring": {
+    "images": [
+      "/products/sculpted-pave-ring/look-1-8d26d199.webp",
+      "/products/sculpted-pave-ring/look-2-6b5fde7c.webp",
+      "/products/sculpted-pave-ring/look-3-f8cca71b.webp",
+      "/products/sculpted-pave-ring/look-4-83c09b9a.webp",
+      "/products/sculpted-pave-ring/look-5-8aef40dc.webp"
+    ],
+    "card": "/products/sculpted-pave-ring/card-look-28b452b3.webp",
+    "hover": "/products/sculpted-pave-ring/card-look-alt-8156cf56.webp"
+  },
+  "classic-solitaire-yellow": {
+    "images": [
+      "/products/classic-solitaire-yellow/look-1-0edd6bc8.webp",
+      "/products/classic-solitaire-yellow/look-2-5a07a5e4.webp",
+      "/products/classic-solitaire-yellow/look-3-19e5c5de.webp",
+      "/products/classic-solitaire-yellow/look-4-57b16db7.webp",
+      "/products/classic-solitaire-yellow/look-5-19109031.webp"
+    ],
+    "card": "/products/classic-solitaire-yellow/card-look-0c3dcc02.webp",
+    "hover": "/products/classic-solitaire-yellow/card-look-alt-d83daa91.webp"
+  },
+  "pave-solitaire-yellow": {
+    "images": [
+      "/products/pave-solitaire-yellow/look-1-94eb5210.webp",
+      "/products/pave-solitaire-yellow/look-2-89761537.webp",
+      "/products/pave-solitaire-yellow/look-3-c0195585.webp",
+      "/products/pave-solitaire-yellow/look-4-c269097d.webp",
+      "/products/pave-solitaire-yellow/look-5-2ec59136.webp"
+    ],
+    "card": "/products/pave-solitaire-yellow/card-look-8ddb02fb.webp",
+    "hover": "/products/pave-solitaire-yellow/card-look-alt-bbaaf943.webp"
+  },
+  "marquise-bypass-ring": {
+    "images": [
+      "/products/marquise-bypass-ring/look-1-0ad5dbe3.webp",
+      "/products/marquise-bypass-ring/look-2-7553e184.webp",
+      "/products/marquise-bypass-ring/look-3-5ad990c7.webp",
+      "/products/marquise-bypass-ring/look-4-98aa19ab.webp",
+      "/products/marquise-bypass-ring/look-5-cd2f67c6.webp"
+    ],
+    "card": "/products/marquise-bypass-ring/card-look-1a294541.webp",
+    "hover": "/products/marquise-bypass-ring/card-look-alt-bcf1dc88.webp"
+  },
+  "emerald-three-stone-white": {
+    "images": [
+      "/products/emerald-three-stone-white/look-1-563fe075.webp",
+      "/products/emerald-three-stone-white/look-2-b13479dc.webp",
+      "/products/emerald-three-stone-white/look-3-5b5aefeb.webp",
+      "/products/emerald-three-stone-white/look-4-2c4deb18.webp",
+      "/products/emerald-three-stone-white/look-5-f4377677.webp"
+    ],
+    "card": "/products/emerald-three-stone-white/card-look-7ed769f3.webp",
+    "hover": "/products/emerald-three-stone-white/card-look-alt-2664aba2.webp"
+  },
+  "rainbow-baguette-band": {
+    "images": [
+      "/products/rainbow-baguette-band/look-1-f46ea56a.webp",
+      "/products/rainbow-baguette-band/look-2-9d1de6ee.webp",
+      "/products/rainbow-baguette-band/look-3-d0a60c7d.webp",
+      "/products/rainbow-baguette-band/look-4-37ca0091.webp",
+      "/products/rainbow-baguette-band/look-5-3c433b65.webp"
+    ],
+    "card": "/products/rainbow-baguette-band/card-look-af65b6f0.webp",
+    "hover": "/products/rainbow-baguette-band/card-look-alt-75612b62.webp"
+  },
+  "channel-band-rose": {
+    "images": [
+      "/products/channel-band-rose/look-1-eb55a3ff.webp",
+      "/products/channel-band-rose/look-2-419964b6.webp",
+      "/products/channel-band-rose/look-3-873f5185.webp",
+      "/products/channel-band-rose/look-4-91885f29.webp",
+      "/products/channel-band-rose/look-5-9291f0d9.webp"
+    ],
+    "card": "/products/channel-band-rose/card-look-54018dc0.webp",
+    "hover": "/products/channel-band-rose/card-look-alt-b44090fa.webp"
+  },
+  "x-link-eternity-ring": {
+    "images": [
+      "/products/x-link-eternity-ring/look-1-8081322b.webp",
+      "/products/x-link-eternity-ring/look-2-583389fe.webp",
+      "/products/x-link-eternity-ring/look-3-47a3770a.webp",
+      "/products/x-link-eternity-ring/look-4-adcecc7f.webp",
+      "/products/x-link-eternity-ring/look-5-01841a77.webp"
+    ],
+    "card": "/products/x-link-eternity-ring/card-look-2bd0e1c3.webp",
+    "hover": "/products/x-link-eternity-ring/card-look-alt-daa7cec4.webp"
+  },
+  "twin-halo-split-ring": {
+    "images": [
+      "/products/twin-halo-split-ring/look-1-f6fcf67a.webp",
+      "/products/twin-halo-split-ring/look-2-35f16caa.webp",
+      "/products/twin-halo-split-ring/look-3-763773b4.webp",
+      "/products/twin-halo-split-ring/look-4-2af94bb8.webp",
+      "/products/twin-halo-split-ring/look-5-00f984c9.webp"
+    ],
+    "card": "/products/twin-halo-split-ring/card-look-2e7ec23c.webp",
+    "hover": "/products/twin-halo-split-ring/card-look-alt-23e167a0.webp"
+  },
+  "oval-hidden-halo-yellow": {
+    "images": [
+      "/products/oval-hidden-halo-yellow/look-1-a1457ea5.webp",
+      "/products/oval-hidden-halo-yellow/look-2-41100dac.webp",
+      "/products/oval-hidden-halo-yellow/look-3-7a5128a8.webp",
+      "/products/oval-hidden-halo-yellow/look-4-23e5f8d7.webp",
+      "/products/oval-hidden-halo-yellow/look-5-8b2e2072.webp"
+    ],
+    "card": "/products/oval-hidden-halo-yellow/card-look-c4bcedcd.webp",
+    "hover": "/products/oval-hidden-halo-yellow/card-look-alt-46513f9e.webp"
+  },
+  "east-west-emerald-band": {
+    "images": [
+      "/products/east-west-emerald-band/look-1-42767fce.webp",
+      "/products/east-west-emerald-band/look-2-40901e6a.webp",
+      "/products/east-west-emerald-band/look-3-22722bd8.webp",
+      "/products/east-west-emerald-band/look-4-cd8c52d8.webp",
+      "/products/east-west-emerald-band/look-5-4331b973.webp"
+    ],
+    "card": "/products/east-west-emerald-band/card-look-dc169080.webp",
+    "hover": "/products/east-west-emerald-band/card-look-alt-0303b103.webp"
+  },
+  "princess-tension-band-white": {
+    "images": [
+      "/products/princess-tension-band-white/look-1-33d1b83c.webp",
+      "/products/princess-tension-band-white/look-2-56688ab6.webp",
+      "/products/princess-tension-band-white/look-3-660714f6.webp",
+      "/products/princess-tension-band-white/look-4-09e812a7.webp",
+      "/products/princess-tension-band-white/look-5-c7fe19c4.webp"
+    ],
+    "card": "/products/princess-tension-band-white/card-look-262af3e1.webp",
+    "hover": "/products/princess-tension-band-white/card-look-alt-0ba3b151.webp"
+  },
+  "toi-et-moi-pear-radiant": {
+    "images": [
+      "/products/toi-et-moi-pear-radiant/look-1-625caebf.webp",
+      "/products/toi-et-moi-pear-radiant/look-2-cec7efb1.webp",
+      "/products/toi-et-moi-pear-radiant/look-3-374f39c5.webp",
+      "/products/toi-et-moi-pear-radiant/look-4-0674ae06.webp",
+      "/products/toi-et-moi-pear-radiant/look-5-4e56c5b1.webp"
+    ],
+    "card": "/products/toi-et-moi-pear-radiant/card-look-22221d61.webp",
+    "hover": "/products/toi-et-moi-pear-radiant/card-look-alt-c0f830c4.webp"
+  },
+  "asscher-pave-ring-white": {
+    "images": [
+      "/products/asscher-pave-ring-white/look-1-217529ec.webp",
+      "/products/asscher-pave-ring-white/look-2-c2f88f39.webp",
+      "/products/asscher-pave-ring-white/look-3-5f255754.webp",
+      "/products/asscher-pave-ring-white/look-4-4e43e13e.webp",
+      "/products/asscher-pave-ring-white/look-5-33f7d754.webp"
+    ],
+    "card": "/products/asscher-pave-ring-white/card-look-72d0442c.webp",
+    "hover": "/products/asscher-pave-ring-white/card-look-alt-3adecbc9.webp"
+  },
+  "classic-tennis-bracelet-white": {
+    "images": [
+      "/products/classic-tennis-bracelet-white/look-1-45787029.webp",
+      "/products/classic-tennis-bracelet-white/look-2-e2ca3c7d.webp",
+      "/products/classic-tennis-bracelet-white/look-3-cad16709.webp",
+      "/products/classic-tennis-bracelet-white/look-4-c4898c70.webp",
+      "/products/classic-tennis-bracelet-white/look-5-04e2c346.webp"
+    ],
+    "card": "/products/classic-tennis-bracelet-white/card-look-0ba7229d.webp",
+    "hover": "/products/classic-tennis-bracelet-white/card-look-alt-1f2198b7.webp"
+  },
+  "rainbow-emerald-cut-bracelet": {
+    "images": [
+      "/products/rainbow-emerald-cut-bracelet/look-1-4fdf531e.webp",
+      "/products/rainbow-emerald-cut-bracelet/look-2-a2ecc592.webp",
+      "/products/rainbow-emerald-cut-bracelet/look-3-f2ab2784.webp",
+      "/products/rainbow-emerald-cut-bracelet/look-4-3ba45c48.webp",
+      "/products/rainbow-emerald-cut-bracelet/look-5-d01bb0c0.webp"
+    ],
+    "card": "/products/rainbow-emerald-cut-bracelet/card-look-44507006.webp",
+    "hover": "/products/rainbow-emerald-cut-bracelet/card-look-alt-af351724.webp"
+  },
+  "slim-tennis-bracelet-white": {
+    "images": [
+      "/products/slim-tennis-bracelet-white/look-1-fd59f167.webp",
+      "/products/slim-tennis-bracelet-white/look-2-708b4f3f.webp",
+      "/products/slim-tennis-bracelet-white/look-3-7d34e5f0.webp",
+      "/products/slim-tennis-bracelet-white/look-4-4ad002b7.webp",
+      "/products/slim-tennis-bracelet-white/look-5-e80a0239.webp"
+    ],
+    "card": "/products/slim-tennis-bracelet-white/card-look-0476a325.webp",
+    "hover": "/products/slim-tennis-bracelet-white/card-look-alt-e9653f6a.webp"
+  },
+  "scatter-cut-bracelet-yellow": {
+    "images": [
+      "/products/scatter-cut-bracelet-yellow/look-1-a8921cf2.webp",
+      "/products/scatter-cut-bracelet-yellow/look-2-e80b003a.webp",
+      "/products/scatter-cut-bracelet-yellow/look-3-4120371f.webp",
+      "/products/scatter-cut-bracelet-yellow/look-4-381a241a.webp",
+      "/products/scatter-cut-bracelet-yellow/look-5-9add859c.webp"
+    ],
+    "card": "/products/scatter-cut-bracelet-yellow/card-look-defb137d.webp",
+    "hover": "/products/scatter-cut-bracelet-yellow/card-look-alt-f417fa77.webp"
+  },
+  "double-row-tennis-bracelet-white": {
+    "images": [
+      "/products/double-row-tennis-bracelet-white/look-1-f4d1fffd.webp",
+      "/products/double-row-tennis-bracelet-white/look-2-1c8b68ea.webp",
+      "/products/double-row-tennis-bracelet-white/look-3-d120cd55.webp",
+      "/products/double-row-tennis-bracelet-white/look-4-d5f562db.webp",
+      "/products/double-row-tennis-bracelet-white/look-5-7cd67f18.webp"
+    ],
+    "card": "/products/double-row-tennis-bracelet-white/card-look-6ea0535b.webp",
+    "hover": "/products/double-row-tennis-bracelet-white/card-look-alt-f929cf7b.webp"
+  },
+  "rainbow-tennis-bracelet": {
+    "images": [
+      "/products/rainbow-tennis-bracelet/look-1-fa1a9122.webp",
+      "/products/rainbow-tennis-bracelet/look-2-5a858c07.webp",
+      "/products/rainbow-tennis-bracelet/look-3-ab7fcf3d.webp",
+      "/products/rainbow-tennis-bracelet/look-4-9779d12d.webp",
+      "/products/rainbow-tennis-bracelet/look-5-a4943e07.webp"
+    ],
+    "card": "/products/rainbow-tennis-bracelet/card-look-4e695a78.webp",
+    "hover": "/products/rainbow-tennis-bracelet/card-look-alt-fd76bb48.webp"
+  },
+  "classic-tennis-bracelet-yellow": {
+    "images": [
+      "/products/classic-tennis-bracelet-yellow/look-1-b0d73380.webp",
+      "/products/classic-tennis-bracelet-yellow/look-2-306ffeae.webp",
+      "/products/classic-tennis-bracelet-yellow/look-3-105800b9.webp",
+      "/products/classic-tennis-bracelet-yellow/look-4-6edf6c25.webp",
+      "/products/classic-tennis-bracelet-yellow/look-5-ce8ff7a0.webp"
+    ],
+    "card": "/products/classic-tennis-bracelet-yellow/card-look-91717e2b.webp",
+    "hover": "/products/classic-tennis-bracelet-yellow/card-look-alt-7a1f2ff3.webp"
+  },
+  "double-row-tennis-bracelet-rose": {
+    "images": [
+      "/products/double-row-tennis-bracelet-rose/look-1-c0a90ddc.webp",
+      "/products/double-row-tennis-bracelet-rose/look-2-e3064c9e.webp",
+      "/products/double-row-tennis-bracelet-rose/look-3-6f47e64f.webp",
+      "/products/double-row-tennis-bracelet-rose/look-4-387b3c69.webp",
+      "/products/double-row-tennis-bracelet-rose/look-5-a89b69cc.webp"
+    ],
+    "card": "/products/double-row-tennis-bracelet-rose/card-look-00a370c8.webp",
+    "hover": "/products/double-row-tennis-bracelet-rose/card-look-alt-1642d749.webp"
+  },
+  "illusion-tennis-bracelet-yellow": {
+    "images": [
+      "/products/illusion-tennis-bracelet-yellow/look-1-3c45e9b6.webp",
+      "/products/illusion-tennis-bracelet-yellow/look-2-f8aec3b6.webp",
+      "/products/illusion-tennis-bracelet-yellow/look-3-abffa10e.webp",
+      "/products/illusion-tennis-bracelet-yellow/look-4-aa165c30.webp",
+      "/products/illusion-tennis-bracelet-yellow/look-5-09a843c4.webp"
+    ],
+    "card": "/products/illusion-tennis-bracelet-yellow/card-look-cd912626.webp",
+    "hover": "/products/illusion-tennis-bracelet-yellow/card-look-alt-e7cf5b76.webp"
+  },
+  "pink-baguette-cluster-bracelet": {
+    "images": [
+      "/products/pink-baguette-cluster-bracelet/look-1-c87c20e7.webp",
+      "/products/pink-baguette-cluster-bracelet/look-2-96cb511f.webp",
+      "/products/pink-baguette-cluster-bracelet/look-3-ff574b44.webp",
+      "/products/pink-baguette-cluster-bracelet/look-4-a2b53b42.webp",
+      "/products/pink-baguette-cluster-bracelet/look-5-cf50281b.webp"
+    ],
+    "card": "/products/pink-baguette-cluster-bracelet/card-look-5ce85e9a.webp",
+    "hover": "/products/pink-baguette-cluster-bracelet/card-look-alt-299f872d.webp"
+  },
+  "baguette-round-tennis-bracelet": {
+    "images": [
+      "/products/baguette-round-tennis-bracelet/look-1-1980997a.webp",
+      "/products/baguette-round-tennis-bracelet/look-2-71971d0f.webp",
+      "/products/baguette-round-tennis-bracelet/look-3-6c08ad4a.webp",
+      "/products/baguette-round-tennis-bracelet/look-4-09eac2b1.webp",
+      "/products/baguette-round-tennis-bracelet/look-5-ef187e23.webp"
+    ],
+    "card": "/products/baguette-round-tennis-bracelet/card-look-663ba4f5.webp",
+    "hover": "/products/baguette-round-tennis-bracelet/card-look-alt-16724c0e.webp"
+  },
+  "bezel-station-link-bracelet": {
+    "images": [
+      "/products/bezel-station-link-bracelet/look-1-845cdc6c.webp",
+      "/products/bezel-station-link-bracelet/look-2-5dff3ec4.webp",
+      "/products/bezel-station-link-bracelet/look-3-88ade6b9.webp",
+      "/products/bezel-station-link-bracelet/look-4-096b1f4d.webp",
+      "/products/bezel-station-link-bracelet/look-5-ea537584.webp"
+    ],
+    "card": "/products/bezel-station-link-bracelet/card-look-f13e2502.webp",
+    "hover": "/products/bezel-station-link-bracelet/card-look-alt-55257d48.webp"
+  },
+  "marquise-garland-bracelet": {
+    "images": [
+      "/products/marquise-garland-bracelet/look-1-6ccfd4e9.webp",
+      "/products/marquise-garland-bracelet/look-2-fd5aa982.webp",
+      "/products/marquise-garland-bracelet/look-3-e0c31cd5.webp",
+      "/products/marquise-garland-bracelet/look-4-9473f53a.webp",
+      "/products/marquise-garland-bracelet/look-5-bca6a6d3.webp"
+    ],
+    "card": "/products/marquise-garland-bracelet/card-look-480f5f18.webp",
+    "hover": "/products/marquise-garland-bracelet/card-look-alt-d9483986.webp"
+  },
+  "flexible-tennis-bangle-yellow": {
+    "images": [
+      "/products/flexible-tennis-bangle-yellow/look-1-c58bb738.webp",
+      "/products/flexible-tennis-bangle-yellow/look-2-ee486301.webp",
+      "/products/flexible-tennis-bangle-yellow/look-3-1edc6b70.webp",
+      "/products/flexible-tennis-bangle-yellow/look-4-35787017.webp",
+      "/products/flexible-tennis-bangle-yellow/look-5-a99bae70.webp"
+    ],
+    "card": "/products/flexible-tennis-bangle-yellow/card-look-abd07237.webp",
+    "hover": "/products/flexible-tennis-bangle-yellow/card-look-alt-60cc2e07.webp"
+  },
+  "pave-bar-bangle-yellow": {
+    "images": [
+      "/products/pave-bar-bangle-yellow/look-1-580c959a.webp",
+      "/products/pave-bar-bangle-yellow/look-2-9c2f4fe1.webp",
+      "/products/pave-bar-bangle-yellow/look-3-d4cf3fb4.webp",
+      "/products/pave-bar-bangle-yellow/look-4-ac95ac76.webp",
+      "/products/pave-bar-bangle-yellow/look-5-2bdb6d13.webp"
+    ],
+    "card": "/products/pave-bar-bangle-yellow/card-look-7ba4fa0c.webp",
+    "hover": "/products/pave-bar-bangle-yellow/card-look-alt-c64d01ef.webp"
+  },
+  "slim-tennis-bangle-yellow": {
+    "images": [
+      "/products/slim-tennis-bangle-yellow/look-1-e63e8049.webp",
+      "/products/slim-tennis-bangle-yellow/look-2-47fd0088.webp",
+      "/products/slim-tennis-bangle-yellow/look-3-1e0a2d53.webp",
+      "/products/slim-tennis-bangle-yellow/look-4-561682d6.webp",
+      "/products/slim-tennis-bangle-yellow/look-5-443f6d5a.webp"
+    ],
+    "card": "/products/slim-tennis-bangle-yellow/card-look-3a0e1e02.webp",
+    "hover": "/products/slim-tennis-bangle-yellow/card-look-alt-ffc3a3fb.webp"
+  },
+  "wave-cluster-bangle": {
+    "images": [
+      "/products/wave-cluster-bangle/look-1-43661c86.webp",
+      "/products/wave-cluster-bangle/look-2-951a7b76.webp",
+      "/products/wave-cluster-bangle/look-3-666ebe03.webp",
+      "/products/wave-cluster-bangle/look-4-63d53f25.webp",
+      "/products/wave-cluster-bangle/look-5-153bcf4a.webp"
+    ],
+    "card": "/products/wave-cluster-bangle/card-look-43639894.webp",
+    "hover": "/products/wave-cluster-bangle/card-look-alt-5a02aac0.webp"
+  },
+  "slim-tennis-bangle-white": {
+    "images": [
+      "/products/slim-tennis-bangle-white/look-1-de6243d0.webp",
+      "/products/slim-tennis-bangle-white/look-2-3cee130f.webp",
+      "/products/slim-tennis-bangle-white/look-3-11fc9cc6.webp",
+      "/products/slim-tennis-bangle-white/look-4-4bf49301.webp",
+      "/products/slim-tennis-bangle-white/look-5-5e418909.webp"
+    ],
+    "card": "/products/slim-tennis-bangle-white/card-look-c913ea4d.webp",
+    "hover": "/products/slim-tennis-bangle-white/card-look-alt-38b66c44.webp"
+  },
+  "t-bar-diamond-bangle": {
+    "images": [
+      "/products/t-bar-diamond-bangle/look-1-c87754a2.webp",
+      "/products/t-bar-diamond-bangle/look-2-00b035be.webp",
+      "/products/t-bar-diamond-bangle/look-3-a1f68a59.webp",
+      "/products/t-bar-diamond-bangle/look-4-475ee7e3.webp",
+      "/products/t-bar-diamond-bangle/look-5-cfb3fe57.webp"
+    ],
+    "card": "/products/t-bar-diamond-bangle/card-look-b5b83db3.webp",
+    "hover": "/products/t-bar-diamond-bangle/card-look-alt-20742f78.webp"
+  },
+  "crown-set-bangle": {
+    "images": [
+      "/products/crown-set-bangle/look-1-bd6a8370.webp",
+      "/products/crown-set-bangle/look-2-d714569b.webp",
+      "/products/crown-set-bangle/look-3-c9ba9914.webp",
+      "/products/crown-set-bangle/look-4-4db5d478.webp",
+      "/products/crown-set-bangle/look-5-eb397180.webp"
+    ],
+    "card": "/products/crown-set-bangle/card-look-6dc50b52.webp",
+    "hover": "/products/crown-set-bangle/card-look-alt-15a476f3.webp"
+  },
+  "channel-eternity-bangle": {
+    "images": [
+      "/products/channel-eternity-bangle/look-1-649b84a5.webp",
+      "/products/channel-eternity-bangle/look-2-c4cad397.webp",
+      "/products/channel-eternity-bangle/look-3-a50d49f5.webp",
+      "/products/channel-eternity-bangle/look-4-0530c4bf.webp",
+      "/products/channel-eternity-bangle/look-5-153989e5.webp"
+    ],
+    "card": "/products/channel-eternity-bangle/card-look-78dc3950.webp",
+    "hover": "/products/channel-eternity-bangle/card-look-alt-368439c1.webp"
+  },
+  "graduated-bar-pendant": {
+    "images": [
+      "/products/graduated-bar-pendant/look-1-00ac252f.webp",
+      "/products/graduated-bar-pendant/look-2-f16e5ee5.webp",
+      "/products/graduated-bar-pendant/look-3-fc16f17b.webp",
+      "/products/graduated-bar-pendant/look-4-b364f177.webp",
+      "/products/graduated-bar-pendant/look-5-b5a3828a.webp"
+    ],
+    "card": "/products/graduated-bar-pendant/card-look-2f76bc6e.webp",
+    "hover": "/products/graduated-bar-pendant/card-look-alt-061081b2.webp"
+  },
+  "open-circle-cluster-pendant": {
+    "images": [
+      "/products/open-circle-cluster-pendant/look-1-9d0303ef.webp",
+      "/products/open-circle-cluster-pendant/look-2-4c88af34.webp",
+      "/products/open-circle-cluster-pendant/look-3-f9d737bd.webp",
+      "/products/open-circle-cluster-pendant/look-4-133bb7c0.webp",
+      "/products/open-circle-cluster-pendant/look-5-6bc5df34.webp"
+    ],
+    "card": "/products/open-circle-cluster-pendant/card-look-495504c6.webp",
+    "hover": "/products/open-circle-cluster-pendant/card-look-alt-5b453980.webp"
+  },
+  "rainbow-sapphire-bar-necklace": {
+    "images": [
+      "/products/rainbow-sapphire-bar-necklace/look-1-8a91c993.webp",
+      "/products/rainbow-sapphire-bar-necklace/look-2-372ae484.webp",
+      "/products/rainbow-sapphire-bar-necklace/look-3-10354769.webp",
+      "/products/rainbow-sapphire-bar-necklace/look-4-84e6d557.webp",
+      "/products/rainbow-sapphire-bar-necklace/look-5-e42ce266.webp"
+    ],
+    "card": "/products/rainbow-sapphire-bar-necklace/card-look-7a983b94.webp",
+    "hover": "/products/rainbow-sapphire-bar-necklace/card-look-alt-65bf6c2a.webp"
+  },
+  "two-stone-drop-pendant": {
+    "images": [
+      "/products/two-stone-drop-pendant/look-1-6f32c9cc.webp",
+      "/products/two-stone-drop-pendant/look-2-3514f3d1.webp",
+      "/products/two-stone-drop-pendant/look-3-a9c5adac.webp",
+      "/products/two-stone-drop-pendant/look-4-043e24d7.webp",
+      "/products/two-stone-drop-pendant/look-5-a0f4c963.webp"
+    ],
+    "card": "/products/two-stone-drop-pendant/card-look-35bc47ab.webp",
+    "hover": "/products/two-stone-drop-pendant/card-look-alt-147c6d71.webp"
+  },
+  "wishbone-solitaire-pendant": {
+    "images": [
+      "/products/wishbone-solitaire-pendant/look-1-68535d45.webp",
+      "/products/wishbone-solitaire-pendant/look-2-2cbbdd7a.webp",
+      "/products/wishbone-solitaire-pendant/look-3-4dbbf7d9.webp",
+      "/products/wishbone-solitaire-pendant/look-4-c214037e.webp",
+      "/products/wishbone-solitaire-pendant/look-5-351431ed.webp"
+    ],
+    "card": "/products/wishbone-solitaire-pendant/card-look-69bc3b87.webp",
+    "hover": "/products/wishbone-solitaire-pendant/card-look-alt-908bbcc1.webp"
+  },
+  "double-circle-halo-pendant": {
+    "images": [
+      "/products/double-circle-halo-pendant/look-1-bc4b360b.webp",
+      "/products/double-circle-halo-pendant/look-2-a0cf5247.webp",
+      "/products/double-circle-halo-pendant/look-3-2f5597dc.webp",
+      "/products/double-circle-halo-pendant/look-4-f6d15f51.webp",
+      "/products/double-circle-halo-pendant/look-5-c161be1b.webp"
+    ],
+    "card": "/products/double-circle-halo-pendant/card-look-07f86ded.webp",
+    "hover": "/products/double-circle-halo-pendant/card-look-alt-9f8f27d8.webp"
+  },
+  "pear-halo-pendant": {
+    "images": [
+      "/products/pear-halo-pendant/look-1-db009dbe.webp",
+      "/products/pear-halo-pendant/look-2-05fbb16f.webp",
+      "/products/pear-halo-pendant/look-3-21816706.webp",
+      "/products/pear-halo-pendant/look-4-5c659777.webp",
+      "/products/pear-halo-pendant/look-5-e4e952f7.webp"
+    ],
+    "card": "/products/pear-halo-pendant/card-look-b74a9b5f.webp",
+    "hover": "/products/pear-halo-pendant/card-look-alt-9d6f46b1.webp"
+  },
+  "swan-pendant": {
+    "images": [
+      "/products/swan-pendant/look-1-1f3a5069.webp",
+      "/products/swan-pendant/look-2-1c5946b6.webp",
+      "/products/swan-pendant/look-3-bd28ce33.webp",
+      "/products/swan-pendant/look-4-534bca95.webp",
+      "/products/swan-pendant/look-5-58915cd4.webp"
+    ],
+    "card": "/products/swan-pendant/card-look-f213e2f6.webp",
+    "hover": "/products/swan-pendant/card-look-alt-be9b25b7.webp"
+  },
+  "oval-solitaire-pendant": {
+    "images": [
+      "/products/oval-solitaire-pendant/look-1-1d3b1924.webp",
+      "/products/oval-solitaire-pendant/look-2-90f8f150.webp",
+      "/products/oval-solitaire-pendant/look-3-0f2fcf0b.webp",
+      "/products/oval-solitaire-pendant/look-4-240d8370.webp",
+      "/products/oval-solitaire-pendant/look-5-d54fb1c1.webp"
+    ],
+    "card": "/products/oval-solitaire-pendant/card-look-a0bdc3a2.webp",
+    "hover": "/products/oval-solitaire-pendant/card-look-alt-f8191ad0.webp"
+  },
+  "petal-cluster-pendant": {
+    "images": [
+      "/products/petal-cluster-pendant/look-1-8f2cd242.webp",
+      "/products/petal-cluster-pendant/look-2-bc8e8fac.webp",
+      "/products/petal-cluster-pendant/look-3-6bcf3ea0.webp",
+      "/products/petal-cluster-pendant/look-4-2906ac61.webp",
+      "/products/petal-cluster-pendant/look-5-20d6c4b7.webp"
+    ],
+    "card": "/products/petal-cluster-pendant/card-look-b91a05d0.webp",
+    "hover": "/products/petal-cluster-pendant/card-look-alt-44268375.webp"
+  },
+  "pear-solitaire-pendant-rose": {
+    "images": [
+      "/products/pear-solitaire-pendant-rose/look-1-d50d0649.webp",
+      "/products/pear-solitaire-pendant-rose/look-2-08727993.webp",
+      "/products/pear-solitaire-pendant-rose/look-3-90782f5c.webp",
+      "/products/pear-solitaire-pendant-rose/look-4-a18b38ce.webp",
+      "/products/pear-solitaire-pendant-rose/look-5-3bf3f93e.webp"
+    ],
+    "card": "/products/pear-solitaire-pendant-rose/card-look-2fb8af32.webp",
+    "hover": "/products/pear-solitaire-pendant-rose/card-look-alt-b1f0d433.webp"
+  },
+  "rainbow-wave-pendant": {
+    "images": [
+      "/products/rainbow-wave-pendant/look-1-bbc757f1.webp",
+      "/products/rainbow-wave-pendant/look-2-8af73373.webp",
+      "/products/rainbow-wave-pendant/look-3-95e17dcb.webp",
+      "/products/rainbow-wave-pendant/look-4-15702cc1.webp",
+      "/products/rainbow-wave-pendant/look-5-195ef3e2.webp"
+    ],
+    "card": "/products/rainbow-wave-pendant/card-look-43c91126.webp",
+    "hover": "/products/rainbow-wave-pendant/card-look-alt-49658efc.webp"
+  },
+  "pink-cushion-halo-pendant": {
+    "images": [
+      "/products/pink-cushion-halo-pendant/look-1-602b2c9b.webp",
+      "/products/pink-cushion-halo-pendant/look-2-4e1ae221.webp",
+      "/products/pink-cushion-halo-pendant/look-3-40d5a7d6.webp",
+      "/products/pink-cushion-halo-pendant/look-4-7cdeec07.webp",
+      "/products/pink-cushion-halo-pendant/look-5-171a225c.webp"
+    ],
+    "card": "/products/pink-cushion-halo-pendant/card-look-7d39acee.webp",
+    "hover": "/products/pink-cushion-halo-pendant/card-look-alt-605fd2b5.webp"
+  },
+  "cushion-solitaire-pendant": {
+    "images": [
+      "/products/cushion-solitaire-pendant/look-1-71c40cce.webp",
+      "/products/cushion-solitaire-pendant/look-2-1907d785.webp",
+      "/products/cushion-solitaire-pendant/look-3-fa75a076.webp",
+      "/products/cushion-solitaire-pendant/look-4-87f48de6.webp",
+      "/products/cushion-solitaire-pendant/look-5-748bebee.webp"
+    ],
+    "card": "/products/cushion-solitaire-pendant/card-look-e0d6823f.webp",
+    "hover": "/products/cushion-solitaire-pendant/card-look-alt-30f96da8.webp"
+  },
+  "ruby-halo-pendant": {
+    "images": [
+      "/products/ruby-halo-pendant/look-1-f3e916bf.webp",
+      "/products/ruby-halo-pendant/look-2-2c77df08.webp",
+      "/products/ruby-halo-pendant/look-3-d98a32ed.webp",
+      "/products/ruby-halo-pendant/look-4-9099ef71.webp",
+      "/products/ruby-halo-pendant/look-5-cba4aefa.webp"
+    ],
+    "card": "/products/ruby-halo-pendant/card-look-26729adf.webp",
+    "hover": "/products/ruby-halo-pendant/card-look-alt-b2325685.webp"
+  },
+  "swirl-pave-pendant": {
+    "images": [
+      "/products/swirl-pave-pendant/look-1-4d3ee138.webp",
+      "/products/swirl-pave-pendant/look-2-9bf622ea.webp",
+      "/products/swirl-pave-pendant/look-3-9f59fbd3.webp",
+      "/products/swirl-pave-pendant/look-4-846c0134.webp",
+      "/products/swirl-pave-pendant/look-5-fa3b6943.webp"
+    ],
+    "card": "/products/swirl-pave-pendant/card-look-6bbf34d6.webp",
+    "hover": "/products/swirl-pave-pendant/card-look-alt-82185068.webp"
+  },
+  "emerald-halo-pendant": {
+    "images": [
+      "/products/emerald-halo-pendant/look-1-f7d1fa65.webp",
+      "/products/emerald-halo-pendant/look-2-e1c4548d.webp",
+      "/products/emerald-halo-pendant/look-3-188325db.webp",
+      "/products/emerald-halo-pendant/look-4-ef30d7d9.webp",
+      "/products/emerald-halo-pendant/look-5-ce6de504.webp"
+    ],
+    "card": "/products/emerald-halo-pendant/card-look-6a61bb68.webp",
+    "hover": "/products/emerald-halo-pendant/card-look-alt-a3220bec.webp"
+  },
+  "citrine-halo-pendant": {
+    "images": [
+      "/products/citrine-halo-pendant/look-1-d062cec5.webp",
+      "/products/citrine-halo-pendant/look-2-526fef20.webp",
+      "/products/citrine-halo-pendant/look-3-517db8bb.webp",
+      "/products/citrine-halo-pendant/look-4-2fcf7c3e.webp",
+      "/products/citrine-halo-pendant/look-5-4ebf5567.webp"
+    ],
+    "card": "/products/citrine-halo-pendant/card-look-9b590b8b.webp",
+    "hover": "/products/citrine-halo-pendant/card-look-alt-c9d5491a.webp"
+  },
+  "pink-round-halo-pendant": {
+    "images": [
+      "/products/pink-round-halo-pendant/look-1-31b32332.webp",
+      "/products/pink-round-halo-pendant/look-2-4c882122.webp",
+      "/products/pink-round-halo-pendant/look-3-21f9454e.webp",
+      "/products/pink-round-halo-pendant/look-4-05b4ac8f.webp",
+      "/products/pink-round-halo-pendant/look-5-91613ed7.webp"
+    ],
+    "card": "/products/pink-round-halo-pendant/card-look-01157c11.webp",
+    "hover": "/products/pink-round-halo-pendant/card-look-alt-4d30e67b.webp"
+  },
+  "pink-emerald-cut-halo-pendant": {
+    "images": [
+      "/products/pink-emerald-cut-halo-pendant/look-1-5848f509.webp",
+      "/products/pink-emerald-cut-halo-pendant/look-2-b1a7bb3e.webp",
+      "/products/pink-emerald-cut-halo-pendant/look-3-0e008a33.webp",
+      "/products/pink-emerald-cut-halo-pendant/look-4-9f910612.webp",
+      "/products/pink-emerald-cut-halo-pendant/look-5-9c6658e9.webp"
+    ],
+    "card": "/products/pink-emerald-cut-halo-pendant/card-look-32e37574.webp",
+    "hover": "/products/pink-emerald-cut-halo-pendant/card-look-alt-d1bb6b6b.webp"
+  },
+  "pink-round-halo-studs": {
+    "images": [
+      "/products/pink-round-halo-studs/look-1-f63555cf.webp",
+      "/products/pink-round-halo-studs/look-2-0498cb35.webp",
+      "/products/pink-round-halo-studs/look-3-aafff93b.webp",
+      "/products/pink-round-halo-studs/look-4-d6a5ab4b.webp",
+      "/products/pink-round-halo-studs/look-5-07c9c52f.webp"
+    ],
+    "card": "/products/pink-round-halo-studs/card-look-ca4ed56d.webp",
+    "hover": "/products/pink-round-halo-studs/card-look-alt-ebb12822.webp"
+  },
+  "pink-cushion-halo-studs": {
+    "images": [
+      "/products/pink-cushion-halo-studs/look-1-91bb6225.webp",
+      "/products/pink-cushion-halo-studs/look-2-99eba92b.webp",
+      "/products/pink-cushion-halo-studs/look-3-a851d885.webp",
+      "/products/pink-cushion-halo-studs/look-4-e1d8eea3.webp",
+      "/products/pink-cushion-halo-studs/look-5-82f2ad84.webp"
+    ],
+    "card": "/products/pink-cushion-halo-studs/card-look-60d18277.webp",
+    "hover": "/products/pink-cushion-halo-studs/card-look-alt-a442982e.webp"
+  },
+  "love-knot-studs": {
+    "images": [
+      "/products/love-knot-studs/look-1-b8f32f84.webp",
+      "/products/love-knot-studs/look-2-ab9eb567.webp",
+      "/products/love-knot-studs/look-3-1062c047.webp",
+      "/products/love-knot-studs/look-4-2a377480.webp",
+      "/products/love-knot-studs/look-5-07cecdce.webp"
+    ],
+    "card": "/products/love-knot-studs/card-look-5cc5d518.webp",
+    "hover": "/products/love-knot-studs/card-look-alt-b3411bd2.webp"
+  },
+  "mixed-cluster-studs": {
+    "images": [
+      "/products/mixed-cluster-studs/look-1-a1155c2d.webp",
+      "/products/mixed-cluster-studs/look-2-9d397cd3.webp",
+      "/products/mixed-cluster-studs/look-3-af5ca270.webp",
+      "/products/mixed-cluster-studs/look-4-2f0bb136.webp",
+      "/products/mixed-cluster-studs/look-5-afe119be.webp"
+    ],
+    "card": "/products/mixed-cluster-studs/card-look-ed69827b.webp",
+    "hover": "/products/mixed-cluster-studs/card-look-alt-42ecdb37.webp"
+  },
+  "pink-emerald-cut-halo-studs": {
+    "images": [
+      "/products/pink-emerald-cut-halo-studs/look-1-40f913af.webp",
+      "/products/pink-emerald-cut-halo-studs/look-2-fbdd49f1.webp",
+      "/products/pink-emerald-cut-halo-studs/look-3-ff869440.webp",
+      "/products/pink-emerald-cut-halo-studs/look-4-a3b271b7.webp",
+      "/products/pink-emerald-cut-halo-studs/look-5-92482474.webp"
+    ],
+    "card": "/products/pink-emerald-cut-halo-studs/card-look-fb499ef9.webp",
+    "hover": "/products/pink-emerald-cut-halo-studs/card-look-alt-f3eac0b3.webp"
+  },
+  "ruby-heart-halo-studs": {
+    "images": [
+      "/products/ruby-heart-halo-studs/look-1-7dfb518d.webp",
+      "/products/ruby-heart-halo-studs/look-2-05e34805.webp",
+      "/products/ruby-heart-halo-studs/look-3-e4228d84.webp",
+      "/products/ruby-heart-halo-studs/look-4-956667dc.webp",
+      "/products/ruby-heart-halo-studs/look-5-c3c6338a.webp"
+    ],
+    "card": "/products/ruby-heart-halo-studs/card-look-6b4acf12.webp",
+    "hover": "/products/ruby-heart-halo-studs/card-look-alt-ca38d54b.webp"
+  },
+  "emerald-pear-drop-earrings": {
+    "images": [
+      "/products/emerald-pear-drop-earrings/look-1-ebe84f0d.webp",
+      "/products/emerald-pear-drop-earrings/look-2-12ba4b0a.webp",
+      "/products/emerald-pear-drop-earrings/look-3-b31f068d.webp",
+      "/products/emerald-pear-drop-earrings/look-4-a361d346.webp",
+      "/products/emerald-pear-drop-earrings/look-5-957322a5.webp"
+    ],
+    "card": "/products/emerald-pear-drop-earrings/card-look-c6fdda3e.webp",
+    "hover": "/products/emerald-pear-drop-earrings/card-look-alt-2952870b.webp"
+  },
+  "sapphire-pear-drop-earrings": {
+    "images": [
+      "/products/sapphire-pear-drop-earrings/look-1-497a2a94.webp",
+      "/products/sapphire-pear-drop-earrings/look-2-75c85c2e.webp",
+      "/products/sapphire-pear-drop-earrings/look-3-799cdf8c.webp",
+      "/products/sapphire-pear-drop-earrings/look-4-9ab8f4bf.webp",
+      "/products/sapphire-pear-drop-earrings/look-5-7782be4c.webp"
+    ],
+    "card": "/products/sapphire-pear-drop-earrings/card-look-3298ccf4.webp",
+    "hover": "/products/sapphire-pear-drop-earrings/card-look-alt-d7f652a7.webp"
+  },
+  "mint-emerald-cut-drop-earrings": {
+    "images": [
+      "/products/mint-emerald-cut-drop-earrings/look-1-71e60d93.webp",
+      "/products/mint-emerald-cut-drop-earrings/look-2-46a617d2.webp",
+      "/products/mint-emerald-cut-drop-earrings/look-3-eb4bd2f9.webp",
+      "/products/mint-emerald-cut-drop-earrings/look-4-7abcd968.webp",
+      "/products/mint-emerald-cut-drop-earrings/look-5-02433873.webp"
+    ],
+    "card": "/products/mint-emerald-cut-drop-earrings/card-look-88d30279.webp",
+    "hover": "/products/mint-emerald-cut-drop-earrings/card-look-alt-843c06b0.webp"
+  },
+  "sapphire-emerald-cut-drop-earrings": {
+    "images": [
+      "/products/sapphire-emerald-cut-drop-earrings/look-1-d03d8f1a.webp",
+      "/products/sapphire-emerald-cut-drop-earrings/look-2-9f76585e.webp",
+      "/products/sapphire-emerald-cut-drop-earrings/look-3-997ccf1e.webp",
+      "/products/sapphire-emerald-cut-drop-earrings/look-4-82bff3a2.webp",
+      "/products/sapphire-emerald-cut-drop-earrings/look-5-f1215918.webp"
+    ],
+    "card": "/products/sapphire-emerald-cut-drop-earrings/card-look-979ee598.webp",
+    "hover": "/products/sapphire-emerald-cut-drop-earrings/card-look-alt-6e319471.webp"
+  }
+}

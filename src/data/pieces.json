@@ -1,0 +1,2601 @@
+{
+    "_note": "Photographed pieces (Drive folder 'jewelery', shot DSC08094-DSC08338; second shoot 'Sky Diamond Jewellery (27-11-2026)' DSC08381-DSC08795). photos[0] = card image, photos[1] = card hover image. price null = 'Price on request' until the owner supplies prices. metal / stones are read from the photos - TO BE CONFIRMED by the owner.",
+    "pieces": [
+        {
+            "id": "cascade-pear-necklace",
+            "name": "Cascade Pear Necklace",
+            "category": "necklaces",
+            "collection": "Bridal Couture",
+            "tagline": "A shower of pear-cut light, falling to a single grand drop.",
+            "description": "Graduated strands of pear-cut lab-grown diamonds cascade from a fine collar, each one longer than the last until they meet at a single statement pear. Made to be the only jewel you need on the day you remember forever.",
+            "metal": "White gold",
+            "stones": "Pear & round lab-grown diamonds",
+            "matching": "cascade-pear-earrings",
+            "photos": [
+                "DSC08108",
+                "DSC08104",
+                "DSC08098",
+                "DSC08107",
+                "DSC08094",
+                "DSC08112"
+            ]
+        },
+        {
+            "id": "cascade-pear-earrings",
+            "name": "Cascade Pear Drop Earrings",
+            "category": "earrings",
+            "collection": "Bridal Couture",
+            "tagline": "Three pear-cut diamonds, linked to catch every turn of the head.",
+            "description": "A trio of pear-cut lab-grown diamonds, articulated so each stone moves and sparkles on its own. Designed as the companion to the Cascade Pear Necklace, and just as striking worn alone.",
+            "metal": "White gold",
+            "stones": "Pear-cut lab-grown diamonds",
+            "matching": "cascade-pear-necklace",
+            "photos": [
+                "DSC08120",
+                "DSC08100",
+                "DSC08127",
+                "DSC08121",
+                "DSC08103",
+                "DSC08122"
+            ]
+        },
+        {
+            "id": "soleil-fringe-necklace",
+            "name": "Soleil Fringe Necklace",
+            "category": "necklaces",
+            "collection": "Bridal Couture",
+            "tagline": "Sun-warmed gold, fringed with clusters of pear-cut diamonds.",
+            "description": "Clusters of pear-cut lab-grown diamonds trace a gentle V across warm yellow gold, with tiny drops that shimmer with every breath. Refined enough for every day, radiant enough for celebrations.",
+            "metal": "Yellow gold",
+            "stones": "Pear & round lab-grown diamonds",
+            "photos": [
+                "DSC08132",
+                "DSC08147",
+                "DSC08146",
+                "DSC08137",
+                "DSC08148",
+                "DSC08140"
+            ]
+        },
+        {
+            "id": "emerald-teardrop-necklace",
+            "name": "Emerald Teardrop Necklace",
+            "category": "necklaces",
+            "collection": "Bridal Couture",
+            "tagline": "A bib of diamond light, finished with a vivid green teardrop.",
+            "description": "Round lab-grown diamonds are layered into a sculpted V-shaped bib, crowned by a pear-shaped green gemstone drop framed in diamonds. A modern heirloom with a flash of colour.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds, green gemstone drop",
+            "photos": [
+                "DSC08163",
+                "DSC08164",
+                "DSC08149",
+                "DSC08165",
+                "DSC08161",
+                "DSC08155"
+            ]
+        },
+        {
+            "id": "grand-waterfall-necklace",
+            "name": "Grand Waterfall Bridal Necklace",
+            "category": "necklaces",
+            "collection": "Bridal Couture",
+            "tagline": "Hundreds of diamonds, falling like water from the collarbone.",
+            "description": "Our most dramatic creation: tiers of pear and round lab-grown diamonds fall in a deep waterfall from a supple mesh collar. A true showpiece for the bride, or for the evening you want to be remembered.",
+            "metal": "White gold",
+            "stones": "Pear & round lab-grown diamonds",
+            "photos": [
+                "DSC08198",
+                "DSC08197",
+                "DSC08208",
+                "DSC08209",
+                "DSC08200",
+                "DSC08203"
+            ]
+        },
+        {
+            "id": "graduated-riviera-necklace",
+            "name": "Graduated Riviera Necklace",
+            "category": "necklaces",
+            "collection": "Riviera",
+            "tagline": "A single line of round brilliants, growing towards the heart.",
+            "description": "Round brilliant lab-grown diamonds, graduated in size and set edge to edge, so the necklace sits like a ribbon of light. The timeless riviera, made more attainable.",
+            "metal": "Yellow gold",
+            "stones": "Round brilliant lab-grown diamonds",
+            "photos": [
+                "DSC08176",
+                "DSC08178",
+                "DSC08179",
+                "DSC08180",
+                "DSC08169",
+                "DSC08173"
+            ]
+        },
+        {
+            "id": "marquise-riviera-necklace",
+            "name": "Marquise Riviera Necklace",
+            "category": "necklaces",
+            "collection": "Riviera",
+            "tagline": "Elongated diamonds that flatter the neckline.",
+            "description": "A continuous line of marquise and oval-cut lab-grown diamonds, set end to end for an elegant, lengthening sparkle. Effortless with a crisp shirt or an evening gown.",
+            "metal": "Yellow gold",
+            "stones": "Marquise & oval lab-grown diamonds",
+            "photos": [
+                "DSC08192",
+                "DSC08193",
+                "DSC08194",
+                "DSC08184",
+                "DSC08190",
+                "DSC08188"
+            ]
+        },
+        {
+            "id": "pear-riviera-necklace",
+            "name": "Pear Riviera Necklace",
+            "category": "necklaces",
+            "collection": "Riviera",
+            "tagline": "Pear-cut diamonds in a line, pointing to a statement centre.",
+            "description": "Pear-shaped lab-grown diamonds are set side by side around the neck, graduating to a larger pear at the centre. Distinctive, graceful and endlessly wearable.",
+            "metal": "White gold",
+            "stones": "Pear-cut lab-grown diamonds",
+            "photos": [
+                "DSC08218",
+                "DSC08219",
+                "DSC08210",
+                "DSC08217",
+                "DSC08216",
+                "DSC08214"
+            ]
+        },
+        {
+            "id": "solitaire-drop-tennis-necklace",
+            "name": "Solitaire Drop Tennis Necklace",
+            "category": "necklaces",
+            "collection": "Riviera",
+            "tagline": "A classic tennis line with a pear solitaire suspended at its heart.",
+            "description": "Round brilliant lab-grown diamonds form a fluid tennis line, finished with a single pear-shaped diamond drop that moves freely. Two icons in one necklace.",
+            "metal": "White gold",
+            "stones": "Round & pear lab-grown diamonds",
+            "photos": [
+                "DSC08231",
+                "DSC08232",
+                "DSC08222",
+                "DSC08230",
+                "DSC08229",
+                "DSC08226"
+            ]
+        },
+        {
+            "id": "classic-tennis-necklace",
+            "name": "Classic Tennis Necklace",
+            "category": "necklaces",
+            "collection": "Riviera",
+            "tagline": "Four-claw round brilliants, unbroken from clasp to clasp.",
+            "description": "Every stone held in four claws for maximum light, every link finished to move like silk. The essential diamond necklace, graduated subtly towards the front.",
+            "metal": "White gold",
+            "stones": "Round brilliant lab-grown diamonds",
+            "photos": [
+                "DSC08335",
+                "DSC08338",
+                "DSC08336",
+                "DSC08337"
+            ]
+        },
+        {
+            "id": "orbit-halo-earrings",
+            "name": "Orbit Halo Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Two circles of diamonds, one orbiting the other.",
+            "description": "Concentric circles of round lab-grown diamonds hang from a diamond-set rose gold bail, so the inner ring sways inside the outer one. Playful, modern and full of movement.",
+            "metal": "Rose & white gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08252",
+                "DSC08263",
+                "DSC08257",
+                "DSC08256",
+                "DSC08255",
+                "DSC08262"
+            ]
+        },
+        {
+            "id": "inside-out-hoop-earrings",
+            "name": "Inside-Out Diamond Hoops",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Diamonds inside and out, so the sparkle shows from every angle.",
+            "description": "Generous hoops set with round lab-grown diamonds on both the inner and outer faces. The hoop you'll reach for every day.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08277",
+                "DSC08266",
+                "DSC08275",
+                "DSC08267",
+                "DSC08270",
+                "DSC08273"
+            ]
+        },
+        {
+            "id": "line-drop-earrings",
+            "name": "Line Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "A fine line of diamonds, ending in a pear-shaped drop.",
+            "description": "A slender line of round lab-grown diamonds falls from a diamond stud to a pear-cut drop, lengthening the neck with every movement.",
+            "metal": "White gold",
+            "stones": "Round & pear lab-grown diamonds",
+            "photos": [
+                "DSC08288",
+                "DSC08289",
+                "DSC08287",
+                "DSC08282",
+                "DSC08284",
+                "DSC08279"
+            ]
+        },
+        {
+            "id": "tennis-bangle-pair",
+            "name": "Diamond Tennis Bangles",
+            "category": "bracelets",
+            "collection": "Stackables",
+            "tagline": "A pair of rigid bangles, lined end to end with diamonds.",
+            "description": "Round lab-grown diamonds set shoulder to shoulder around warm gold bangles. Wear the pair together, or stack them with your everyday gold.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08298",
+                "DSC08308",
+                "DSC08309",
+                "DSC08296",
+                "DSC08312",
+                "DSC08291"
+            ],
+            "specs": {
+                "Type": "Rigid bangles, sold as a pair",
+                "Opening": "Slip-on, solid round",
+                "Diamond shape": "Round brilliant",
+                "Setting": "Channel, stones end to end"
+            }
+        },
+        {
+            "id": "lattice-bangle-pair",
+            "name": "Lattice Diamond Bangles",
+            "category": "bracelets",
+            "collection": "Stackables",
+            "tagline": "An open lattice of diamonds, framed in polished gold.",
+            "description": "A geometric lattice of round lab-grown diamonds, framed by gold rails and pierced to let the light pass through. A bold pair that reads as fine jewellery from across the room.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08321",
+                "DSC08325",
+                "DSC08327",
+                "DSC08316",
+                "DSC08328",
+                "DSC08317"
+            ]
+        },
+        {
+            "id": "emerald-pear-cluster-earrings",
+            "name": "Emerald Pear Cluster Earrings",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "A vivid emerald pear, crowned in diamond light.",
+            "description": "Round and marquise-cut lab-grown diamonds climb in a graceful column to a vivid pear-cut emerald, every stone framed in warm yellow gold. Colour and brilliance in perfect balance.",
+            "metal": "Yellow gold",
+            "stones": "Emerald & lab-grown diamonds",
+            "photos": [
+                "DSC08381",
+                "DSC08387",
+                "DSC08389",
+                "DSC08392",
+                "DSC08395",
+                "DSC08383"
+            ]
+        },
+        {
+            "id": "twin-solitaire-drop-earrings",
+            "name": "Twin Solitaire Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "A solitaire stud with a second diamond that sways beneath.",
+            "description": "A round lab-grown diamond sits at the lobe, and a slim bar lets a second solitaire swing freely below. Modern, light and made to move with you.",
+            "metal": "White gold",
+            "stones": "Round & cushion lab-grown diamonds",
+            "photos": [
+                "DSC08423",
+                "DSC08413",
+                "DSC08414",
+                "DSC08420",
+                "DSC08425",
+                "DSC08416"
+            ]
+        },
+        {
+            "id": "rainbow-baguette-huggies",
+            "name": "Rainbow Baguette Huggies",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "A full spectrum of baguette sapphires, hugging the lobe.",
+            "description": "Baguette-cut sapphires in every colour of the rainbow, channel-set end to end in a snug yellow gold huggie. Joyful colour for every single day.",
+            "metal": "Yellow gold",
+            "stones": "Multi-colour sapphires",
+            "photos": [
+                "DSC08444",
+                "DSC08446",
+                "DSC08451",
+                "DSC08452",
+                "DSC08447",
+                "DSC08449"
+            ]
+        },
+        {
+            "id": "rose-inside-out-hoops",
+            "name": "Rose Inside-Out Hoops",
+            "category": "earrings",
+            "collection": "Hoops & Huggies",
+            "tagline": "Diamonds inside and out, warmed by rose gold.",
+            "description": "Round lab-grown diamonds line the inside and outside of each rose gold hoop, so they sparkle from the front and from every side.",
+            "metal": "Rose gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08459",
+                "DSC08464",
+                "DSC08462",
+                "DSC08460",
+                "DSC08467",
+                "DSC08461"
+            ]
+        },
+        {
+            "id": "clover-pave-studs",
+            "name": "Clover Pavé Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "Four diamond petals, a lucky charm in light.",
+            "description": "Four pavé petals of lab-grown diamonds open around a bright centre stone in a softly rounded clover. A charming stud for every day.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08490",
+                "DSC08481",
+                "DSC08482",
+                "DSC08491",
+                "DSC08494",
+                "DSC08485"
+            ]
+        },
+        {
+            "id": "crescent-swirl-studs",
+            "name": "Crescent Swirl Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "A solitaire cradled by sweeping crescents of pavé.",
+            "description": "A round lab-grown solitaire nestles inside sweeping crescents of pavé diamonds, like a moon orbiting a star. Set in warm yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08496",
+                "DSC08498",
+                "DSC08499",
+                "DSC08510",
+                "DSC08511",
+                "DSC08504"
+            ]
+        },
+        {
+            "id": "hexagon-halo-studs",
+            "name": "Hexagon Halo Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "A geometric halo of diamonds, crisp and modern.",
+            "description": "A bright cluster of lab-grown diamonds framed by a crisp hexagonal halo. Architectural lines with all the sparkle of a classic stud.",
+            "metal": "White & yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08515",
+                "DSC08514",
+                "DSC08522",
+                "DSC08524",
+                "DSC08517",
+                "DSC08520"
+            ]
+        },
+        {
+            "id": "baguette-princess-studs",
+            "name": "Baguette & Princess Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "A baguette and a princess, stacked in step-cut style.",
+            "description": "An emerald-cut baguette and a princess-cut diamond, set one above the other in yellow gold. A clean, modern pairing of two cuts.",
+            "metal": "Yellow gold",
+            "stones": "Baguette & princess lab-grown diamonds",
+            "photos": [
+                "DSC08526",
+                "DSC08525",
+                "DSC08533",
+                "DSC08534",
+                "DSC08536",
+                "DSC08528"
+            ]
+        },
+        {
+            "id": "flower-cluster-studs",
+            "name": "Flower Cluster Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "Seven diamonds gathered into a tiny bloom.",
+            "description": "A round lab-grown diamond ringed by petals of six more, forming a bright little flower that reads as one larger stone.",
+            "metal": "White & yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08539",
+                "DSC08540",
+                "DSC08538",
+                "DSC08545",
+                "DSC08549",
+                "DSC08537"
+            ]
+        },
+        {
+            "id": "elephant-trio-brooch",
+            "name": "Elephant Trio Brooch",
+            "category": "brooches",
+            "collection": "Heirloom Brooches",
+            "tagline": "Three pavé elephants on a golden bamboo trail.",
+            "description": "A family of three elephants, each paved in lab-grown diamonds with ruby-red eyes, walks along a sculpted yellow gold bamboo branch. A collector's piece made to be passed down.",
+            "metal": "White & yellow gold",
+            "stones": "Lab-grown diamonds & rubies",
+            "photos": [
+                "DSC08553",
+                "DSC08561",
+                "DSC08662",
+                "DSC08551",
+                "DSC08557",
+                "DSC08564"
+            ]
+        },
+        {
+            "id": "hummingbird-brooch",
+            "name": "Hummingbird Brooch",
+            "category": "brooches",
+            "collection": "Heirloom Brooches",
+            "tagline": "A diamond hummingbird, caught mid-flight.",
+            "description": "Wings spread in pavé lab-grown diamonds, a hummingbird hovers with a pear-cut diamond held like a drop of nectar. Light, lively and finely detailed.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC08571",
+                "DSC08572",
+                "DSC08574"
+            ]
+        },
+        {
+            "id": "pear-solitaire-studs",
+            "name": "Pear Solitaire Studs",
+            "category": "earrings",
+            "collection": "Solitaire Studs",
+            "tagline": "A single pear-cut diamond, simply set.",
+            "description": "A pear-cut lab-grown diamond held in fine yellow gold prongs. Elegant, flattering and endlessly wearable.",
+            "metal": "Yellow gold",
+            "stones": "Pear-cut lab-grown diamonds",
+            "photos": [
+                "DSC08593",
+                "DSC08599",
+                "DSC08603",
+                "DSC08600",
+                "DSC08604",
+                "DSC08596"
+            ]
+        },
+        {
+            "id": "emerald-cut-solitaire-studs",
+            "name": "Emerald-Cut Solitaire Studs",
+            "category": "earrings",
+            "collection": "Solitaire Studs",
+            "tagline": "Step-cut clarity in a classic four-prong stud.",
+            "description": "An emerald-cut lab-grown diamond in a four-prong yellow gold basket with screw backs. Long lines and a hall-of-mirrors sparkle.",
+            "metal": "Yellow gold",
+            "stones": "Emerald-cut lab-grown diamonds",
+            "photos": [
+                "DSC08611",
+                "DSC08606",
+                "DSC08609",
+                "DSC08612",
+                "DSC08607",
+                "DSC08610"
+            ]
+        },
+        {
+            "id": "marquise-solitaire-studs",
+            "name": "Marquise Solitaire Studs",
+            "category": "earrings",
+            "collection": "Solitaire Studs",
+            "tagline": "A marquise diamond for a longer, lighter line.",
+            "description": "A marquise-cut lab-grown diamond set in yellow gold. Its tapering shape makes the stone look larger and the lobe more delicate.",
+            "metal": "Yellow gold",
+            "stones": "Marquise-cut lab-grown diamonds",
+            "photos": [
+                "DSC08616",
+                "DSC08617",
+                "DSC08618",
+                "DSC08619",
+                "DSC08614"
+            ]
+        },
+        {
+            "id": "round-solitaire-studs-white",
+            "name": "Round Solitaire Studs, White Gold",
+            "category": "earrings",
+            "collection": "Solitaire Studs",
+            "tagline": "The classic diamond stud, in cool white gold.",
+            "description": "A round brilliant lab-grown diamond in a four-prong white gold basket with secure screw backs. The one pair everyone should own.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08643",
+                "DSC08650",
+                "DSC08651",
+                "DSC08647",
+                "DSC08654",
+                "DSC08621"
+            ]
+        },
+        {
+            "id": "oval-solitaire-studs",
+            "name": "Oval Solitaire Studs",
+            "category": "earrings",
+            "collection": "Solitaire Studs",
+            "tagline": "An oval diamond, elongated and elegant, in yellow gold.",
+            "description": "An oval lab-grown diamond in a four-prong yellow gold basket with secure screw backs. Its long shape flatters the lobe and looks larger than a round of the same weight.",
+            "metal": "Yellow gold",
+            "stones": "Oval lab-grown diamonds",
+            "photos": [
+                "DSC08636",
+                "DSC08637",
+                "DSC08628",
+                "DSC08630",
+                "DSC08632",
+                "DSC08640"
+            ]
+        },
+        {
+            "id": "half-bezel-solitaire-studs",
+            "name": "Half-Bezel Solitaire Studs",
+            "category": "earrings",
+            "collection": "Solitaire Studs",
+            "tagline": "A solitaire held between two polished gold walls.",
+            "description": "A round lab-grown diamond suspended between two curved yellow gold walls, open at the sides to let in the light. Sleek and secure.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08682",
+                "DSC08688",
+                "DSC08676",
+                "DSC08684",
+                "DSC08670",
+                "DSC08672"
+            ]
+        },
+        {
+            "id": "bezel-pear-drop-earrings",
+            "name": "Bezel Pear Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "A round stud and a pear drop, both bezel-set in gold.",
+            "description": "A round lab-grown diamond at the lobe with a bezel-set pear drop below, both edged in yellow gold. Understated and graceful.",
+            "metal": "Yellow gold",
+            "stones": "Round & pear lab-grown diamonds",
+            "photos": [
+                "DSC08691",
+                "DSC08692",
+                "DSC08703",
+                "DSC08694",
+                "DSC08704",
+                "DSC08702"
+            ]
+        },
+        {
+            "id": "trillion-halo-studs",
+            "name": "Trillion Halo Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "A soft triangle of light in a pavé frame.",
+            "description": "A trillion-shaped cluster of lab-grown diamonds framed by a rounded pavé halo. A fresh alternative to the round stud.",
+            "metal": "White & yellow gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC08707",
+                "DSC08708",
+                "DSC08715",
+                "DSC08716",
+                "DSC08709",
+                "DSC08719"
+            ]
+        },
+        {
+            "id": "emerald-halo-studs",
+            "name": "Emerald Halo Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "Emerald-cut brilliance framed in a double halo.",
+            "description": "An emerald-cut centre wrapped by a double halo of pavé lab-grown diamonds in white gold. Big presence, refined lines.",
+            "metal": "White gold",
+            "stones": "Emerald-cut & round lab-grown diamonds",
+            "photos": [
+                "DSC08720",
+                "DSC08721",
+                "DSC08729",
+                "DSC08722",
+                "DSC08730",
+                "DSC08731"
+            ]
+        },
+        {
+            "id": "emerald-illusion-studs",
+            "name": "Emerald Illusion Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "Baguettes and rounds arranged to look like one large stone.",
+            "description": "Baguette and round lab-grown diamonds are set together inside a pavé frame so the cluster reads as a single emerald-cut stone. Set in yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Baguette & round lab-grown diamonds",
+            "photos": [
+                "DSC08734",
+                "DSC08742",
+                "DSC08740",
+                "DSC08741",
+                "DSC08743",
+                "DSC08735"
+            ]
+        },
+        {
+            "id": "yellow-inside-out-hoops",
+            "name": "Yellow Gold Inside-Out Hoops",
+            "category": "earrings",
+            "collection": "Hoops & Huggies",
+            "tagline": "Diamonds inside and out, in warm yellow gold.",
+            "description": "Round lab-grown diamonds line the inside and outside of each yellow gold hoop, so they catch the light from every angle.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08745",
+                "DSC08752",
+                "DSC08746",
+                "DSC08753",
+                "DSC08747",
+                "DSC08749"
+            ]
+        },
+        {
+            "id": "rainbow-channel-hoops",
+            "name": "Rainbow Channel Hoops",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "A row of rainbow sapphires, edged in diamonds.",
+            "description": "Square-cut sapphires in a full rainbow run through the centre of a wide yellow gold hoop, edged with rows of lab-grown diamonds.",
+            "metal": "Yellow gold",
+            "stones": "Multi-colour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC08759",
+                "DSC08760",
+                "DSC08766",
+                "DSC08767",
+                "DSC08758",
+                "DSC08761"
+            ]
+        },
+        {
+            "id": "graduated-drop-earrings",
+            "name": "Graduated Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Round diamonds falling in size, finished with tiny drops.",
+            "description": "Round lab-grown diamonds descend from large to small along a gently curved yellow gold line, finished with delicate dangling stones.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08771",
+                "DSC08772",
+                "DSC08780",
+                "DSC08781",
+                "DSC08773",
+                "DSC08782"
+            ]
+        },
+        {
+            "id": "sapphire-halo-ring",
+            "name": "Sapphire Halo Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A deep blue cushion sapphire in a diamond halo.",
+            "description": "A cushion-cut blue sapphire surrounded by a halo of round lab-grown diamonds on a polished white gold band. Regal colour, timeless design.",
+            "metal": "White gold",
+            "stones": "Blue sapphire & lab-grown diamonds",
+            "photos": [
+                "DSC08785",
+                "DSC08790",
+                "DSC08795",
+                "DSC08786",
+                "DSC08787",
+                "DSC08791"
+            ]
+        },
+        {
+            "id": "oval-drop-huggies",
+            "name": "Oval Drop Huggies",
+            "category": "earrings",
+            "collection": "Hoops & Huggies",
+            "tagline": "Oval diamonds swinging from polished huggies.",
+            "description": "Two oval lab-grown diamonds in fine crown settings hang from sleek yellow gold huggie hoops, so the stones move and catch the light.",
+            "metal": "Yellow gold",
+            "stones": "Oval lab-grown diamonds",
+            "photos": [
+                "DSC09771",
+                "DSC09774",
+                "DSC09777",
+                "DSC09781",
+                "DSC09785",
+                "DSC09791"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "pear-solitaire-necklace",
+            "name": "Pear Solitaire Necklace",
+            "category": "necklaces",
+            "collection": "Solitaire Pendants",
+            "tagline": "A single pear diamond, set sideways on a fine chain.",
+            "description": "A pear-shaped lab-grown diamond lies east to west on a delicate yellow gold chain, the simplest way to wear a diamond every day.",
+            "metal": "Yellow gold",
+            "stones": "Pear lab-grown diamond",
+            "photos": [
+                "DSC09794",
+                "DSC09795",
+                "DSC09797",
+                "DSC09799",
+                "DSC09803",
+                "DSC09804"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "emerald-baguette-halo-ring",
+            "name": "Emerald Baguette Halo Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A green emerald framed in baguette diamonds.",
+            "description": "An emerald-cut green emerald in a polished bezel, framed by a frame of baguette and round lab-grown diamonds on a yellow gold band.",
+            "metal": "Yellow gold",
+            "stones": "Green emerald & lab-grown diamonds",
+            "photos": [
+                "DSC09805",
+                "DSC09807",
+                "DSC09812",
+                "DSC09822",
+                "DSC09824",
+                "DSC09829"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "rainbow-sapphire-eternity-ring",
+            "name": "Rainbow Sapphire Eternity Ring",
+            "category": "rings",
+            "collection": "Colour Edit",
+            "tagline": "A full circle of rainbow sapphires and diamonds.",
+            "description": "Square sapphires in every colour of the rainbow alternate with pairs of lab-grown diamonds all the way around a yellow gold eternity band.",
+            "metal": "Yellow gold",
+            "stones": "Multicolour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC09834",
+                "DSC09835",
+                "DSC09840",
+                "DSC09841",
+                "DSC09843",
+                "DSC09844"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "cushion-halo-ring-rose",
+            "name": "Cushion Halo Ring, Rose Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A cushion diamond in a halo, on a pavé rose gold band.",
+            "description": "A cushion lab-grown diamond framed by a halo of small diamonds, set on a rose gold band paved with diamonds halfway round.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC09847",
+                "DSC09851",
+                "DSC09856",
+                "DSC09863",
+                "DSC09867",
+                "DSC09874"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "frosted-band-white",
+            "name": "Frosted Band, White Gold",
+            "category": "rings",
+            "collection": "Wedding Bands",
+            "tagline": "A frosted white gold band with polished edges.",
+            "description": "A comfortable white gold band with a softly frosted centre between two bright polished edges.",
+            "metal": "White gold",
+            "stones": "No stones",
+            "photos": [
+                "DSC09877",
+                "DSC09882",
+                "DSC09888",
+                "DSC09893",
+                "DSC09896",
+                "DSC09901"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "wide-band-solitaire-yellow",
+            "name": "Wide Band Solitaire, Yellow Gold",
+            "category": "rings",
+            "collection": "Bold Bands",
+            "tagline": "A round diamond on a bold tapered band.",
+            "description": "A round lab-grown diamond held in four claws between the shoulders of a wide, tapered yellow gold band.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamond",
+            "photos": [
+                "DSC09902",
+                "DSC09910",
+                "DSC09916",
+                "DSC09920",
+                "DSC09925",
+                "DSC09927"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "yellow-sapphire-baguette-halo-ring",
+            "name": "Yellow Sapphire Baguette Halo Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A golden sapphire in a sunburst of baguettes.",
+            "description": "A cushion yellow sapphire surrounded by tapered baguette lab-grown diamonds, set in white gold on an open yellow gold gallery.",
+            "metal": "Yellow & white gold",
+            "stones": "Yellow sapphire & lab-grown diamonds",
+            "photos": [
+                "DSC09933",
+                "DSC09942",
+                "DSC09947",
+                "DSC09952",
+                "DSC09956",
+                "DSC09962"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "oval-halo-ring-rose",
+            "name": "Oval Halo Ring, Rose Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "An oval diamond in a halo, on a pavé band.",
+            "description": "An oval lab-grown diamond framed by a halo of round diamonds, on a slim rose gold band paved with diamonds.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC09966",
+                "DSC09973",
+                "DSC09979",
+                "DSC09986",
+                "DSC09993",
+                "DSC09998"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "emerald-bezel-baguette-ring",
+            "name": "Emerald Bezel Baguette Ring",
+            "category": "rings",
+            "collection": "Colour Edit",
+            "tagline": "A cushion emerald flanked by baguette diamonds.",
+            "description": "A cushion green emerald in a yellow gold bezel, flanked by baguette lab-grown diamonds on an architectural gallery.",
+            "metal": "Yellow gold",
+            "stones": "Green emerald & lab-grown diamonds",
+            "photos": [
+                "DSC00029",
+                "DSC00031",
+                "DSC00036",
+                "DSC00038",
+                "DSC00039",
+                "DSC00040"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "sapphire-deco-ring",
+            "name": "Sapphire Deco Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A blue sapphire with stepped baguette shoulders.",
+            "description": "An emerald-cut blue sapphire between stepped tiers of baguette lab-grown diamonds, in white gold. Art deco lines, modern scale.",
+            "metal": "White gold",
+            "stones": "Blue sapphire & lab-grown diamonds",
+            "photos": [
+                "DSC00043",
+                "DSC00046",
+                "DSC00048",
+                "DSC00050",
+                "DSC00066",
+                "DSC00071"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "ruby-halo-ring",
+            "name": "Ruby Halo Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A cushion ruby in a halo of diamonds.",
+            "description": "A rich red cushion ruby surrounded by a halo of round lab-grown diamonds, on a yellow gold band.",
+            "metal": "Yellow gold",
+            "stones": "Ruby & lab-grown diamonds",
+            "photos": [
+                "DSC00080",
+                "DSC00084",
+                "DSC00091",
+                "DSC00094",
+                "DSC00112",
+                "DSC00116"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "flush-solitaire-band-white",
+            "name": "Flush Solitaire Band, White Gold",
+            "category": "rings",
+            "collection": "Bold Bands",
+            "tagline": "A diamond set flush into a sleek band.",
+            "description": "A round lab-grown diamond set into a square window in a flat white gold band, clean and understated.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamond",
+            "photos": [
+                "DSC00128",
+                "DSC00132",
+                "DSC00134",
+                "DSC00143",
+                "DSC00150",
+                "DSC00153"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "crossover-pave-ring",
+            "name": "Crossover Pavé Ring",
+            "category": "rings",
+            "collection": "Everyday Rings",
+            "tagline": "Two pavé ribbons crossing in an X.",
+            "description": "Two ribbons of white gold, paved with lab-grown diamonds, cross over the finger in a bold open X.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00162",
+                "DSC00166",
+                "DSC00172",
+                "DSC00185",
+                "DSC00190",
+                "DSC00194"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "twist-pave-band",
+            "name": "Twist Pavé Band",
+            "category": "rings",
+            "collection": "Wedding Bands",
+            "tagline": "Polished and pavé strands twisted together.",
+            "description": "A polished white gold strand twisted around a pavé diamond strand, made to sit beside a twist engagement ring or alone.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00195",
+                "DSC00199",
+                "DSC00209",
+                "DSC00216",
+                "DSC00223",
+                "DSC00228"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "twist-solitaire-ring",
+            "name": "Twist Solitaire Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round solitaire on a twisted pavé band.",
+            "description": "A round lab-grown diamond in a six-claw setting on a white gold band of twisted polished and pavé strands.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00233",
+                "DSC00247",
+                "DSC00261",
+                "DSC00277",
+                "DSC00283",
+                "DSC00290"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "princess-channel-ring",
+            "name": "Princess Channel Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A princess diamond on a channel of princess cuts.",
+            "description": "A princess-cut lab-grown diamond above a white gold band channel-set with smaller princess-cut diamonds.",
+            "metal": "White gold",
+            "stones": "Princess lab-grown diamonds",
+            "photos": [
+                "DSC00297",
+                "DSC00315",
+                "DSC00329",
+                "DSC00332",
+                "DSC00340",
+                "DSC00346"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "cushion-halo-ring-yellow",
+            "name": "Cushion Halo Ring, Yellow Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A cushion halo on a polished yellow gold band.",
+            "description": "A cushion lab-grown diamond framed by a white gold halo of small diamonds on a plain, polished yellow gold band.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00350",
+                "DSC00363",
+                "DSC00375",
+                "DSC00387",
+                "DSC00392",
+                "DSC00403"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "rose-solitaire-ring",
+            "name": "Classic Solitaire, Rose Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round diamond in four claws, on a slim rose band.",
+            "description": "A round lab-grown diamond held high in four claws on a slim, polished rose gold band.",
+            "metal": "Rose gold",
+            "stones": "Round lab-grown diamond",
+            "photos": [
+                "DSC00405",
+                "DSC00421",
+                "DSC00429",
+                "DSC00436",
+                "DSC00457",
+                "DSC00462"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "flower-halo-ring",
+            "name": "Flower Halo Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A round diamond in a blooming pavé flower.",
+            "description": "A round lab-grown diamond at the heart of open petals edged in rose gold pavé, on a white gold band with pavé shoulders.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00465",
+                "DSC00482",
+                "DSC00492",
+                "DSC00496",
+                "DSC00508",
+                "DSC00516"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "half-eternity-band-yellow",
+            "name": "Half Eternity Band, Yellow Gold",
+            "category": "rings",
+            "collection": "Wedding Bands",
+            "tagline": "A row of round diamonds across the top.",
+            "description": "Round lab-grown diamonds set side by side across the top of a fine yellow gold band.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC00518",
+                "DSC00522",
+                "DSC00536",
+                "DSC00550",
+                "DSC00560",
+                "DSC00573"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "pave-shoulder-solitaire-rose",
+            "name": "Pavé Shoulder Solitaire, Rose Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round solitaire with diamond shoulders.",
+            "description": "A round lab-grown diamond in a white gold four-claw head, with channel-set diamonds along the shoulders of a rose gold band.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00576",
+                "DSC00588",
+                "DSC00605",
+                "DSC00622",
+                "DSC00644",
+                "DSC00662"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "cushion-pave-solitaire-yellow",
+            "name": "Cushion Pavé Solitaire, Yellow Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A cushion diamond on a pavé yellow gold band.",
+            "description": "A cushion lab-grown diamond in four claws over a yellow gold band set with diamonds along the top and sides.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00664",
+                "DSC00687",
+                "DSC00701",
+                "DSC00721",
+                "DSC00733",
+                "DSC00753"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "bypass-halo-ring",
+            "name": "Bypass Halo Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A haloed diamond wrapped in sweeping pavé.",
+            "description": "A round lab-grown diamond in a halo, held in a sweep of pavé that wraps around it on a yellow gold band.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00768",
+                "DSC00785",
+                "DSC00806",
+                "DSC00828",
+                "DSC00840",
+                "DSC00856"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "yellow-sapphire-three-stone-ring",
+            "name": "Yellow Sapphire Three-Stone Ring",
+            "category": "rings",
+            "collection": "Colour Edit",
+            "tagline": "A golden sapphire between trapezoid diamonds.",
+            "description": "An emerald-cut yellow sapphire flanked by two trapezoid lab-grown diamonds on a fine yellow gold band.",
+            "metal": "Yellow gold",
+            "stones": "Yellow sapphire & lab-grown diamonds",
+            "photos": [
+                "DSC00860",
+                "DSC00870",
+                "DSC00877",
+                "DSC00894",
+                "DSC00909",
+                "DSC00933"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "sunburst-halo-ring",
+            "name": "Sunburst Halo Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round diamond in a sunburst halo.",
+            "description": "A round lab-grown diamond ringed by a sunburst of larger diamonds, on a slim yellow gold band with pavé shoulders.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC00934",
+                "DSC00946",
+                "DSC00955",
+                "DSC00969",
+                "DSC00977",
+                "DSC00991"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "triple-row-solitaire-ring",
+            "name": "Triple Row Solitaire Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A solitaire across three pavé rows.",
+            "description": "A round lab-grown diamond set across three rows of pavé diamonds that wave around the finger in white gold.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01000",
+                "DSC01011",
+                "DSC01021",
+                "DSC01034",
+                "DSC01051",
+                "DSC01064"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "pink-crossover-cocktail-ring",
+            "name": "Pink Crossover Cocktail Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "A pink cushion at the heart of crossing arches.",
+            "description": "A pink cushion-cut centre stone where two arches of baguette and round lab-grown diamonds cross, on a sculpted yellow gold band.",
+            "metal": "Yellow & white gold",
+            "stones": "Pink stone & lab-grown diamonds",
+            "photos": [
+                "DSC01072",
+                "DSC01092",
+                "DSC01102",
+                "DSC01113",
+                "DSC01125",
+                "DSC01138"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "pear-halo-ring-rose",
+            "name": "Pear Halo Ring, Rose Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A pear diamond in a halo on rose gold.",
+            "description": "A pear-shaped lab-grown diamond framed by a halo of small diamonds, on a polished rose gold band.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01142",
+                "DSC01152",
+                "DSC01177",
+                "DSC01187",
+                "DSC01197",
+                "DSC01208"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "radiant-vintage-ring",
+            "name": "Radiant Vintage Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "An elongated diamond on a vintage-style band.",
+            "description": "An elongated radiant lab-grown diamond in four claws on a white gold band of milgrain-edged diamond links.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01209",
+                "DSC01226",
+                "DSC01235",
+                "DSC01243",
+                "DSC01256",
+                "DSC01263"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "oval-pave-solitaire-yellow",
+            "name": "Oval Pavé Solitaire, Yellow Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "An oval diamond on a pavé yellow gold band.",
+            "description": "An oval lab-grown diamond held in claws above a yellow gold band paved with small diamonds.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01267",
+                "DSC01275",
+                "DSC01286",
+                "DSC01294",
+                "DSC01304",
+                "DSC01323"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "split-shank-solitaire",
+            "name": "Split Shank Solitaire",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round diamond on a split pavé shank.",
+            "description": "A round lab-grown diamond centred on a yellow gold band that splits into two pavé rows as it meets the stone.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01326",
+                "DSC01336",
+                "DSC01348",
+                "DSC01364",
+                "DSC01372",
+                "DSC01383"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "emerald-cut-halo-ring",
+            "name": "Emerald-Cut Halo Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "An emerald-cut diamond in a halo.",
+            "description": "An emerald-cut lab-grown diamond framed by a white gold halo of small diamonds on a polished yellow gold band.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01389",
+                "DSC01394",
+                "DSC01402",
+                "DSC01410",
+                "DSC01423",
+                "DSC01430"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "sculpted-pave-ring",
+            "name": "Sculpted Pavé Ring",
+            "category": "rings",
+            "collection": "Bold Bands",
+            "tagline": "A round diamond in a sculpted pavé wave.",
+            "description": "A round lab-grown diamond set into a sculpted white gold band whose sides are paved with diamonds.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01434",
+                "DSC01447",
+                "DSC01456",
+                "DSC01468",
+                "DSC01477",
+                "DSC01489"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "classic-solitaire-yellow",
+            "name": "Classic Solitaire, Yellow Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round diamond in four claws, on yellow gold.",
+            "description": "A round lab-grown diamond held in four white gold claws on a slim, polished yellow gold band.",
+            "metal": "Yellow & white gold",
+            "stones": "Round lab-grown diamond",
+            "photos": [
+                "DSC01490",
+                "DSC01496",
+                "DSC01505",
+                "DSC01518",
+                "DSC01529",
+                "DSC01535"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "pave-solitaire-yellow",
+            "name": "Pavé Solitaire, Yellow Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A round solitaire with a pavé band.",
+            "description": "A round lab-grown diamond in four white gold claws above a yellow gold band set with diamonds.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01537",
+                "DSC01552",
+                "DSC01568",
+                "DSC01578",
+                "DSC01586",
+                "DSC01593"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "marquise-bypass-ring",
+            "name": "Marquise Bypass Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A marquise diamond held by sweeping gold.",
+            "description": "A marquise lab-grown diamond held at its tips by two sweeping yellow gold bands that pass around it.",
+            "metal": "Yellow gold",
+            "stones": "Marquise lab-grown diamond",
+            "photos": [
+                "DSC01597",
+                "DSC01605",
+                "DSC01621",
+                "DSC01631",
+                "DSC01638",
+                "DSC01650"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "emerald-three-stone-white",
+            "name": "Emerald-Cut Three-Stone Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "An emerald-cut diamond between trapezoids.",
+            "description": "An emerald-cut lab-grown diamond flanked by two trapezoid diamonds on a white gold band.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01655",
+                "DSC01672",
+                "DSC01683",
+                "DSC01686",
+                "DSC01694",
+                "DSC01700"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "rainbow-baguette-band",
+            "name": "Rainbow Baguette Band",
+            "category": "rings",
+            "collection": "Colour Edit",
+            "tagline": "A row of rainbow baguettes between diamond borders.",
+            "description": "Baguette sapphires in a rainbow of colours across a wide yellow gold band, edged above and below with rows of lab-grown diamonds.",
+            "metal": "Yellow gold",
+            "stones": "Multicolour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC01706",
+                "DSC01715",
+                "DSC01722",
+                "DSC01727",
+                "DSC01733",
+                "DSC01738"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "channel-band-rose",
+            "name": "Channel Diamond Band, Rose Gold",
+            "category": "rings",
+            "collection": "Wedding Bands",
+            "tagline": "Round diamonds channel-set in rose gold.",
+            "description": "A row of round lab-grown diamonds channel-set across a rounded rose gold band.",
+            "metal": "Rose gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC01740",
+                "DSC01748",
+                "DSC01752",
+                "DSC01761",
+                "DSC01765",
+                "DSC01773"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "x-link-eternity-ring",
+            "name": "X-Link Eternity Ring",
+            "category": "rings",
+            "collection": "Cocktail Rings",
+            "tagline": "Diamonds linked by golden Xs.",
+            "description": "Round lab-grown diamonds in white gold, linked all round by little yellow gold Xs, with a larger diamond at the centre.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01781",
+                "DSC01794",
+                "DSC01808",
+                "DSC01813",
+                "DSC01817",
+                "DSC01825"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "twin-halo-split-ring",
+            "name": "Twin Halo Split Ring",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "Two haloed diamonds on a split pavé band.",
+            "description": "Two round lab-grown diamonds side by side, each in a halo, between the split pavé shoulders of a white gold band.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01828",
+                "DSC01832",
+                "DSC01842",
+                "DSC01847",
+                "DSC01855",
+                "DSC01864"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "oval-hidden-halo-yellow",
+            "name": "Oval Hidden Halo, Yellow Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "An oval diamond with a hidden halo.",
+            "description": "An oval lab-grown diamond in claws over a hidden halo, on a fine yellow gold band dotted with diamonds.",
+            "metal": "Yellow & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC01868",
+                "DSC01876",
+                "DSC01886",
+                "DSC01893",
+                "DSC01901",
+                "DSC01913"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "east-west-emerald-band",
+            "name": "East-West Emerald Band",
+            "category": "rings",
+            "collection": "Bold Bands",
+            "tagline": "An emerald-cut diamond set sideways in a bold band.",
+            "description": "An emerald-cut lab-grown diamond set east to west into a wide, polished yellow gold band.",
+            "metal": "Yellow gold",
+            "stones": "Emerald-cut lab-grown diamond",
+            "photos": [
+                "DSC01916",
+                "DSC01928",
+                "DSC01937",
+                "DSC01945",
+                "DSC01954",
+                "DSC01964"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "princess-tension-band-white",
+            "name": "Princess Tension Band, White Gold",
+            "category": "rings",
+            "collection": "Bold Bands",
+            "tagline": "A princess diamond held between the band.",
+            "description": "A princess-cut lab-grown diamond held between the two ends of a flat white gold band.",
+            "metal": "White gold",
+            "stones": "Princess lab-grown diamond",
+            "photos": [
+                "DSC01972",
+                "DSC01979",
+                "DSC01986",
+                "DSC01996",
+                "DSC02004",
+                "DSC02012"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "toi-et-moi-pear-radiant",
+            "name": "Toi et Moi Pear & Radiant",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A pear and a radiant diamond, side by side.",
+            "description": "A pear-shaped and a radiant-cut lab-grown diamond set side by side on a slim yellow gold band: two stones, one story.",
+            "metal": "Yellow gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC02027",
+                "DSC02044",
+                "DSC02060",
+                "DSC02067",
+                "DSC02078",
+                "DSC02090"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "asscher-pave-ring-white",
+            "name": "Asscher Pavé Ring, White Gold",
+            "category": "rings",
+            "collection": "Engagement Rings",
+            "tagline": "A square step-cut diamond on a pavé band.",
+            "description": "A square step-cut lab-grown diamond in four claws on a white gold band set with diamonds.",
+            "metal": "White gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC02093",
+                "DSC02115",
+                "DSC02127",
+                "DSC02132",
+                "DSC02140",
+                "DSC02147"
+            ],
+            "shoot": 3
+        },
+        {
+            "id": "classic-tennis-bracelet-white",
+            "name": "Classic Tennis Bracelet, White Gold",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "A single line of bright round diamonds.",
+            "description": "Round lab-grown diamonds set one after another in white gold, with a hidden box clasp. The bracelet everything else is measured against.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08818",
+                "DSC08821",
+                "DSC08824",
+                "DSC08826",
+                "DSC08829",
+                "DSC08832"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "rainbow-emerald-cut-bracelet",
+            "name": "Rainbow Emerald-Cut Bracelet",
+            "category": "bracelets",
+            "collection": "Colour Edit",
+            "tagline": "A rainbow of step-cut sapphires edged in diamonds.",
+            "description": "Emerald-cut sapphires running through the colours of the rainbow, each framed by small lab-grown diamonds, on a yellow gold line bracelet.",
+            "metal": "Yellow gold",
+            "stones": "Multicolour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC08834",
+                "DSC08839",
+                "DSC08843",
+                "DSC08848",
+                "DSC08854",
+                "DSC08858"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "slim-tennis-bracelet-white",
+            "name": "Slim Tennis Bracelet, White Gold",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "A fine line of diamonds for every day.",
+            "description": "A slim white gold tennis bracelet set with round lab-grown diamonds, light enough to wear every day and stack with others.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08860",
+                "DSC08865",
+                "DSC08872",
+                "DSC08876",
+                "DSC08881",
+                "DSC08886"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "scatter-cut-bracelet-yellow",
+            "name": "Scatter Cut Bracelet",
+            "category": "bracelets",
+            "collection": "Statement Bracelets",
+            "tagline": "Pears, marquises and rounds set at playful angles.",
+            "description": "Pear, marquise and round lab-grown diamonds scattered at different angles along a yellow gold bracelet, so it sparkles from every side.",
+            "metal": "Yellow gold",
+            "stones": "Pear, marquise & round lab-grown diamonds",
+            "photos": [
+                "DSC08887",
+                "DSC08892",
+                "DSC08896",
+                "DSC08901",
+                "DSC08905",
+                "DSC08913"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "double-row-tennis-bracelet-white",
+            "name": "Double Row Tennis Bracelet, White Gold",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "Two rows of diamonds, side by side.",
+            "description": "Two rows of round lab-grown diamonds set side by side in white gold, for a wider, brighter tennis bracelet.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08915",
+                "DSC08919",
+                "DSC08924",
+                "DSC08928",
+                "DSC08935",
+                "DSC08940"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "rainbow-tennis-bracelet",
+            "name": "Rainbow Tennis Bracelet",
+            "category": "bracelets",
+            "collection": "Colour Edit",
+            "tagline": "Round sapphires in every colour of the rainbow.",
+            "description": "Round sapphires fading through the rainbow, set between fine lines of lab-grown diamonds in yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Multicolour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC08947",
+                "DSC08952",
+                "DSC08957",
+                "DSC08961",
+                "DSC08966",
+                "DSC08973"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "classic-tennis-bracelet-yellow",
+            "name": "Classic Tennis Bracelet, Yellow Gold",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "Round diamonds in warm yellow gold.",
+            "description": "Round lab-grown diamonds set in a continuous line of yellow gold, finished with a secure box clasp.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08976",
+                "DSC08979",
+                "DSC08983",
+                "DSC08986",
+                "DSC08990",
+                "DSC08993"
+            ],
+            "shoot": 4,
+            "specs": {
+                "Type": "Flexible tennis bracelet",
+                "Clasp": "Hidden box clasp with safety catch",
+                "Diamond shape": "Round brilliant",
+                "Setting": "Four-claw prong, single row"
+            }
+        },
+        {
+            "id": "double-row-tennis-bracelet-rose",
+            "name": "Double Row Tennis Bracelet, Rose Gold",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "Two fine rows of diamonds in rose gold.",
+            "description": "A slim rose gold bracelet with two rows of small round lab-grown diamonds, delicate on its own and beautiful stacked.",
+            "metal": "Rose gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC08994",
+                "DSC08999",
+                "DSC09002",
+                "DSC09006",
+                "DSC09009",
+                "DSC09013"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "illusion-tennis-bracelet-yellow",
+            "name": "Illusion Tennis Bracelet, Yellow Gold",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "Diamonds in illusion settings that look larger.",
+            "description": "Round lab-grown diamonds in white illusion settings on a yellow gold tennis bracelet, so each stone looks bigger and brighter.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09014",
+                "DSC09017",
+                "DSC09021",
+                "DSC09024",
+                "DSC09028",
+                "DSC09031"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-baguette-cluster-bracelet",
+            "name": "Pink Baguette Cluster Bracelet",
+            "category": "bracelets",
+            "collection": "Colour Edit",
+            "tagline": "Pink baguettes between diamond clusters.",
+            "description": "Long pink baguette sapphires alternate with round clusters of lab-grown diamonds along a white gold bracelet.",
+            "metal": "White gold",
+            "stones": "Pink sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC09032",
+                "DSC09035",
+                "DSC09038",
+                "DSC09042",
+                "DSC09046",
+                "DSC09051"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "baguette-round-tennis-bracelet",
+            "name": "Baguette & Round Tennis Bracelet",
+            "category": "bracelets",
+            "collection": "Tennis Bracelets",
+            "tagline": "Baguettes and rounds, one after another.",
+            "description": "Baguette and round lab-grown diamonds alternate along a white gold tennis bracelet with a clean, modern rhythm.",
+            "metal": "White gold",
+            "stones": "Baguette & round lab-grown diamonds",
+            "photos": [
+                "DSC09052",
+                "DSC09059",
+                "DSC09062",
+                "DSC09064",
+                "DSC09066",
+                "DSC09068"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "bezel-station-link-bracelet",
+            "name": "Bezel Station Link Bracelet",
+            "category": "bracelets",
+            "collection": "Statement Bracelets",
+            "tagline": "Polished square links set with diamonds.",
+            "description": "Square white gold links with a soft polish, every other one set with a round lab-grown diamond in a bezel.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09076",
+                "DSC09080",
+                "DSC09084",
+                "DSC09088",
+                "DSC09092",
+                "DSC09096"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "marquise-garland-bracelet",
+            "name": "Marquise Garland Bracelet",
+            "category": "bracelets",
+            "collection": "Statement Bracelets",
+            "tagline": "Two rows of marquise and pear diamonds.",
+            "description": "Marquise, pear and round lab-grown diamonds woven into two rows of white gold, like a garland around the wrist.",
+            "metal": "White gold",
+            "stones": "Marquise, pear & round lab-grown diamonds",
+            "photos": [
+                "DSC09097",
+                "DSC09101",
+                "DSC09105",
+                "DSC09110",
+                "DSC09116",
+                "DSC09120"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "flexible-tennis-bangle-yellow",
+            "name": "Flexible Tennis Bangle, Yellow Gold",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "A tennis bangle that flexes onto the wrist.",
+            "description": "Round lab-grown diamonds on a flexible yellow gold bangle that opens to slip on and springs back into a perfect circle.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09121",
+                "DSC09125",
+                "DSC09129",
+                "DSC09134",
+                "DSC09138",
+                "DSC09142"
+            ],
+            "shoot": 4,
+            "specs": {
+                "Type": "Flexible tennis bangle (holds its round shape)",
+                "Clasp": "Box clasp",
+                "Diamond shape": "Round brilliant",
+                "Setting": "Four-claw prong, single row"
+            }
+        },
+        {
+            "id": "pave-bar-bangle-yellow",
+            "name": "Pavé Bar Bangle",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "A polished bangle with a pavé diamond bar.",
+            "description": "A sleek yellow gold bangle with a wide bar of pavé lab-grown diamonds across the front and a hinged clasp.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09144",
+                "DSC09149",
+                "DSC09153",
+                "DSC09158",
+                "DSC09162",
+                "DSC09167"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "slim-tennis-bangle-yellow",
+            "name": "Slim Tennis Bangle, Yellow Gold",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "A fine line of diamonds all the way round.",
+            "description": "A slim yellow gold bangle set with small round lab-grown diamonds, made to be worn alone or stacked.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09168",
+                "DSC09176",
+                "DSC09187",
+                "DSC09195",
+                "DSC09206",
+                "DSC09214"
+            ],
+            "shoot": 4,
+            "specs": {
+                "Type": "Slim flexible tennis bangle (holds its round shape)",
+                "Clasp": "Hidden box clasp",
+                "Diamond shape": "Round brilliant",
+                "Setting": "Four-claw prong, single row"
+            }
+        },
+        {
+            "id": "wave-cluster-bangle",
+            "name": "Wave Cluster Bangle",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "A wave of round diamonds across a gold bangle.",
+            "description": "Graduated round lab-grown diamonds rise and fall in a wave across the front of a polished yellow gold bangle.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09215",
+                "DSC09219",
+                "DSC09222",
+                "DSC09226",
+                "DSC09229",
+                "DSC09233"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "slim-tennis-bangle-white",
+            "name": "Slim Tennis Bangle, White Gold",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "Diamonds all the way round, in white gold.",
+            "description": "A slim white gold bangle set all the way round with round lab-grown diamonds, with a discreet hinge.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09235",
+                "DSC09240",
+                "DSC09245",
+                "DSC09249",
+                "DSC09254",
+                "DSC09259"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "t-bar-diamond-bangle",
+            "name": "T-Bar Diamond Bangle",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "A diamond line finished with a gold T-bar.",
+            "description": "A row of round lab-grown diamonds runs along a yellow gold bangle that closes with a bold polished T-bar.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09260",
+                "DSC09264",
+                "DSC09268",
+                "DSC09272",
+                "DSC09276",
+                "DSC09280"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "crown-set-bangle",
+            "name": "Crown Set Bangle",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "Round diamonds in crown settings, all round.",
+            "description": "A rigid yellow gold bangle set all the way round with round lab-grown diamonds in raised crown settings.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09281",
+                "DSC09284",
+                "DSC09287",
+                "DSC09289",
+                "DSC09292",
+                "DSC09295"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "channel-eternity-bangle",
+            "name": "Channel Eternity Bangle",
+            "category": "bracelets",
+            "collection": "Bangles",
+            "tagline": "Diamonds channel-set between gold rails.",
+            "description": "Round lab-grown diamonds channel-set between two polished yellow gold rails, all the way around the bangle.",
+            "metal": "Yellow & white gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09313",
+                "DSC09314",
+                "DSC09316",
+                "DSC09318",
+                "DSC09319",
+                "DSC09324"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "graduated-bar-pendant",
+            "name": "Graduated Bar Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "A line of diamonds that grows toward the tip.",
+            "description": "Round lab-grown diamonds graduate in size down a slim drop, on a fine rose gold chain.",
+            "metal": "Rose gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09326",
+                "DSC09333",
+                "DSC09335",
+                "DSC09342",
+                "DSC09345",
+                "DSC09347"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "open-circle-cluster-pendant",
+            "name": "Open Circle Cluster Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "A circle of mixed-cut diamonds.",
+            "description": "Baguette, marquise and round lab-grown diamonds set at angles around an open circle, on a white gold chain.",
+            "metal": "White gold",
+            "stones": "Mixed-cut lab-grown diamonds",
+            "photos": [
+                "DSC09348",
+                "DSC09350",
+                "DSC09352",
+                "DSC09355",
+                "DSC09357",
+                "DSC09359"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "rainbow-sapphire-bar-necklace",
+            "name": "Rainbow Sapphire Bar Necklace",
+            "category": "necklaces",
+            "collection": "Colour Edit",
+            "tagline": "A curve of rainbow sapphires.",
+            "description": "Oval sapphires in a rainbow of colours, each with a diamond accent, set in a gentle curve on a yellow gold chain.",
+            "metal": "Yellow gold",
+            "stones": "Multicolour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC09362",
+                "DSC09363",
+                "DSC09364",
+                "DSC09365",
+                "DSC09366"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "two-stone-drop-pendant",
+            "name": "Two-Stone Drop Pendant",
+            "category": "necklaces",
+            "collection": "Solitaire Pendants",
+            "tagline": "Two round diamonds, one above the other.",
+            "description": "Two round lab-grown diamonds stacked in a simple drop on a white gold chain.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09367",
+                "DSC09368",
+                "DSC09369",
+                "DSC09370"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "wishbone-solitaire-pendant",
+            "name": "Wishbone Solitaire Pendant",
+            "category": "necklaces",
+            "collection": "Solitaire Pendants",
+            "tagline": "A round diamond in a crossed wishbone.",
+            "description": "A round lab-grown diamond held at the point of a crossed white gold wishbone.",
+            "metal": "White gold",
+            "stones": "Round lab-grown diamond",
+            "photos": [
+                "DSC09372",
+                "DSC09373",
+                "DSC09374",
+                "DSC09375",
+                "DSC09376"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "double-circle-halo-pendant",
+            "name": "Double Circle Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "Two circles of diamonds, one inside the other.",
+            "description": "Two concentric circles of round lab-grown diamonds hang from a pavé bail on a rose gold chain.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC09377",
+                "DSC09378",
+                "DSC09379",
+                "DSC09380"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pear-halo-pendant",
+            "name": "Pear Halo Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "A pear diamond framed in a halo.",
+            "description": "A pear-shaped lab-grown diamond in a halo of small diamonds, with a pavé bail, on a rose gold chain.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC09381",
+                "DSC09382",
+                "DSC09383",
+                "DSC09385",
+                "DSC09386",
+                "DSC09387"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "swan-pendant",
+            "name": "Swan Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "A graceful swan with a pear diamond body.",
+            "description": "A rose gold swan whose body is a pear-shaped lab-grown diamond, on a fine rose gold chain.",
+            "metal": "Rose gold",
+            "stones": "Pear lab-grown diamond",
+            "photos": [
+                "DSC09388",
+                "DSC09390",
+                "DSC09393",
+                "DSC09394",
+                "DSC09396",
+                "DSC09399"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "oval-solitaire-pendant",
+            "name": "Oval Solitaire Pendant",
+            "category": "necklaces",
+            "collection": "Solitaire Pendants",
+            "tagline": "A single oval diamond in four claws.",
+            "description": "An oval lab-grown diamond held in four rose gold claws beneath a simple bail.",
+            "metal": "Rose gold",
+            "stones": "Oval lab-grown diamond",
+            "photos": [
+                "DSC09400",
+                "DSC09401",
+                "DSC09402",
+                "DSC09406",
+                "DSC09407",
+                "DSC09408"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "petal-cluster-pendant",
+            "name": "Petal Cluster Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "Pear diamonds gathered like petals.",
+            "description": "Pear and marquise lab-grown diamonds gathered like petals around flowing rose gold stems.",
+            "metal": "Rose gold",
+            "stones": "Pear & marquise lab-grown diamonds",
+            "photos": [
+                "DSC09409",
+                "DSC09411",
+                "DSC09415",
+                "DSC09417",
+                "DSC09420",
+                "DSC09422"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pear-solitaire-pendant-rose",
+            "name": "Pear Solitaire Pendant, Rose Gold",
+            "category": "necklaces",
+            "collection": "Solitaire Pendants",
+            "tagline": "A pear diamond on a rose gold chain.",
+            "description": "A pear-shaped lab-grown diamond in a rose gold setting, on a fine rose gold chain.",
+            "metal": "Rose gold",
+            "stones": "Pear lab-grown diamond",
+            "photos": [
+                "DSC09423",
+                "DSC09424",
+                "DSC09426",
+                "DSC09427",
+                "DSC09430",
+                "DSC09431"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "rainbow-wave-pendant",
+            "name": "Rainbow Wave Pendant",
+            "category": "necklaces",
+            "collection": "Colour Edit",
+            "tagline": "Square sapphires in a rainbow, edged in diamonds.",
+            "description": "Rows of square sapphires run from pink to orange through the rainbow, framed in lab-grown diamonds on a gently curved pendant.",
+            "metal": "Rose & white gold",
+            "stones": "Multicolour sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC09432",
+                "DSC09434",
+                "DSC09437",
+                "DSC09444",
+                "DSC09447",
+                "DSC09449"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-cushion-halo-pendant",
+            "name": "Pink Cushion Halo Pendant",
+            "category": "necklaces",
+            "collection": "Gemstone Pendants",
+            "tagline": "A pink cushion stone in a diamond halo.",
+            "description": "A large pink cushion-cut stone framed by a halo of lab-grown diamonds, in white gold.",
+            "metal": "White gold",
+            "stones": "Pink gemstone & lab-grown diamonds",
+            "photos": [
+                "DSC09451",
+                "DSC09453",
+                "DSC09454",
+                "DSC09456",
+                "DSC09457",
+                "DSC09459"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "cushion-solitaire-pendant",
+            "name": "Cushion Solitaire Pendant",
+            "category": "necklaces",
+            "collection": "Solitaire Pendants",
+            "tagline": "A cushion diamond in four claws.",
+            "description": "A cushion-cut lab-grown diamond held in four rose gold claws on a fine chain.",
+            "metal": "Rose gold",
+            "stones": "Cushion lab-grown diamond",
+            "photos": [
+                "DSC09460",
+                "DSC09462",
+                "DSC09464",
+                "DSC09465",
+                "DSC09467",
+                "DSC09469"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "ruby-halo-pendant",
+            "name": "Ruby Halo Pendant",
+            "category": "necklaces",
+            "collection": "Gemstone Pendants",
+            "tagline": "An octagonal ruby in a halo of diamonds.",
+            "description": "A rich red octagonal ruby framed by round lab-grown diamonds, set in yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Ruby & lab-grown diamonds",
+            "photos": [
+                "DSC09470",
+                "DSC09472",
+                "DSC09474",
+                "DSC09477",
+                "DSC09479",
+                "DSC09482"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "swirl-pave-pendant",
+            "name": "Swirl Pavé Pendant",
+            "category": "necklaces",
+            "collection": "Pendants",
+            "tagline": "Ribbons of pavé swirling around polished gold.",
+            "description": "Ribbons of pavé lab-grown diamonds swirl around polished rose gold in a sculptural teardrop.",
+            "metal": "Rose & white gold",
+            "stones": "Lab-grown diamonds",
+            "photos": [
+                "DSC09484",
+                "DSC09486",
+                "DSC09488",
+                "DSC09491",
+                "DSC09494",
+                "DSC09497"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "emerald-halo-pendant",
+            "name": "Emerald Halo Pendant",
+            "category": "necklaces",
+            "collection": "Gemstone Pendants",
+            "tagline": "A cushion emerald in a halo of diamonds.",
+            "description": "A deep green cushion emerald framed by a halo of lab-grown diamonds in yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Emerald & lab-grown diamonds",
+            "photos": [
+                "DSC09498",
+                "DSC09500",
+                "DSC09502",
+                "DSC09505",
+                "DSC09507",
+                "DSC09510"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "citrine-halo-pendant",
+            "name": "Golden Emerald-Cut Halo Pendant",
+            "category": "necklaces",
+            "collection": "Gemstone Pendants",
+            "tagline": "A golden step-cut stone in a diamond halo.",
+            "description": "A large golden emerald-cut stone framed by a halo of lab-grown diamonds, in white gold.",
+            "metal": "White gold",
+            "stones": "Yellow gemstone & lab-grown diamonds",
+            "photos": [
+                "DSC09511",
+                "DSC09514",
+                "DSC09518",
+                "DSC09520",
+                "DSC09523",
+                "DSC09525"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-round-halo-pendant",
+            "name": "Pink Round Halo Pendant",
+            "category": "necklaces",
+            "collection": "Gemstone Pendants",
+            "tagline": "A round pink stone in a diamond halo.",
+            "description": "A large round pink stone framed by a halo of lab-grown diamonds, in white gold.",
+            "metal": "White gold",
+            "stones": "Pink gemstone & lab-grown diamonds",
+            "photos": [
+                "DSC09526",
+                "DSC09529",
+                "DSC09531",
+                "DSC09534",
+                "DSC09536",
+                "DSC09538"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-emerald-cut-halo-pendant",
+            "name": "Pink Emerald-Cut Halo Pendant",
+            "category": "necklaces",
+            "collection": "Gemstone Pendants",
+            "tagline": "A pink step-cut stone in a diamond halo.",
+            "description": "A large pink emerald-cut stone framed by a halo of lab-grown diamonds, in white gold.",
+            "metal": "White gold",
+            "stones": "Pink gemstone & lab-grown diamonds",
+            "photos": [
+                "DSC09539",
+                "DSC09546",
+                "DSC09551",
+                "DSC09556",
+                "DSC09561",
+                "DSC09566"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-round-halo-studs",
+            "name": "Pink Round Halo Studs",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "Round pink stones in diamond halos.",
+            "description": "Round pink stones framed by halos of lab-grown diamonds, set as studs in white gold.",
+            "metal": "White gold",
+            "stones": "Pink gemstones & lab-grown diamonds",
+            "photos": [
+                "DSC09567",
+                "DSC09569",
+                "DSC09572",
+                "DSC09574",
+                "DSC09578",
+                "DSC09580"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-cushion-halo-studs",
+            "name": "Pink Cushion Halo Studs",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "Cushion pink stones in diamond halos.",
+            "description": "Cushion-cut pink stones framed by halos of lab-grown diamonds, set as studs in white gold.",
+            "metal": "White gold",
+            "stones": "Pink gemstones & lab-grown diamonds",
+            "photos": [
+                "DSC09581",
+                "DSC09583",
+                "DSC09586",
+                "DSC09588",
+                "DSC09591",
+                "DSC09593"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "love-knot-studs",
+            "name": "Love Knot Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "A round diamond wrapped in a gold knot.",
+            "description": "A round lab-grown diamond at the heart of a knot of polished and pavé yellow gold loops.",
+            "metal": "Yellow gold",
+            "stones": "Round lab-grown diamonds",
+            "photos": [
+                "DSC09594",
+                "DSC09596",
+                "DSC09598",
+                "DSC09601",
+                "DSC09603",
+                "DSC09605"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "mixed-cluster-studs",
+            "name": "Mixed Cluster Studs",
+            "category": "earrings",
+            "collection": "Everyday Studs",
+            "tagline": "Pear, princess and marquise diamonds in a cluster.",
+            "description": "A pear, a princess and a marquise lab-grown diamond clustered together on each yellow gold stud.",
+            "metal": "Yellow gold",
+            "stones": "Pear, princess & marquise lab-grown diamonds",
+            "photos": [
+                "DSC09606",
+                "DSC09609",
+                "DSC09649",
+                "DSC09651",
+                "DSC09654",
+                "DSC09657"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "pink-emerald-cut-halo-studs",
+            "name": "Pink Emerald-Cut Halo Studs",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "Pink step-cut stones in diamond halos.",
+            "description": "Emerald-cut pink stones framed by halos of lab-grown diamonds, set as studs in white gold.",
+            "metal": "White gold",
+            "stones": "Pink gemstones & lab-grown diamonds",
+            "photos": [
+                "DSC09610",
+                "DSC09613",
+                "DSC09637",
+                "DSC09640",
+                "DSC09642",
+                "DSC09646"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "ruby-heart-halo-studs",
+            "name": "Ruby Heart Halo Studs",
+            "category": "earrings",
+            "collection": "Colour Edit",
+            "tagline": "Heart-shaped rubies in diamond halos.",
+            "description": "Heart-shaped rubies framed by halos of lab-grown diamonds, set as studs in yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Rubies & lab-grown diamonds",
+            "photos": [
+                "DSC09614",
+                "DSC09618",
+                "DSC09623",
+                "DSC09628",
+                "DSC09631",
+                "DSC09635"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "emerald-pear-drop-earrings",
+            "name": "Emerald Pear Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Long emerald pears hanging from emerald studs.",
+            "description": "Long pear-shaped emeralds edged in lab-grown diamonds hang from small emerald studs, in yellow gold.",
+            "metal": "Yellow gold",
+            "stones": "Emeralds & lab-grown diamonds",
+            "photos": [
+                "DSC09658",
+                "DSC09661",
+                "DSC09665",
+                "DSC09668",
+                "DSC09671",
+                "DSC09674"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "sapphire-pear-drop-earrings",
+            "name": "Sapphire Pear Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Deep blue sapphire pears in diamond frames.",
+            "description": "Large pear-shaped blue sapphires framed in lab-grown diamonds hang from pavé hoops, in white gold.",
+            "metal": "White gold",
+            "stones": "Blue sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC09675",
+                "DSC09679",
+                "DSC09686",
+                "DSC09690",
+                "DSC09695",
+                "DSC09699"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "mint-emerald-cut-drop-earrings",
+            "name": "Mint Emerald-Cut Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Soft green step-cut stones in diamond frames.",
+            "description": "Mint green emerald-cut stones framed in lab-grown diamonds hang from pavé hoops, in white gold.",
+            "metal": "White gold",
+            "stones": "Green gemstones & lab-grown diamonds",
+            "photos": [
+                "DSC09700",
+                "DSC09703",
+                "DSC09707",
+                "DSC09710",
+                "DSC09714",
+                "DSC09717"
+            ],
+            "shoot": 4
+        },
+        {
+            "id": "sapphire-emerald-cut-drop-earrings",
+            "name": "Sapphire Emerald-Cut Drop Earrings",
+            "category": "earrings",
+            "collection": "Statement Earrings",
+            "tagline": "Blue step-cut sapphires in diamond frames.",
+            "description": "Emerald-cut blue sapphires framed in lab-grown diamonds hang from pavé hoops, in white gold.",
+            "metal": "White gold",
+            "stones": "Blue sapphires & lab-grown diamonds",
+            "photos": [
+                "DSC09718",
+                "DSC09722",
+                "DSC09725",
+                "DSC09727",
+                "DSC09730",
+                "DSC09733"
+            ],
+            "shoot": 4
+        }
+    ]
+}

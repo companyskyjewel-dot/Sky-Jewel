@@ -1,0 +1,236 @@
+"use client";
+
+import { Gem, Heart, MessageCircle, Rotate3d, ShieldCheck, Truck, Video } from "lucide-react";
+import { PieceViewerLazy } from "@/components/three/Lazy";
+import Image from "next/image";
+import Link from "next/link";
+import { useState } from "react";
+import { getProduct, type PieceProduct } from "@/lib/catalog";
+import { useHydrated } from "@/lib/hooks";
+import { formatINR } from "@/lib/pricing";
+import { whatsappLink } from "@/lib/site";
+import { useShop } from "@/lib/store";
+
+/** Product page for a photographed piece: gallery + enquiry-led purchase. */
+export default function PieceView({ product }: { product: PieceProduct }) {
+  // -1 = the live 3D model (shown first when the piece has one)
+  const [active, setActive] = useState(product.model ? -1 : 0);
+  const [zoom, setZoom] = useState<{ x: number; y: number } | null>(null);
+  const mounted = useHydrated();
+  const wished = useShop((s) => s.wishlist.includes(product.id));
+  const toggleWish = useShop((s) => s.toggleWishlist);
+  const match = product.matching ? getProduct(product.matching) : undefined;
+
+  const enquire = whatsappLink(`Hi SJC, I'd love the price and availability of the ${product.name}.`);
+  const videoCall = whatsappLink(`Hi SJC, I'd like to see the ${product.name} on a live video call.`);
+
+  return (
+    <div className="grid lg:grid-cols-[1.25fr_1fr]">
+      {/* ---------------- gallery */}
+      <div className="lg:sticky lg:top-0 lg:h-[100svh] lg:pt-24">
+        <div className="flex h-full flex-col gap-3 lg:flex-row-reverse lg:gap-4 lg:pb-8 lg:pl-8">
+          <div
+            className="relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden bg-navy-950 lg:aspect-auto"
+            onMouseMove={(e) => {
+              const r = e.currentTarget.getBoundingClientRect();
+              setZoom({ x: ((e.clientX - r.left) / r.width) * 100, y: ((e.clientY - r.top) / r.height) * 100 });
+            }}
+            onMouseLeave={() => setZoom(null)}
+          >
+            {product.images.map((src, i) => (
+              <Image
+                key={src}
+                src={src}
+                alt={i === 0 ? `${product.name}, ${product.stones.toLowerCase()} in ${product.metal.toLowerCase()}` : ""}
+                fill
+                preload={i === 0}
+                quality={90}
+                sizes="(max-width: 1024px) 100vw, 55vw"
+                className={`${/(campaign|editorial)\.webp$/.test(src) ? "bg-navy-950 object-contain" : "object-cover"} transition-[opacity,transform] duration-700 ease-[var(--ease-lux)] ${i === active ? "opacity-100" : "opacity-0"}`}
+                style={i === active && zoom ? { transform: "scale(1.9)", transformOrigin: `${zoom.x}% ${zoom.y}%` } : undefined}
+              />
+            ))}
+            {active === -1 && product.model && (
+              <div className="absolute inset-0 cursor-grab active:cursor-grabbing" data-lenis-prevent onMouseMove={(e) => e.stopPropagation()}>
+                <PieceViewerLazy url={product.model.url} metal={product.model.metal} />
+                <span className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 text-[11px] tracking-[0.2em] text-pearl/60">
+                  DRAG TO ROTATE · SCROLL TO ZOOM
+                </span>
+              </div>
+            )}
+            {active >= 0 && (
+              <span className="pointer-events-none absolute bottom-4 right-4 bg-navy-950/55 px-3 py-1.5 text-[11px] tracking-[0.2em] text-pearl/85 backdrop-blur">
+                {active + 1} / {product.images.length}
+              </span>
+            )}
+          </div>
+
+          <div className="flex gap-2 overflow-x-auto px-6 lg:w-20 lg:flex-col lg:overflow-visible lg:px-0" data-lenis-prevent>
+            {product.model && (
+              <button
+                onClick={() => setActive(-1)}
+                aria-label="View in 3D"
+                aria-pressed={active === -1}
+                className={`flex aspect-square w-16 shrink-0 flex-col items-center justify-center gap-1 border bg-navy-900 text-[10px] tracking-[0.18em] text-champagne-200 transition-all lg:w-full ${
+                  active === -1 ? "border-champagne-300" : "border-pearl/15 opacity-80 hover:opacity-100"
+                }`}
+              >
+                <Rotate3d className="h-5 w-5" strokeWidth={1.3} />
+                3D
+              </button>
+            )}
+            {product.images.map((src, i) => (
+              <button
+                key={src}
+                onClick={() => setActive(i)}
+                aria-label={`View image ${i + 1}`}
+                aria-pressed={i === active}
+                className={`relative aspect-square w-16 shrink-0 overflow-hidden border transition-all lg:w-full ${
+                  i === active ? "border-champagne-300" : "border-transparent opacity-60 hover:opacity-100"
+                }`}
+              >
+                <Image src={src} alt="" fill sizes="80px" className="object-cover" />
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* ---------------- details */}
+      <div className="px-6 pb-36 pt-10 lg:px-14 lg:pt-32">
+        <p className="eyebrow">{product.collection}</p>
+        <div className="mt-3 flex items-start justify-between gap-4">
+          <h1 className="font-display text-5xl font-light leading-[1.02]">{product.name}</h1>
+          <button
+            onClick={() => toggleWish(product.id)}
+            aria-label="Wishlist"
+            aria-pressed={mounted && wished}
+            className="mt-2 rounded-full border border-pearl/15 p-3 hover:border-champagne-300"
+          >
+            <Heart className={`h-4 w-4 ${mounted && wished ? "fill-champagne-300 text-champagne-300" : ""}`} strokeWidth={1.4} />
+          </button>
+        </div>
+        <p className="mt-4 font-display text-xl italic text-pearl/70">{product.tagline}</p>
+
+        <div className="mt-7">
+          {product.price === null ? (
+            <>
+              <p className="font-display text-4xl text-champagne-200">Price on request</p>
+              <p className="mt-1 text-sm text-mist">Personal quote on WhatsApp, usually within the hour</p>
+            </>
+          ) : (
+            <div className="flex items-baseline gap-4">
+              <span className="font-display text-4xl text-champagne-200">{formatINR(product.price)}</span>
+              <span className="text-xs text-mist">incl. GST</span>
+            </div>
+          )}
+        </div>
+
+        <div className="hairline my-9" />
+
+        <p className="leading-relaxed text-pearl/80">{product.description}</p>
+
+        <div className="mt-8 space-y-6 text-sm">
+          {specGroups(product).map(([title, rows]) => (
+            <section key={title}>
+              <h2 className="eyebrow">{title}</h2>
+              <dl className="mt-3 grid grid-cols-[9rem_1fr] gap-x-6 gap-y-2.5 border-t border-pearl/10 pt-3">
+                {rows.map(([k, v]) => (
+                  <div key={k} className="contents">
+                    <dt className="text-mist">{k}</dt>
+                    <dd>{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          ))}
+        </div>
+
+        {/* CTA */}
+        <div className="mt-10 flex flex-col gap-3">
+          <a href={enquire} target="_blank" rel="noopener noreferrer" className="btn-gold w-full">
+            <MessageCircle className="h-4 w-4" /> Enquire on WhatsApp
+          </a>
+          <a href={videoCall} target="_blank" rel="noopener noreferrer" className="btn-ghost w-full">
+            <Video className="h-4 w-4" /> See it live on a video call
+          </a>
+        </div>
+
+        <ul className="mt-9 grid grid-cols-3 gap-3 text-center text-[11px] leading-snug text-mist">
+          <li className="flex flex-col items-center gap-2"><ShieldCheck className="h-5 w-5 text-champagne-300" strokeWidth={1.2} />Certified lab-grown</li>
+          <li className="flex flex-col items-center gap-2"><Truck className="h-5 w-5 text-champagne-300" strokeWidth={1.2} />Free insured shipping</li>
+          <li className="flex flex-col items-center gap-2"><Gem className="h-5 w-5 text-champagne-300" strokeWidth={1.2} />Lifetime exchange</li>
+        </ul>
+
+        {match && (
+          <Link href={`/product/${match.slug}`} className="group mt-12 flex items-center gap-5 border border-pearl/10 p-4 transition-colors hover:border-champagne-300/50">
+            <span className="relative h-24 w-20 shrink-0 overflow-hidden">
+              <Image src={match.thumbnail} alt="" fill sizes="80px" className="object-cover transition-transform duration-700 group-hover:scale-105" />
+            </span>
+            <span>
+              <span className="eyebrow">Complete the set</span>
+              <span className="mt-1.5 block font-display text-2xl leading-tight">{match.name}</span>
+              <span className="mt-1 block text-xs tracking-[0.15em] text-champagne-200">VIEW →</span>
+            </span>
+          </Link>
+        )}
+
+        <div className="mt-12 space-y-px">
+          <Details title="Shipping & returns">
+            <p className="text-sm leading-relaxed text-mist">
+              Each piece is made to order and ships fully insured. Our team confirms timelines with your quote.
+            </p>
+          </Details>
+          <Details title="Care">
+            <p className="text-sm leading-relaxed text-mist">
+              Store separately in the SJC pouch. Clean gently with warm water, mild soap and a soft brush. Complimentary professional cleaning, for life.
+            </p>
+          </Details>
+        </div>
+      </div>
+
+      {/* mobile sticky CTA (CRO) */}
+      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
+        <div className="flex-1">
+          <p className="font-display text-xl leading-none text-champagne-200">
+            {product.price === null ? "Price on request" : formatINR(product.price)}
+          </p>
+          <p className="mt-1 text-[11px] text-mist">Quote on WhatsApp</p>
+        </div>
+        <a href={enquire} target="_blank" rel="noopener noreferrer" className="btn-gold !px-6 !py-3.5">
+          Enquire
+        </a>
+      </div>
+    </div>
+  );
+}
+
+const DIAMOND_KEYS = /diamond|stone|setting|carat|cut|clarity|colour|color/i;
+const METAL_KEYS = /metal|gold|purity|karat|weight/i;
+
+/** Product / diamond / metal detail tables; extra rows come from the piece's `specs`. */
+function specGroups(p: PieceProduct): [string, [string, string][]][] {
+  const extra = Object.entries(p.specs ?? {});
+  const product: [string, string][] = [];
+  const diamond: [string, string][] = [["Stones", p.stones]];
+  const metal: [string, string][] = [["Metal", p.metal]];
+  for (const row of extra) (DIAMOND_KEYS.test(row[0]) ? diamond : METAL_KEYS.test(row[0]) ? metal : product).push(row);
+  product.push(["Made", "Handcrafted to order"]);
+  return [
+    ["Product details", product],
+    ["Diamond details", diamond],
+    ["Metal details", metal],
+  ];
+}
+
+function Details({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <details className="group border-t border-pearl/10 py-5">
+      <summary className="flex cursor-pointer list-none items-center justify-between font-display text-xl">
+        {title}
+        <span className="text-mist transition-transform group-open:rotate-45">+</span>
+      </summary>
+      <div className="mt-4">{children}</div>
+    </details>
+  );
+}
