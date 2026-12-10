@@ -4,7 +4,7 @@ import { Gem, Heart, MessageCircle, Rotate3d, ShieldCheck, Truck, Video } from "
 import { PieceViewerLazy } from "@/components/three/Lazy";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { logEnquiry } from "@/app/actions";
 import { getProduct, type PieceProduct } from "@/lib/catalog";
 import { useHydrated } from "@/lib/hooks";
@@ -14,8 +14,22 @@ import { useShop } from "@/lib/store";
 
 /** Product page for a photographed piece: gallery + enquiry-led purchase. */
 export default function PieceView({ product }: { product: PieceProduct }) {
-  // -1 = the live 3D model (shown first when the piece has one)
-  const [active, setActive] = useState(product.model ? -1 : 0);
+  // -1 = the live 3D model. The page opens on the first photo (instant); the 3D view is the last
+  // thumbnail, and its model is fetched quietly once the page is idle so it opens fast when tapped.
+  const [active, setActive] = useState(0);
+  const modelUrl = product.model?.url;
+  useEffect(() => {
+    if (!modelUrl) return;
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    if (conn?.saveData) return;
+    const warm = () => void fetch(modelUrl, { priority: "low" } as RequestInit).catch(() => {});
+    if ("requestIdleCallback" in window) {
+      const id = window.requestIdleCallback(warm, { timeout: 4000 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const t = setTimeout(warm, 2500);
+    return () => clearTimeout(t);
+  }, [modelUrl]);
   const [zoom, setZoom] = useState<{ x: number; y: number } | null>(null);
   const mounted = useHydrated();
   const wished = useShop((s) => s.wishlist.includes(product.id));
@@ -69,19 +83,6 @@ export default function PieceView({ product }: { product: PieceProduct }) {
           </div>
 
           <div className="flex gap-2 overflow-x-auto px-6 lg:w-20 lg:flex-col lg:overflow-visible lg:px-0" data-lenis-prevent>
-            {product.model && (
-              <button
-                onClick={() => setActive(-1)}
-                aria-label="View in 3D"
-                aria-pressed={active === -1}
-                className={`flex aspect-square w-16 shrink-0 flex-col items-center justify-center gap-1 border bg-navy-900 text-[10px] tracking-[0.18em] text-champagne-200 transition-all lg:w-full ${
-                  active === -1 ? "border-champagne-300" : "border-pearl/15 opacity-80 hover:opacity-100"
-                }`}
-              >
-                <Rotate3d className="h-5 w-5" strokeWidth={1.3} />
-                3D
-              </button>
-            )}
             {product.images.map((src, i) => (
               <button
                 key={src}
@@ -95,6 +96,19 @@ export default function PieceView({ product }: { product: PieceProduct }) {
                 <Image src={src} alt="" fill sizes="80px" className="object-cover" />
               </button>
             ))}
+            {product.model && (
+              <button
+                onClick={() => setActive(-1)}
+                aria-label="View in 3D"
+                aria-pressed={active === -1}
+                className={`flex aspect-square w-16 shrink-0 flex-col items-center justify-center gap-1 border bg-navy-900 text-[10px] tracking-[0.18em] text-champagne-200 transition-all lg:w-full ${
+                  active === -1 ? "border-champagne-300" : "border-pearl/15 opacity-80 hover:opacity-100"
+                }`}
+              >
+                <Rotate3d className="h-5 w-5" strokeWidth={1.3} />
+                3D
+              </button>
+            )}
           </div>
         </div>
       </div>
