@@ -395,7 +395,7 @@ def link(bm, Ma, ea, Mb, eb, r):
     gems.add_tube(bm, pa, pb, r, segments=10)
     mid = (pa + pb) / 2
     side = (Ma.col[1].xyz + Mb.col[1].xyz).normalized()
-    half = r * 2.6          # r = 0.11 W -> the cross pin stays hidden under the stones
+    half = r * 1.5          # short cross pin: stays hidden under the stones (no visible bow-tie)
     gems.add_tube(bm, mid - side * half, mid + side * half, r * 1.15, segments=10)
 
 
@@ -433,11 +433,18 @@ def jump_ring(bm, center, normal, radius, wire, seg=24):
     gems.add_loop_tube(bm, path, wire, segments=8, closed=True)
 
 
-def chain(bm, at, s0, s1, wire=0.28, link_len=1.6):
-    """Fine cable chain along the neck curve between arc lengths s0..s1 (alternating links)."""
-    s = s0
-    k = 0
-    while s + link_len <= s1:
+def chain(bm, at, s0, s1, wire=0.28, link_len=1.6, reach=0.5):
+    """Fine cable chain along the neck curve between arc lengths s0..s1 (alternating links).
+    The links are spaced so the run is filled exactly (no short gap left at the end), and the end
+    links reach `reach` x link_len past s0 / s1 so they hook into the clasp, bail or setting."""
+    a, b = s0 - link_len * reach, s1 + link_len * reach
+    span = b - a
+    if span < link_len:
+        return
+    n = max(2, math.ceil((span - link_len) / (link_len * 0.78)) + 1)
+    step = (span - link_len) / (n - 1)
+    for k in range(n):
+        s = a + step * k
         p0, tan, _ = at(s)
         p1, _, _ = at(s + link_len)
         c = (p0 + p1) / 2
@@ -451,8 +458,6 @@ def chain(bm, at, s0, s1, wire=0.28, link_len=1.6):
             t = TAU * i / 16
             path.append(c + axis * math.cos(t) * ln * 0.62 + nrm.cross(axis).normalized() * math.sin(t) * ln * 0.32)
         gems.add_loop_tube(bm, path, wire, segments=6, closed=True)
-        s += link_len * 0.78
-        k += 1
 
 
 # ---------------------------------------------------------------------------
@@ -756,15 +761,27 @@ def necklace_row(P, at, length, clasp, spec, tilt=(8, 50), claws=4, gap=0.06, st
     return frames
 
 
+def clasp_fit(at, length, frames, overlap=0.15):
+    """The box clasp that exactly fills the space at the back between the two ends of a stone row
+    (frames sorted by s), so it meets the end settings with no gap. -> (frame at its centre, length)"""
+    Fa, ea, _, sa = frames[0]
+    Fb, eb, _, sb = frames[-1]
+    front = (sa - ea) + overlap            # from s = 0 to the first stone's edge
+    back = (length - (sb + eb)) + overlap  # from the last stone's edge round to s = length
+    c = (front - back) / 2.0
+    p, tan, w = at(c % length)
+    return neck_frame(p, tan, w), front + back
+
+
 def close_with_clasp(P, at, length, clasp, frames, d):
-    """Box clasp at the back centre, linked to both ends of a row (frames sorted by s)."""
-    p, tan, w = at(0.0)
-    Mc = neck_frame(p, tan, w)
-    box_clasp(P.bm, Mc, clasp * 0.9, d)
+    """Box clasp at the back, sized to meet both ends of a row (frames sorted by s) and linked to them."""
+    Mc, ln = clasp_fit(at, length, frames)
+    box_clasp(P.bm, Mc, ln, d)
     Fa, ea, Wa, _ = frames[0]
     Fb, eb, Wb, _ = frames[-1]
-    link(P.bm, Mc @ Matrix.Translation((clasp * 0.42, 0, 0)), d * 0.4, Fa, ea, 0.11 * min(d, Wa))
-    link(P.bm, Fb, eb, Mc @ Matrix.Translation((-clasp * 0.42, 0, 0)), d * 0.4, 0.11 * min(d, Wb))
+    half = ln / 2 - d * 0.2
+    link(P.bm, Mc @ Matrix.Translation((half, 0, 0)), d * 0.4, Fa, ea, 0.11 * min(d, Wa))
+    link(P.bm, Fb, eb, Mc @ Matrix.Translation((-half, 0, 0)), d * 0.4, 0.11 * min(d, Wb))
     P.flush(force=True)
 
 

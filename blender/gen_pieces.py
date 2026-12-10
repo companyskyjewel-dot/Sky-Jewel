@@ -278,7 +278,7 @@ def cascade_pear_necklace():
     at = J.neck_curve(L, drop=52)
     collar = dict(shape="pear", W=4.2, ratio=1.25, claws=3)
     fr = J.necklace_row(P, at, L, clasp, lambda w, k: dict(collar), gap=0.12, end=end)
-    back_chain(P, at, L, clasp, end + 2)
+    back_chain(P, at, L, clasp, end)
     n = max(k for k, _ in ranked(fr, L))
     for k, (F, e, W, sc) in ranked(fr, L):
         t = k / max(1, n)                                   # 0 centre .. 1 ends
@@ -333,9 +333,8 @@ def emerald_teardrop():
     P = J.Piece("yellow")
     L, clasp = 400.0, 8.0
     at = J.neck_curve(L, drop=55)
-    J.necklace_row(P, at, L, clasp, lambda w, k: dict(shape="round", W=2.6, mount="bezel", bond="bib"), gap=0.10)
-    p, tan, w = at(0.0)
-    J.box_clasp(P.bm, J.neck_frame(p, tan, w), clasp * 0.8, 2.6)
+    fr0 = J.necklace_row(P, at, L, clasp, lambda w, k: dict(shape="round", W=2.6, mount="bezel", bond="bib"), gap=0.10)
+    J.close_with_clasp(P, at, L, clasp, fr0, 2.6)
     P.flush(force=True)
     rows = 4
     lowest = None
@@ -384,11 +383,12 @@ def grand_waterfall():
     J.necklace_row(P, at, L, clasp, lambda w, k: dict(shape="round", W=2.4, mount="beads", bond="collar"), gap=0.08, end=end)
     at1 = J.offset_curve(at, lambda w: 3.0)
     fr = J.necklace_row(P, at1, L, clasp, lambda w, k: dict(shape="marquise", W=1.9, ratio=2.2, mount="beads", bond="collar"), gap=0.25, end=end - 2)
-    for a, b in ((clasp / 2, L / 2 - end - 1), (L / 2 + end + 1, L - clasp / 2)):
+    # the plain bands run from inside the clasp box to the first stones (no gap at either end)
+    for a, b in ((clasp * 0.25, L / 2 - end - 1), (L / 2 + end + 1, L - clasp * 0.25)):
         J.flat_band(P.bm, at, a, b, 5.5, 0.9)
         P.flush(force=True)
     p, tan, w = at(0.0)
-    J.box_clasp(P.bm, J.neck_frame(p, tan, w), clasp * 0.8, 3.0)
+    J.box_clasp(P.bm, J.neck_frame(p, tan, w), clasp * 0.8, 5.6)   # as wide as the 5.5 mm straps it joins
     P.flush(force=True)
     n = max(k for k, _ in ranked(fr, L))
     for k, (F, e, W, sc) in ranked(fr, L):

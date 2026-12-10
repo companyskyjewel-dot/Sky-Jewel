@@ -286,9 +286,11 @@ def build(a):
     # clasp at the back joins the two ends
     p, tan, w = at(0.0)
     Mc = place(p, tan, w)
-    add_clasp(bm_metal, Mc, a.clasp * 0.9, a.d_back)
-    add_link(bm_metal, frames[-1][0], frames[-1][1], Mc @ Matrix.Translation((-a.clasp * 0.42 - a.d_back * 0.3, 0, 0)), a.d_back)
-    add_link(bm_metal, Mc @ Matrix.Translation((a.clasp * 0.42 + a.d_back * 0.3, 0, 0)), a.d_back, frames[0][0], frames[0][1])
+    # the row runs from s = clasp/2 to length - clasp/2: the box fills that space, meeting both end settings
+    cl = a.clasp + 0.3
+    add_clasp(bm_metal, Mc, cl, a.d_back)
+    add_link(bm_metal, frames[-1][0], frames[-1][1], Mc @ Matrix.Translation((-cl / 2 + a.d_back * 0.2, 0, 0)), a.d_back)
+    add_link(bm_metal, Mc @ Matrix.Translation((cl / 2 - a.d_back * 0.2, 0, 0)), a.d_back, frames[0][0], frames[0][1])
 
     flush(bm_metal)
     for o in bpy.context.selected_objects:
