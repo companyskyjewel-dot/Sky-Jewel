@@ -17,6 +17,12 @@ export default function PieceView({ product }: { product: PieceProduct }) {
   // -1 = the live 3D model. The page opens on the first photo (instant); the 3D view is the last
   // thumbnail, and its model is fetched quietly once the page is idle so it opens fast when tapped.
   const [active, setActive] = useState(0);
+  // the first photo loads alone at top priority; the rest of the gallery waits until it is on screen
+  const [firstShown, setFirstShown] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setFirstShown(true), 2500); // never hold the gallery back for long
+    return () => clearTimeout(t);
+  }, []);
   const modelUrl = product.model?.url;
   useEffect(() => {
     if (!modelUrl) return;
@@ -54,19 +60,31 @@ export default function PieceView({ product }: { product: PieceProduct }) {
             }}
             onMouseLeave={() => setZoom(null)}
           >
-            {product.images.map((src, i) => (
+            {!firstShown && (
+              <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[radial-gradient(ellipse_at_50%_40%,#17306a_0%,#08142f_55%,#030817_100%)]">
+                <div className="h-px w-40 overflow-hidden bg-white/10">
+                  <div className="h-full w-1/3 animate-[loadbar_1.1s_ease-in-out_infinite] bg-champagne-300" />
+                </div>
+                <span className="eyebrow">Polishing facets</span>
+              </div>
+            )}
+            {product.images.map((src, i) =>
+              i === 0 || i === active || firstShown ? (
               <Image
                 key={src}
                 src={src}
                 alt={i === 0 ? `${product.name}, ${product.stones.toLowerCase()} in ${product.metal.toLowerCase()}` : ""}
                 fill
                 preload={i === 0}
+                fetchPriority={i === 0 ? "high" : "low"}
+                onLoad={i === 0 ? () => setFirstShown(true) : undefined}
                 quality={90}
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className={`${/(campaign|editorial)\.webp$/.test(src) ? "bg-navy-950 object-contain" : "object-cover"} transition-[opacity,transform] duration-700 ease-[var(--ease-lux)] ${i === active ? "opacity-100" : "opacity-0"}`}
                 style={i === active && zoom ? { transform: "scale(1.9)", transformOrigin: `${zoom.x}% ${zoom.y}%` } : undefined}
               />
-            ))}
+              ) : null,
+            )}
             {active === -1 && product.model && (
               <div className="absolute inset-0 cursor-grab active:cursor-grabbing" data-lenis-prevent onMouseMove={(e) => e.stopPropagation()}>
                 <PieceViewerLazy url={product.model.url} metal={product.model.metal} />
@@ -93,7 +111,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
                   i === active ? "border-champagne-300" : "border-transparent opacity-60 hover:opacity-100"
                 }`}
               >
-                <Image src={src} alt="" fill sizes="80px" className="object-cover" />
+                {firstShown && <Image src={src} alt="" fill sizes="80px" className="object-cover" />}
               </button>
             ))}
             {product.model && (
