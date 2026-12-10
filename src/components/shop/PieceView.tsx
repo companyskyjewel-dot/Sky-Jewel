@@ -5,6 +5,7 @@ import { PieceViewerLazy } from "@/components/three/Lazy";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { logEnquiry } from "@/app/actions";
 import { getProduct, type PieceProduct } from "@/lib/catalog";
 import { useHydrated } from "@/lib/hooks";
 import { formatINR } from "@/lib/pricing";
@@ -23,6 +24,8 @@ export default function PieceView({ product }: { product: PieceProduct }) {
 
   const enquire = whatsappLink(`Hi SJC, I'd love the price and availability of the ${product.name}.`);
   const videoCall = whatsappLink(`Hi SJC, I'd like to see the ${product.name} on a live video call.`);
+  // every tap is saved as a lead in Supabase (never blocks the chat opening)
+  const lead = (kind: "whatsapp" | "video_call") => () => void logEnquiry(kind, product.id, `/product/${product.slug}`).catch(() => {});
 
   return (
     <div className="grid lg:grid-cols-[1.25fr_1fr]">
@@ -148,10 +151,10 @@ export default function PieceView({ product }: { product: PieceProduct }) {
 
         {/* CTA */}
         <div className="mt-10 flex flex-col gap-3">
-          <a href={enquire} target="_blank" rel="noopener noreferrer" className="btn-gold w-full">
+          <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="btn-gold w-full">
             <MessageCircle className="h-4 w-4" /> Enquire on WhatsApp
           </a>
-          <a href={videoCall} target="_blank" rel="noopener noreferrer" className="btn-ghost w-full">
+          <a href={videoCall} onClick={lead("video_call")} target="_blank" rel="noopener noreferrer" className="btn-ghost w-full">
             <Video className="h-4 w-4" /> See it live on a video call
           </a>
         </div>
@@ -197,7 +200,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
           </p>
           <p className="mt-1 text-[11px] text-mist">Quote on WhatsApp</p>
         </div>
-        <a href={enquire} target="_blank" rel="noopener noreferrer" className="btn-gold !px-6 !py-3.5">
+        <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="btn-gold !px-6 !py-3.5">
           Enquire
         </a>
       </div>

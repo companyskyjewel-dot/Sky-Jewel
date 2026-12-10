@@ -1,10 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { Bodoni_Moda, Cormorant_Garamond, Jost } from "next/font/google";
+import AuthSync from "@/components/layout/AuthSync";
+import CatalogSync from "@/components/layout/CatalogSync";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import SmoothScroll from "@/components/layout/SmoothScroll";
 import CartDrawer from "@/components/shop/CartDrawer";
 import WhatsAppButton from "@/components/shop/WhatsAppButton";
+import { loadCatalog } from "@/lib/catalog-db";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -52,6 +55,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-IN" className={`${bodoni.variable} ${jost.variable} ${logoFont.variable} antialiased`}>
       <body className="min-h-dvh">
+        <CatalogData />
+        <AuthSync />
         <SmoothScroll />
         <Header />
         <main>{children}</main>
@@ -61,4 +66,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </body>
     </html>
   );
+}
+
+/** product text from Supabase (cached), handed to the browser before anything reads the catalogue */
+async function CatalogData() {
+  return <CatalogSync rows={await loadCatalog()} />;
 }

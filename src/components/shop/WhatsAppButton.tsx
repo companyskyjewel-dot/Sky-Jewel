@@ -1,8 +1,12 @@
+"use client";
+
+import { logEnquiry } from "@/app/actions";
 import { whatsappLink } from "@/lib/site";
 
 export default function WhatsAppButton() {
   return (
     <a
+      onClick={() => void logEnquiry("whatsapp", null, window.location.pathname).catch(() => {})}
       href={whatsappLink("Hello SJC, I'd like help choosing a diamond.")}
       target="_blank"
       rel="noopener noreferrer"

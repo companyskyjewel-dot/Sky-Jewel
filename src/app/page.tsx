@@ -5,6 +5,7 @@ import CreateTeaser from "@/components/home/CreateTeaser";
 import Hero from "@/components/home/Hero";
 import Reveal from "@/components/ui/Reveal";
 import { getProducts } from "@/lib/catalog";
+import { loadCatalog } from "@/lib/catalog-db";
 import { fromPrice } from "@/lib/pricing";
 import { whatsappLink } from "@/lib/site";
 
@@ -17,7 +18,8 @@ const TRUST = [
   "Lifetime Exchange",
 ];
 
-export default function Home() {
+export default async function Home() {
+  await loadCatalog();
   const products = getProducts();
   const signature = products.slice(0, 8);
 

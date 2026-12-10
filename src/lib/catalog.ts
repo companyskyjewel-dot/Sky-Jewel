@@ -300,9 +300,58 @@ const PRODUCTS: Product[] = [...PIECES];
 /** categories that actually have products (drives the collection tabs) */
 export const SHOP_CATEGORIES = CATEGORIES.filter((c) => PRODUCTS.some((p) => p.category === c.id));
 
-export function getProducts(): Product[] {
-  return PRODUCTS;
+/** a row of Supabase `products`: the fields the owner edits there (see supabase/schema.sql) */
+export interface ProductRow {
+  id: string;
+  name: string;
+  collection: string | null;
+  tagline: string | null;
+  description: string | null;
+  metal: string | null;
+  stones: string | null;
+  specs: Record<string, string> | null;
+  price: number | null;
+  active: boolean;
+  sort: number;
 }
+
+const HIDDEN = new Set<string>();
+let applied: ProductRow[] | null = null;
+
+/**
+ * Overlays the editable product text from Supabase on the built-in catalogue (photos, 3D models and
+ * categories stay in code). Products switched off in Supabase are hidden from listings. Called with
+ * the same cached rows on the server (lib/catalog-db) and in the browser (CatalogSync), so both
+ * render the same catalogue. Without rows (Supabase unreachable) the built-in text is used.
+ */
+export function applyProductRows(rows: ProductRow[]) {
+  if (applied === rows) return;
+  applied = rows;
+  const order = new Map<string, number>();
+  for (const r of rows) {
+    const p = PIECES.find((x) => x.id === r.id);
+    if (!p) continue;
+    p.name = r.name || p.name;
+    if (r.collection) p.collection = r.collection;
+    if (r.tagline) p.tagline = r.tagline;
+    if (r.description) p.description = r.description;
+    if (r.metal) p.metal = r.metal;
+    if (r.stones) p.stones = r.stones;
+    p.specs = r.specs && Object.keys(r.specs).length ? r.specs : undefined;
+    p.price = r.price ?? null;
+    if (r.active) HIDDEN.delete(r.id);
+    else HIDDEN.add(r.id);
+    order.set(r.id, r.sort);
+  }
+  if (order.size) PRODUCTS.sort((a, b) => (order.get(a.id) ?? 1e9) - (order.get(b.id) ?? 1e9));
+}
+
+/** products on sale (hidden ones left out) */
+export function getProducts(): Product[] {
+  return HIDDEN.size ? PRODUCTS.filter((p) => !HIDDEN.has(p.id)) : PRODUCTS;
+}
+
+export const isHidden = (id: string) => HIDDEN.has(id);
 
 export function getRings(): RingProduct[] {
   return RINGS;
@@ -317,7 +366,7 @@ export function getRing(slug: string): RingProduct | undefined {
 }
 
 export function getCollections(category?: Category): string[] {
-  return [...new Set(PRODUCTS.filter((p) => !category || p.category === category).map((p) => p.collection))];
+  return [...new Set(getProducts().filter((p) => !category || p.category === category).map((p) => p.collection))];
 }
 
 export const metalById = (id: MetalId) => METALS.find((m) => m.id === id) ?? METALS[0];

@@ -5,16 +5,19 @@ import Reveal from "@/components/ui/Reveal";
 import Configurator from "@/components/shop/Configurator";
 import PieceView from "@/components/shop/PieceView";
 import ProductCard from "@/components/shop/ProductCard";
-import { getProduct, getProducts, type Product } from "@/lib/catalog";
+import { getProduct, getProducts, isHidden, type Product } from "@/lib/catalog";
+import { loadCatalog } from "@/lib/catalog-db";
 import { fromPrice } from "@/lib/pricing";
 import { SITE } from "@/lib/site";
 
-export function generateStaticParams() {
+export async function generateStaticParams() {
+  await loadCatalog();
   return getProducts().map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/product/[slug]">): Promise<Metadata> {
   const { slug } = await params;
+  await loadCatalog();
   const p = getProduct(slug);
   if (!p) return {};
   if (p.kind === "piece") {
@@ -53,8 +56,9 @@ export default function ProductPage({ params }: PageProps<"/product/[slug]">) {
 
 async function ProductContent({ params }: { params: PageProps<"/product/[slug]">["params"] }) {
   const { slug } = await params;
+  await loadCatalog();
   const product = getProduct(slug);
-  if (!product) notFound();
+  if (!product || isHidden(product.id)) notFound();
 
   // same collection first, then same category, then the rest
   const score = (p: Product) => Number(p.collection === product.collection) * 2 + Number(p.category === product.category);
