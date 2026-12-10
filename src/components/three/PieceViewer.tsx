@@ -1,6 +1,6 @@
 "use client";
 
-import { Environment, OrbitControls, useGLTF, useProgress } from "@react-three/drei";
+import { Environment, OrbitControls, useEnvironment, useGLTF, useProgress } from "@react-three/drei";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
@@ -39,6 +39,23 @@ type Fit = {
   camera: THREE.Vector3;
 };
 
+/** the procedural studio seen inside the diamonds: built once per visit, shared by every viewer */
+let diamondEnvCache: THREE.Texture | null = null;
+const diamondEnv = () => (diamondEnvCache ??= createDiamondEnv());
+
+/**
+ * Gets a piece's 3D view ready before it is opened: downloads and unpacks the model (and the
+ * mannequin it is worn on), the studio lighting, and builds the diamond environment. Called while
+ * the visitor looks at the photos, so tapping "3D" only has to draw.
+ */
+export function preloadPiece(url: string, mannequin: boolean) {
+  const version = url.includes("?") ? url.slice(url.indexOf("?")) : "";
+  useGLTF.preload(url);
+  if (mannequin) useGLTF.preload(`/models/stage/mannequin.glb${version}`);
+  useEnvironment.preload({ files: ENV_URL });
+  diamondEnv();
+}
+
 /**
  * A photographed piece rebuilt in Blender (blender/gen_pieces.py). Node contract:
  *   Metal_<key>           metal meshes (colour from the key)
@@ -52,7 +69,7 @@ type Fit = {
  */
 function Piece({ url, metal, quality, autoRotate }: { url: string; metal: PieceMetal; quality: "high" | "low"; autoRotate: boolean }) {
   const { scene } = useGLTF(url);
-  const envMap = useMemo(() => createDiamondEnv(), []);
+  const envMap = diamondEnv();
   const version = url.includes("?") ? url.slice(url.indexOf("?")) : "";
 
   const { metalMeshes, stageMeshes, stoneSets, mode, jewel, focus, focusCam, king } = useMemo(() => {
@@ -584,6 +601,7 @@ function Spotlit({ fit, quality }: { fit: Fit; quality: "high" | "low" }) {
   const light = useRef<THREE.SpotLight>(null);
   const housing = useRef<THREE.MeshStandardMaterial>(null);
   const glow = useRef<THREE.MeshBasicMaterial>(null);
+  const beamMesh = useRef<THREE.Mesh>(null);
   const target = useMemo(() => new THREE.Object3D(), []);
   useLayoutEffect(() => {
     target.position.set(fit.cx, fit.bottom, fit.cz);
@@ -629,7 +647,8 @@ function Spotlit({ fit, quality }: { fit: Fit; quality: "high" | "low" }) {
       glow.current.opacity = f;
       glow.current.visible = f > 0.01;
     }
-    beam.uniforms.opacity.value = 0.34 * f;
+    const bm = beamMesh.current?.material as THREE.ShaderMaterial | undefined;
+    if (bm) bm.uniforms.opacity.value = 0.34 * f;
   });
   return (
     <group position={[fit.cx, 0, fit.cz]}>
@@ -652,7 +671,7 @@ function Spotlit({ fit, quality }: { fit: Fit; quality: "high" | "low" }) {
         <meshBasicMaterial ref={glow} color="#dfe6ff" toneMapped={false} transparent />
       </mesh>
       {/* the beam */}
-      <mesh position={[0, fit.bottom + beamH / 2, 0]} material={beam}>
+      <mesh position={[0, fit.bottom + beamH / 2, 0]} ref={beamMesh} material={beam}>
         <cylinderGeometry args={[r * 0.74, r * 1.02, beamH, 96, 1, true]} />
       </mesh>
       <spotLight

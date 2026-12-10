@@ -24,18 +24,20 @@ export default function PieceView({ product }: { product: PieceProduct }) {
     return () => clearTimeout(t);
   }, []);
   const modelUrl = product.model?.url;
+  const worn = product.category === "necklaces";
   useEffect(() => {
-    if (!modelUrl) return;
+    if (!modelUrl || !firstShown) return;
     const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
     if (conn?.saveData) return;
-    const warm = () => void fetch(modelUrl, { priority: "low" } as RequestInit).catch(() => {});
+    // after the main photo is up: fetch the 3D code, model, mannequin and lighting in the background
+    const warm = () => void import("@/components/three/PieceViewer").then((m) => m.preloadPiece(modelUrl, worn)).catch(() => {});
     if ("requestIdleCallback" in window) {
-      const id = window.requestIdleCallback(warm, { timeout: 4000 });
+      const id = window.requestIdleCallback(warm, { timeout: 3000 });
       return () => window.cancelIdleCallback(id);
     }
-    const t = setTimeout(warm, 2500);
+    const t = setTimeout(warm, 1500);
     return () => clearTimeout(t);
-  }, [modelUrl]);
+  }, [modelUrl, worn, firstShown]);
   const [zoom, setZoom] = useState<{ x: number; y: number } | null>(null);
   const mounted = useHydrated();
   const wished = useShop((s) => s.wishlist.includes(product.id));
