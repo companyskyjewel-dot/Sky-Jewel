@@ -1,20 +1,18 @@
 "use client";
 
-import { MeshRefractionMaterial, useEnvironment, useGLTF } from "@react-three/drei";
+import { useGLTF } from "@react-three/drei";
 import { useFrame } from "@react-three/fiber";
-import { useMemo, useRef } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { metalById, modelUrl, type MetalId, type ShapeId } from "@/lib/catalog";
+import { createDiamondMaterial } from "./DiamondMaterial";
+import { createDiamondEnv } from "./diamondEnv";
+import { splitStones } from "./stones";
 
 export const ENV_URL = "/env/sjc-studio.hdr";
-/** bright light-tent seen only through the diamonds (blender/gen_diamond_hdr.py) */
-export const DIAMOND_ENV_URL = "/env/sjc-diamond.hdr";
-
-// three r18x removed the `cube_uv_reflection_fragment` chunk; drei's
-// MeshRefractionMaterial still #includes it but only samples the equirect map,
-// so an empty stub is a safe compatibility shim.
-const chunks = THREE.ShaderChunk as Record<string, string>;
-if (chunks.cube_uv_reflection_fragment === undefined) chunks.cube_uv_reflection_fragment = "";
+/** the procedural studio seen inside the diamonds: built once per visit, shared by every viewer */
+let diamondEnvCache: THREE.Texture | null = null;
+export const diamondEnv = () => (diamondEnvCache ??= createDiamondEnv());
 
 /**
  * A glTF mesh node rendered with our own material. Keeps the node's local
@@ -28,21 +26,24 @@ function Part({ node, children }: { node: THREE.Object3D; children: React.ReactN
   );
 }
 
-/** Real-time diamond: ray-traced refraction inside the stone + dispersion ("fire"). */
-function Diamond({ node, envMap, quality }: { node: THREE.Object3D; envMap: THREE.Texture; quality: "high" | "low" }) {
+/** Real-time diamonds, one or many in a merged mesh: each is ray-traced as a cut stone (DiamondMaterial). */
+function Diamond({ node, quality }: { node: THREE.Object3D; quality: "high" | "low" }) {
+  const ref = useRef<THREE.InstancedMesh>(null);
+  const merged = (node as THREE.Mesh).geometry;
+  const { geometry, matrices } = useMemo(() => splitStones(merged), [merged]);
+  const material = useMemo(() => createDiamondMaterial({ geometry, envMap: diamondEnv(), quality }), [geometry, quality]);
+  useEffect(() => () => geometry.dispose(), [geometry]);
+  useEffect(() => () => material.dispose(), [material]);
+  useLayoutEffect(() => {
+    const im = ref.current;
+    if (!im) return;
+    matrices.forEach((m, i) => im.setMatrixAt(i, m));
+    im.instanceMatrix.needsUpdate = true;
+  }, [matrices]);
   return (
-    <Part node={node}>
-      <MeshRefractionMaterial
-        envMap={envMap}
-        bounces={quality === "high" ? 4 : 2}
-        ior={2.42}
-        fresnel={0.9}
-        aberrationStrength={quality === "high" ? 0.018 : 0}
-        fastChroma
-        color="#ffffff"
-        toneMapped={false}
-      />
-    </Part>
+    <group position={node.position} quaternion={node.quaternion} scale={node.scale}>
+      <instancedMesh ref={ref} key={matrices.length} args={[geometry, material, matrices.length]} frustumCulled={false} />
+    </group>
   );
 }
 
@@ -77,7 +78,6 @@ export interface JewelProps {
  */
 export function Jewel({ productId, shape, metal, carat = 1, quality = "high", scale = 0.06 }: JewelProps) {
   const { nodes } = useGLTF(modelUrl(productId, shape)) as unknown as { nodes: GLTFNodes };
-  const envMap = useEnvironment({ files: DIAMOND_ENV_URL });
   const setting = nodes.Setting;
   // carat -> linear size is the cube root of the mass ratio
   const caratScale = Math.cbrt(carat / 1);
@@ -87,13 +87,13 @@ export function Jewel({ productId, shape, metal, carat = 1, quality = "high", sc
       <Part node={nodes.Band}>
         <MetalMaterial metal={metal} />
       </Part>
-      {nodes.Pave && <Diamond node={nodes.Pave} envMap={envMap} quality={quality} />}
+      {nodes.Pave && <Diamond node={nodes.Pave} quality={quality} />}
       <group position={setting.position} quaternion={setting.quaternion} scale={caratScale}>
         <Part node={nodes.Head}>
           <MetalMaterial metal={metal} />
         </Part>
-        <Diamond node={nodes.CenterStone} envMap={envMap} quality={quality} />
-        {nodes.Halo && <Diamond node={nodes.Halo} envMap={envMap} quality={quality} />}
+        <Diamond node={nodes.CenterStone} quality={quality} />
+        {nodes.Halo && <Diamond node={nodes.Halo} quality={quality} />}
         <Glints count={quality === "high" ? 7 : 4} radius={2.4} height={3.5} />
       </group>
     </group>

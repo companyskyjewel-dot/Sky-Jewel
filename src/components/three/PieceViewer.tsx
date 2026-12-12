@@ -6,8 +6,7 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 import { useRenderQuality } from "@/lib/hooks";
 import { createDiamondMaterial } from "./DiamondMaterial";
-import { createDiamondEnv } from "./diamondEnv";
-import { ENV_URL } from "./Jewel";
+import { diamondEnv, ENV_URL } from "./Jewel";
 
 /** metal looks per piece (catalog `metal` text -> PBR) */
 const METALS = {
@@ -38,10 +37,6 @@ type Fit = {
   target: THREE.Vector3;
   camera: THREE.Vector3;
 };
-
-/** the procedural studio seen inside the diamonds: built once per visit, shared by every viewer */
-let diamondEnvCache: THREE.Texture | null = null;
-const diamondEnv = () => (diamondEnvCache ??= createDiamondEnv());
 
 /**
  * Gets a piece's 3D view ready before it is opened: downloads and unpacks the model (and the
