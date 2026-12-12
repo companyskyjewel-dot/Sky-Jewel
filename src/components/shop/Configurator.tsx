@@ -45,12 +45,12 @@ export default function Configurator({ product: initial, atelier = false }: { pr
   };
 
   return (
-    <div className="grid lg:grid-cols-[1.25fr_1fr]">
+    <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
       {/* ---------------- viewer */}
       <div className="relative h-[62svh] bg-[radial-gradient(ellipse_at_50%_40%,#17306a_0%,#08142f_55%,#030817_100%)] lg:sticky lg:top-0 lg:h-[100svh]">
         <ProductViewerLazy productId={product.id} shape={config.shape} metal={config.metal} carat={config.carat} />
-        <div className="pointer-events-none absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-pearl/50">
-          <Rotate3d className="h-4 w-4" strokeWidth={1.2} /> Drag to rotate · Scroll to zoom
+        <div className="pointer-events-none absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap text-[11px] uppercase tracking-[0.25em] text-pearl/50">
+          <Rotate3d className="h-4 w-4" strokeWidth={1.2} /> Drag to rotate · <span className="pointer-coarse:hidden">Scroll</span><span className="hidden pointer-coarse:inline">Pinch</span> to zoom
         </div>
         <div className="absolute left-6 top-28 hidden text-xs text-mist lg:block">
           <p className="eyebrow">Live 3D</p>
@@ -258,7 +258,7 @@ export default function Configurator({ product: initial, atelier = false }: { pr
       </div>
 
       {/* mobile sticky CTA (CRO) */}
-      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
+      <div data-sticky-cta className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
         <div className="flex-1">
           <p className="font-display text-2xl leading-none text-champagne-200">{formatINR(price)}</p>
           <p className="mt-1 text-[11px] text-mist">{formatINR(emi(price))}/mo EMI</p>

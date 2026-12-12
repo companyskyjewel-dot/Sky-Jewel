@@ -126,7 +126,7 @@ export default function CollectionBrowser() {
         </div>
       )}
 
-      <div className="mt-10 grid gap-12 lg:grid-cols-[240px_1fr]">
+      <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-[240px_1fr]">
         <aside className="space-y-9">
           <p className="flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-mist">
             <SlidersHorizontal className="h-4 w-4" /> Refine

@@ -41,6 +41,7 @@ export default function Header() {
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 
   return (
+    <>
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-700 ease-[var(--ease-lux)] ${
         scrolled ? "bg-navy-950/75 py-3 backdrop-blur-xl shadow-[0_1px_0_rgb(201_206_214/0.08)]" : "py-6"
@@ -108,7 +109,9 @@ export default function Header() {
         </form>
       </div>
 
-      {/* mobile menu */}
+    </header>
+
+      {/* mobile menu: outside <header>, whose backdrop blur would otherwise trap this full-screen layer inside the bar */}
       <div
         className={`fixed inset-0 z-50 bg-navy-950/98 backdrop-blur-2xl transition-opacity duration-700 lg:hidden ${menu ? "opacity-100" : "pointer-events-none opacity-0"}`}
       >
@@ -132,7 +135,7 @@ export default function Header() {
           ))}
         </nav>
       </div>
-    </header>
+    </>
   );
 }
 

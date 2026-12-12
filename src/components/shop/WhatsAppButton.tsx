@@ -11,6 +11,7 @@ export default function WhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with a diamond expert on WhatsApp"
+      data-whatsapp-float
       className="group fixed bottom-6 right-6 z-40 flex items-center gap-3 rounded-full border border-champagne-300/30 bg-navy-900/80 py-3 pl-3 pr-3 backdrop-blur-xl transition-all duration-500 hover:pr-5"
     >
       <svg viewBox="0 0 24 24" className="h-6 w-6 fill-champagne-200" aria-hidden>

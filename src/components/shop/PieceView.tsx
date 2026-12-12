@@ -50,7 +50,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
   const lead = (kind: "whatsapp" | "video_call") => () => void logEnquiry(kind, product.id, `/product/${product.slug}`).catch(() => {});
 
   return (
-    <div className="grid lg:grid-cols-[1.25fr_1fr]">
+    <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
       {/* ---------------- gallery */}
       <div className="lg:sticky lg:top-0 lg:h-[100svh] lg:pt-24">
         <div className="flex h-full flex-col gap-3 lg:flex-row-reverse lg:gap-4 lg:pb-8 lg:pl-8">
@@ -90,8 +90,8 @@ export default function PieceView({ product }: { product: PieceProduct }) {
             {active === -1 && product.model && (
               <div className="absolute inset-0 cursor-grab active:cursor-grabbing" data-lenis-prevent onMouseMove={(e) => e.stopPropagation()}>
                 <PieceViewerLazy url={product.model.url} metal={product.model.metal} />
-                <span className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 text-[11px] tracking-[0.2em] text-pearl/60">
-                  DRAG TO ROTATE · SCROLL TO ZOOM
+                <span className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap text-[11px] tracking-[0.2em] text-pearl/60">
+                  DRAG TO ROTATE · <span className="pointer-coarse:hidden">SCROLL</span><span className="hidden pointer-coarse:inline">PINCH</span> TO ZOOM
                 </span>
               </div>
             )}
@@ -227,7 +227,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
       </div>
 
       {/* mobile sticky CTA (CRO) */}
-      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
+      <div data-sticky-cta="whatsapp" className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
         <div className="flex-1">
           <p className="font-display text-xl leading-none text-champagne-200">
             {product.price === null ? "Price on request" : formatINR(product.price)}

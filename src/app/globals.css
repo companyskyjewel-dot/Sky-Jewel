@@ -176,3 +176,10 @@ html.lenis, html.lenis body { height: auto; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
+
+/* phones: lift the floating WhatsApp button clear of a page's sticky price / enquire bar */
+@media (max-width: 1023px) {
+  body:has([data-sticky-cta]) [data-whatsapp-float] { bottom: 6.5rem; }
+  /* product pages: the bar itself opens WhatsApp, so the floating button would only cover things */
+  body:has([data-sticky-cta="whatsapp"]) [data-whatsapp-float] { display: none; }
+}
