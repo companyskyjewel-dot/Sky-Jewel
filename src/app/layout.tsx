@@ -70,5 +70,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
 /** product text from Supabase (cached), handed to the browser before anything reads the catalogue */
 async function CatalogData() {
-  return <CatalogSync rows={await loadCatalog()} />;
+  const { rows, rate } = await loadCatalog();
+  return <CatalogSync rows={rows} rate={rate} />;
 }

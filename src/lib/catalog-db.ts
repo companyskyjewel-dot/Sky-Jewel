@@ -1,5 +1,6 @@
 import { cacheLife, cacheTag } from "next/cache";
-import { applyProductRows, type ProductRow } from "./catalog";
+import { applyGoldRate, applyProductRows, type ProductRow } from "./catalog";
+import { getGoldRate24k } from "./gold";
 
 const SB_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
@@ -32,7 +33,8 @@ export async function getProductRows(): Promise<ProductRow[]> {
 
 /** call before reading the catalogue in a Server Component */
 export async function loadCatalog() {
-  const rows = await getProductRows();
+  const [rows, rate] = await Promise.all([getProductRows(), getGoldRate24k()]);
   applyProductRows(rows);
-  return rows;
+  applyGoldRate(rate);
+  return { rows, rate };
 }

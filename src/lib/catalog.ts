@@ -1,3 +1,4 @@
+import { piecePrices, PRICE_PENDING, type Karat } from "./piece-pricing";
 import designsData from "@/data/designs.json";
 import piecesData from "@/data/pieces.json";
 // premium navy-velvet galleries per piece (scripts/build-looks.mjs); replaces the stand photos where present
@@ -82,8 +83,10 @@ export interface PieceProduct extends BaseProduct {
   metal: string;
   stones: string;
   images: string[];
-  /** null = price on request */
+  /** null = price on request; for computed pieces this is the 18K price */
   price: number | null;
+  /** computed from the weights and today's gold rate (lib/piece-pricing), per purity */
+  prices?: Record<Karat, number>;
   matching?: string;
   /** extra product details (label -> value), read from the photos or supplied by the owner */
   specs?: Record<string, string>;
@@ -317,6 +320,8 @@ export interface ProductRow {
 }
 
 const HIDDEN = new Set<string>();
+/** a price the owner typed into Supabase wins over the formula */
+const OWNER_PRICE = new Map<string, number>();
 let applied: ProductRow[] | null = null;
 
 /**
@@ -340,11 +345,31 @@ export function applyProductRows(rows: ProductRow[]) {
     if (r.stones) p.stones = r.stones;
     p.specs = r.specs && Object.keys(r.specs).length ? r.specs : undefined;
     p.price = r.price ?? null;
+    if (r.price != null) OWNER_PRICE.set(r.id, r.price);
+    else OWNER_PRICE.delete(r.id);
     if (r.active) HIDDEN.delete(r.id);
     else HIDDEN.add(r.id);
     order.set(r.id, r.sort);
   }
   if (order.size) PRODUCTS.sort((a, b) => (order.get(a.id) ?? 1e9) - (order.get(b.id) ?? 1e9));
+}
+
+/**
+ * Prices every piece from its weights and today's 24K gold rate (same call on server and browser, so
+ * both render identical prices). Pieces without a gold weight, or with a weight still pending, stay on request.
+ */
+export function applyGoldRate(rate24k: number) {
+  for (const p of PIECES) {
+    const owner = OWNER_PRICE.get(p.id);
+    if (owner != null) {
+      p.price = owner;
+      p.prices = undefined;
+      continue;
+    }
+    const prices = PRICE_PENDING.has(p.id) ? null : piecePrices(p.specs, rate24k);
+    p.prices = prices ?? undefined;
+    p.price = prices ? prices["18K"] : null;
+  }
 }
 
 /** products on sale (hidden ones left out) */

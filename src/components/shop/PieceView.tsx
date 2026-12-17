@@ -46,7 +46,13 @@ export default function PieceView({ product }: { product: PieceProduct }) {
 
   // every piece is made to order in either gold purity; the choice travels with the enquiry
   const [karat, setKarat] = useState<"14K" | "18K">("18K");
-  const enquire = whatsappLink(`Hi SJC, I'd love the price and availability of the ${product.name} in ${karat} gold.`);
+  // computed pieces price per purity; owner-priced pieces have one price; otherwise on request
+  const price = product.prices ? product.prices[karat] : product.price;
+  const enquire = whatsappLink(
+    price === null
+      ? `Hi SJC, I'd love the price and availability of the ${product.name} in ${karat} gold.`
+      : `Hi SJC, I'd like to order the ${product.name} in ${karat} gold (${formatINR(price)} on your website). Is it available?`,
+  );
   const videoCall = whatsappLink(`Hi SJC, I'd like to see the ${product.name} (${karat} gold) on a live video call.`);
   // every tap is saved as a lead in Supabase (never blocks the chat opening)
   const lead = (kind: "whatsapp" | "video_call") => () => void logEnquiry(kind, product.id, `/product/${product.slug}`).catch(() => {});
@@ -153,7 +159,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
         <p className="mt-4 font-display text-[1.35rem] italic leading-snug text-pearl/85">{product.tagline}</p>
 
         <div className="mt-7">
-          {product.price === null ? (
+          {price === null ? (
             <>
               <p className="font-sans text-3xl font-semibold tracking-wide text-champagne-200">Price on request</p>
               <p className="mt-2 text-sm text-mist">
@@ -169,10 +175,23 @@ export default function PieceView({ product }: { product: PieceProduct }) {
               </p>
             </>
           ) : (
-            <div className="flex items-baseline gap-4">
-              <span className="font-display text-4xl text-champagne-200">{formatINR(product.price)}</span>
-              <span className="text-xs text-mist">incl. GST</span>
-            </div>
+            <>
+              <div className="flex items-baseline gap-3">
+                <span className="font-sans text-3xl font-semibold tracking-wide text-champagne-200">{formatINR(price)}</span>
+                <span className="text-sm text-mist">incl. GST{product.prices ? ` · ${karat} gold` : ""}</span>
+              </div>
+              <p className="mt-2 text-sm text-mist">
+                For a better price, contact our enquiry number{" "}
+                <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="whitespace-nowrap font-semibold text-champagne-200 underline-offset-4 hover:underline">
+                  {SITE.phone}
+                </a>{" "}
+                (call or{" "}
+                <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="font-semibold text-champagne-200 underline-offset-4 hover:underline">
+                  WhatsApp
+                </a>
+                )
+              </p>
+            </>
           )}
         </div>
 
@@ -265,9 +284,9 @@ export default function PieceView({ product }: { product: PieceProduct }) {
       <div data-sticky-cta="whatsapp" className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
         <div className="flex-1">
           <p className="font-sans text-lg font-semibold leading-none text-champagne-200">
-            {product.price === null ? "Price on request" : formatINR(product.price)}
+            {price === null ? "Price on request" : formatINR(price)}
           </p>
-          <p className="mt-1 text-[11px] text-mist">Quote on WhatsApp</p>
+          <p className="mt-1 text-[11px] text-mist">{price === null ? "Quote on WhatsApp" : `incl. GST${product.prices ? ` · ${karat} gold` : ""}`}</p>
         </div>
         <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="btn-gold !px-6 !py-3.5">
           Enquire

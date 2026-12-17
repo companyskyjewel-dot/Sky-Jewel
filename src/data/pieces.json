@@ -976,7 +976,7 @@
             "tagline": "A frosted white gold band with polished edges.",
             "description": "A comfortable white gold band with a softly frosted centre between two bright polished edges.",
             "metal": "White gold",
-            "stones": "No stones",
+            "stones": "Round lab-grown diamonds",
             "photos": [
                 "DSC09877",
                 "DSC09882",
@@ -985,7 +985,11 @@
                 "DSC09896",
                 "DSC09901"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.80 g",
+                "Small diamonds": "0.24 ct total"
+            }
         },
         {
             "id": "wide-band-solitaire-yellow",
