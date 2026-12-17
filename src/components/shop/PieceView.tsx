@@ -184,13 +184,13 @@ export default function PieceView({ product }: { product: PieceProduct }) {
                 role="radio"
                 aria-checked={karat === k}
                 onClick={() => setKarat(k)}
-                className={`min-w-20 border px-5 py-2.5 text-sm tracking-[0.15em] transition-colors ${
+                className={`min-w-32 border px-6 py-3 text-[15px] transition-colors ${
                   karat === k
-                    ? "border-champagne-300 bg-champagne-300 font-semibold text-[#050c22] shadow-[0_8px_22px_-12px_rgb(184_134_11/0.8)]"
-                    : "border-pearl/15 text-pearl/70 hover:border-pearl/40"
+                    ? "border-[#0b1a3a] bg-[#0b1a3a] text-white"
+                    : "border-pearl/15 bg-white/60 text-pearl/80 hover:border-pearl/40"
                 }`}
               >
-                {k}
+                {k} Gold
               </button>
             ))}
           </div>
