@@ -150,7 +150,7 @@ const fragment = /* glsl */ `
 `;
 
 /** coloured gems: refractive index + transmitted body colour (linear) */
-const GEMS: Record<string, { ior: number; tint: string }> = {
+const GEMS: Record<string, { ior: number; tint: string; gain?: number }> = {
   emerald: { ior: 1.58, tint: "#0f8a3c" },
   sapphire: { ior: 1.77, tint: "#1d3fae" },
   ruby: { ior: 1.77, tint: "#b0102a" },
@@ -165,6 +165,8 @@ const GEMS: Record<string, { ior: number; tint: string }> = {
   // third shoot: a pale mint emerald, a soft pink (padparadscha-like) sapphire
   mint: { ior: 1.58, tint: "#3cc49a" },
   blush: { ior: 1.77, tint: "#e8968c" },
+  // a soft light rose-pink with a peach cast (the classic pink emerald-cut pendant)
+  rosepink: { ior: 1.77, tint: "#ff9cc0", gain: 1.35 }, // pale stones pass more light: a little brighter
 };
 
 export function createDiamondMaterial(opts: {
@@ -191,7 +193,7 @@ export function createDiamondMaterial(opts: {
       // diamond: n_C (656nm) 2.410, n_D (589nm) 2.417, n_F (486nm) 2.435 - widened slightly for visible fire
       iors: { value: g ? new THREE.Vector3(g.ior - 0.004, g.ior, g.ior + 0.006) : new THREE.Vector3(2.404, 2.418, 2.452) },
       tint: { value: new THREE.Color(g ? g.tint : "#ffffff") },
-      envIntensity: { value: opts.envIntensity ?? 1 },
+      envIntensity: { value: (opts.envIntensity ?? 1) * (g?.gain ?? 1) },
       envRotation: { value: 0 },
     },
     toneMapped: true,
