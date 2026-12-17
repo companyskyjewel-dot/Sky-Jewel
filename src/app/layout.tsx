@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Cormorant_Garamond, Jost } from "next/font/google";
+import { Cormorant_Garamond, Jost } from "next/font/google";
 import AuthSync from "@/components/layout/AuthSync";
 import CatalogSync from "@/components/layout/CatalogSync";
 import Footer from "@/components/layout/Footer";
@@ -11,12 +11,12 @@ import { loadCatalog } from "@/lib/catalog-db";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
-// headings: Bodoni Moda (variable, with optical sizes: big titles get the fine high-contrast cut)
-const bodoni = Bodoni_Moda({
-  variable: "--font-bodoni",
+// headings: Cormorant Garamond (client, 2026-12-17: matches the second SJC site; Bodoni's hairlines were too faint)
+const display = Cormorant_Garamond({
+  variable: "--font-cormorant-display",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
-  axes: ["opsz"],
 });
 
 // body text
@@ -53,7 +53,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" className={`${bodoni.variable} ${jost.variable} ${logoFont.variable} antialiased`}>
+    <html lang="en-IN" className={`${display.variable} ${jost.variable} ${logoFont.variable} antialiased`}>
       <body className="min-h-dvh">
         <CatalogData />
         <AuthSync />

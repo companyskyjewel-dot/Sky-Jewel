@@ -22,7 +22,7 @@
   --color-champagne-500: #c29152;
   --color-champagne-700: #8a6232;
 
-  --font-display: var(--font-bodoni), "Bodoni Moda", "Didot", Georgia, serif;
+  --font-display: var(--font-cormorant-display), "Cormorant Garamond", Georgia, serif;
   --font-sans: var(--font-jost), "Jost", ui-sans-serif, system-ui, sans-serif;
   --font-logo: var(--font-cormorant-logo), "Cormorant Garamond", Georgia, serif;
 
