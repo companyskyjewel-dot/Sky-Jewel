@@ -154,14 +154,14 @@ export default function PieceView({ product }: { product: PieceProduct }) {
         <div className="mt-7">
           {product.price === null ? (
             <>
-              <p className="font-display text-4xl text-champagne-200">Price on request</p>
+              <p className="font-sans text-3xl font-semibold tracking-wide text-champagne-200">Price on request</p>
               <p className="mt-2 text-sm text-mist">
                 For a better price, contact our enquiry number{" "}
-                <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="whitespace-nowrap text-champagne-200 underline-offset-4 hover:underline">
+                <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="whitespace-nowrap font-semibold text-champagne-200 underline-offset-4 hover:underline">
                   {SITE.phone}
                 </a>{" "}
                 (call or{" "}
-                <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="text-champagne-200 underline-offset-4 hover:underline">
+                <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="font-semibold text-champagne-200 underline-offset-4 hover:underline">
                   WhatsApp
                 </a>
                 )
@@ -260,7 +260,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
       {/* mobile sticky CTA (CRO) */}
       <div data-sticky-cta="whatsapp" className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-pearl/10 bg-navy-950/90 px-5 py-3.5 backdrop-blur-xl lg:hidden">
         <div className="flex-1">
-          <p className="font-display text-xl leading-none text-champagne-200">
+          <p className="font-sans text-lg font-semibold leading-none text-champagne-200">
             {product.price === null ? "Price on request" : formatINR(product.price)}
           </p>
           <p className="mt-1 text-[11px] text-mist">Quote on WhatsApp</p>

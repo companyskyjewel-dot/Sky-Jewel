@@ -54,7 +54,7 @@ export default function ProductCard({ product, fromPrice, index = 0 }: { product
             <p className="text-[11px] uppercase tracking-[0.22em] text-mist">{product.collection}</p>
             <h3 className="mt-1.5 break-words font-display text-xl leading-tight text-pearl sm:text-2xl">{product.name}</h3>
           </div>
-          <p className="whitespace-nowrap text-sm sm:pt-5 text-champagne-200">
+          <p className="whitespace-nowrap text-sm font-semibold sm:pt-5 text-champagne-200">
             {fromPrice === null ? "Price on request" : `${is3d ? "from " : ""}${formatINR(fromPrice)}`}
           </p>
         </div>
