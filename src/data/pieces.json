@@ -512,7 +512,11 @@
                 "DSC08551",
                 "DSC08557",
                 "DSC08564"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "7.1 g",
+                "Diamond weight": "2.300 ct"
+            }
         },
         {
             "id": "hummingbird-brooch",
@@ -527,7 +531,11 @@
                 "DSC08571",
                 "DSC08572",
                 "DSC08574"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "9.822 g",
+                "Diamond weight": "4.500 ct"
+            }
         },
         {
             "id": "pear-solitaire-studs",
