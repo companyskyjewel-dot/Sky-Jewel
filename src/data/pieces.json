@@ -764,7 +764,11 @@
                 "DSC09803",
                 "DSC09804"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "5 g",
+                "Solitaire weight": "2.00 ct"
+            }
         },
         {
             "id": "emerald-baguette-halo-ring",
@@ -2265,7 +2269,11 @@
                 "DSC09345",
                 "DSC09347"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "4.73 g",
+                "Diamond weight": "0.76 ct"
+            }
         },
         {
             "id": "open-circle-cluster-pendant",
@@ -2284,7 +2292,11 @@
                 "DSC09357",
                 "DSC09359"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "4.40 g",
+                "Diamond weight": "0.73 ct"
+            }
         },
         {
             "id": "rainbow-sapphire-bar-necklace",
@@ -2302,7 +2314,12 @@
                 "DSC09365",
                 "DSC09366"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "4.38 g",
+                "Diamond weight": "0.24 ct",
+                "Gemstone weight": "1.51 ct"
+            }
         },
         {
             "id": "two-stone-drop-pendant",
@@ -2319,7 +2336,11 @@
                 "DSC09369",
                 "DSC09370"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "4.08 g",
+                "Solitaire weight": "1.53/2 ct"
+            }
         },
         {
             "id": "wishbone-solitaire-pendant",
@@ -2337,7 +2358,11 @@
                 "DSC09375",
                 "DSC09376"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "4.328 g",
+                "Solitaire weight": "1.01 ct"
+            }
         },
         {
             "id": "double-circle-halo-pendant",
@@ -2354,7 +2379,11 @@
                 "DSC09379",
                 "DSC09380"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "7.50 g",
+                "Diamond weight": "2.36 ct"
+            }
         },
         {
             "id": "pear-halo-pendant",
@@ -2373,7 +2402,12 @@
                 "DSC09386",
                 "DSC09387"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "2.12 g",
+                "Solitaire weight": "2.75 ct",
+                "Small diamonds": "0.39 ct total"
+            }
         },
         {
             "id": "swan-pendant",
@@ -2392,7 +2426,12 @@
                 "DSC09396",
                 "DSC09399"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "1.324 g",
+                "Solitaire weight": "1.52 ct",
+                "Small diamonds": "0.01 ct total"
+            }
         },
         {
             "id": "oval-solitaire-pendant",
@@ -2411,7 +2450,11 @@
                 "DSC09407",
                 "DSC09408"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "1.13 g",
+                "Solitaire weight": "1.52 ct"
+            }
         },
         {
             "id": "petal-cluster-pendant",
@@ -2430,7 +2473,11 @@
                 "DSC09420",
                 "DSC09422"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "1.376 g",
+                "Diamond weight": "1.32 ct"
+            }
         },
         {
             "id": "pear-solitaire-pendant-rose",
@@ -2449,7 +2496,11 @@
                 "DSC09430",
                 "DSC09431"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "0.965 g",
+                "Solitaire weight": "1.55 ct"
+            }
         },
         {
             "id": "rainbow-wave-pendant",
@@ -2468,7 +2519,12 @@
                 "DSC09447",
                 "DSC09449"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "3.16 g",
+                "Diamond weight": "0.64 ct",
+                "Gemstone weight": "3.98 ct"
+            }
         },
         {
             "id": "pink-cushion-halo-pendant",
@@ -2487,7 +2543,12 @@
                 "DSC09457",
                 "DSC09459"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "3.302 g",
+                "Diamond weight": "1.51 ct",
+                "Gemstone weight": "12.28 ct"
+            }
         },
         {
             "id": "cushion-solitaire-pendant",
@@ -2506,7 +2567,11 @@
                 "DSC09467",
                 "DSC09469"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "1.45 g",
+                "Solitaire weight": "2.55 ct"
+            }
         },
         {
             "id": "ruby-halo-pendant",
@@ -2525,7 +2590,12 @@
                 "DSC09479",
                 "DSC09482"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "2.372 g",
+                "Diamond weight": "0.47 ct",
+                "Gemstone weight": "6.37 ct"
+            }
         },
         {
             "id": "swirl-pave-pendant",
@@ -2544,7 +2614,11 @@
                 "DSC09494",
                 "DSC09497"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "3.56 g",
+                "Diamond weight": "0.64 ct"
+            }
         },
         {
             "id": "emerald-halo-pendant",
@@ -2563,7 +2637,11 @@
                 "DSC09507",
                 "DSC09510"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "2.724 g",
+                "Gemstone weight": "9.18 ct"
+            }
         },
         {
             "id": "citrine-halo-pendant",
@@ -2582,7 +2660,12 @@
                 "DSC09523",
                 "DSC09525"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "2.904 g",
+                "Diamond weight": "0.94 ct",
+                "Gemstone weight": "16.04 ct"
+            }
         },
         {
             "id": "pink-round-halo-pendant",
@@ -2601,7 +2684,12 @@
                 "DSC09536",
                 "DSC09538"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "5.002 g",
+                "Diamond weight": "1.09 ct",
+                "Gemstone weight": "24.65 ct"
+            }
         },
         {
             "id": "pink-emerald-cut-halo-pendant",
@@ -2620,7 +2708,12 @@
                 "DSC09552",
                 "DSC09553"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "3.46 g",
+                "Diamond weight": "1.88 ct",
+                "Gemstone weight": "21.12 ct"
+            }
         },
         {
             "id": "pink-classic-emerald-cut-pendant",
@@ -2639,7 +2732,12 @@
                 "DSC09563",
                 "DSC09564"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "3.21 g",
+                "Diamond weight": "0.94 ct",
+                "Gemstone weight": "16.49 ct"
+            }
         },
         {
             "id": "pink-round-halo-studs",
