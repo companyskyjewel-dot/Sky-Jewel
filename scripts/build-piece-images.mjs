@@ -8,8 +8,13 @@ import { mkdirSync, readFileSync } from "node:fs";
 
 const SRC = process.argv[2] ?? "../product-photos";
 // optional 2nd arg: a shoot number, to (re)build only that shoot's pieces (e.g. 3)
-const ONLY = process.argv[3] ? Number(process.argv[3]) : null;
-const pieces = JSON.parse(readFileSync("src/data/pieces.json", "utf8")).pieces.filter((p) => ONLY == null || p.shoot === ONLY);
+// ...or piece ids, comma separated (e.g. pink-classic-emerald-cut-pendant)
+const ARG = process.argv[3] ?? null;
+const ONLY = ARG && /^\d+$/.test(ARG) ? Number(ARG) : null;
+const IDS = ARG && ONLY == null ? ARG.split(",") : null;
+const pieces = JSON.parse(readFileSync("src/data/pieces.json", "utf8")).pieces.filter(
+  (p) => (ONLY == null || p.shoot === ONLY) && (IDS == null || IDS.includes(p.id)),
+);
 
 // gentle, consistent grade for the studio shots: a touch more contrast and clarity
 const grade = (img) => img.rotate().modulate({ brightness: 1.02, saturation: 1.04 }).linear(1.06, -6).sharpen({ sigma: 0.6 });

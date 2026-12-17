@@ -922,6 +922,8 @@ NEW4 = {
     "citrine-halo-pendant": halo_pendant("white", "white", "emerald", 10.0, 1.3, "yellow", 1.5),
     "pink-round-halo-pendant": halo_pendant("white", "white", "round", 12.5, 1.0, "pink", 1.7),
     "pink-emerald-cut-halo-pendant": halo_pendant("white", "white", "emerald", 10.5, 1.55, "pink", 2.0),
+    # same family, classic proportions: about as wide, clearly shorter (DSC09554-09566)
+    "pink-classic-emerald-cut-pendant": halo_pendant("white", "white", "emerald", 10.8, 1.3, "pink", 2.0, bail_w=2.5),
     # earrings
     "pink-round-halo-studs": halo_studs("round", 7.4, 1.0, "pink", 1.3),
     "pink-cushion-halo-studs": halo_studs("cushion", 6.0, 1.2, "pink", 1.2),

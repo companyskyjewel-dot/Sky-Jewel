@@ -226,6 +226,7 @@ const PIECE_MODELS = new Set([
   "citrine-halo-pendant",
   "pink-round-halo-pendant",
   "pink-emerald-cut-halo-pendant",
+  "pink-classic-emerald-cut-pendant",
   "pink-round-halo-studs",
   "pink-cushion-halo-studs",
   "love-knot-studs",
@@ -288,8 +289,8 @@ const PIECES: PieceProduct[] = piecesData.pieces.map((d) => ({
   images: LOOKS[d.id]?.images ?? [
     `/products/${d.id}/1.webp`,
     ...d.photos.slice(1).map((_, i) => `/products/${d.id}/${i + 2}.webp`),
-    `/products/${d.id}/campaign.webp`,
-    `/products/${d.id}/editorial.webp`,
+    // the campaign + editorial layouts exist only for the first two shoots
+    ...(("shoot" in d && (d.shoot ?? 0) >= 3) ? [] : [`/products/${d.id}/campaign.webp`, `/products/${d.id}/editorial.webp`]),
   ],
 }));
 
