@@ -185,7 +185,9 @@ export default function PieceView({ product }: { product: PieceProduct }) {
                 aria-checked={karat === k}
                 onClick={() => setKarat(k)}
                 className={`min-w-20 border px-5 py-2.5 text-sm tracking-[0.15em] transition-colors ${
-                  karat === k ? "border-champagne-300 text-champagne-200" : "border-pearl/15 text-pearl/70 hover:border-pearl/40"
+                  karat === k
+                    ? "border-champagne-300 bg-champagne-300 font-semibold text-[#050c22] shadow-[0_8px_22px_-12px_rgb(184_134_11/0.8)]"
+                    : "border-pearl/15 text-pearl/70 hover:border-pearl/40"
                 }`}
               >
                 {k}
