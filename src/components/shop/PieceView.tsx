@@ -9,7 +9,7 @@ import { logEnquiry } from "@/app/actions";
 import { getProduct, type PieceProduct } from "@/lib/catalog";
 import { useHydrated } from "@/lib/hooks";
 import { formatINR } from "@/lib/pricing";
-import { whatsappLink } from "@/lib/site";
+import { SITE, whatsappLink } from "@/lib/site";
 import { useShop } from "@/lib/store";
 
 /** Product page for a photographed piece: gallery + enquiry-led purchase. */
@@ -155,7 +155,17 @@ export default function PieceView({ product }: { product: PieceProduct }) {
           {product.price === null ? (
             <>
               <p className="font-display text-4xl text-champagne-200">Price on request</p>
-              <p className="mt-1 text-sm text-mist">Personal quote on WhatsApp, usually within the hour</p>
+              <p className="mt-2 text-sm text-mist">
+                For a better price, contact our enquiry number{" "}
+                <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="whitespace-nowrap text-champagne-200 underline-offset-4 hover:underline">
+                  {SITE.phone}
+                </a>{" "}
+                (call or{" "}
+                <a href={enquire} onClick={lead("whatsapp")} target="_blank" rel="noopener noreferrer" className="text-champagne-200 underline-offset-4 hover:underline">
+                  WhatsApp
+                </a>
+                )
+              </p>
             </>
           ) : (
             <div className="flex items-baseline gap-4">
