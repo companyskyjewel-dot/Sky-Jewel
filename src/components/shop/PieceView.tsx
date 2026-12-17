@@ -198,17 +198,18 @@ export default function PieceView({ product }: { product: PieceProduct }) {
 
         <div className="hairline my-9" />
 
-        <p className="leading-relaxed text-pearl/80">{product.description}</p>
+        <p className="text-[17px] leading-relaxed text-pearl">{product.description}</p>
 
-        <div className="mt-8 space-y-6 text-sm">
+        {/* spec sheet: one white card, a bold heading per group, a ruled row per value */}
+        <div className="mt-8 border border-pearl/15 bg-white/70 px-6 py-2 text-[15px] shadow-[0_14px_34px_-26px_rgb(11_26_58/0.45)]">
           {specGroups(product).map(([title, rows]) => (
-            <section key={title}>
-              <h2 className="eyebrow">{title}</h2>
-              <dl className="mt-3 grid grid-cols-[9rem_1fr] gap-x-6 gap-y-2.5 border-t border-pearl/10 pt-3">
+            <section key={title} className="py-4 [&+&]:border-t [&+&]:border-pearl/15">
+              <h2 className="text-xs font-bold uppercase tracking-[0.22em] text-pearl">{title}</h2>
+              <dl className="mt-2">
                 {rows.map(([k, v]) => (
-                  <div key={k} className="contents">
+                  <div key={k} className="grid grid-cols-[7.5rem_1fr] gap-x-4 border-b sm:grid-cols-[9.5rem_1fr] sm:gap-x-6 border-pearl/10 py-2.5 last:border-b-0">
                     <dt className="text-mist">{k}</dt>
-                    <dd>{v}</dd>
+                    <dd className="font-medium text-pearl">{v}</dd>
                   </div>
                 ))}
               </dl>
