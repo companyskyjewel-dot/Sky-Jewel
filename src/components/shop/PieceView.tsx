@@ -137,9 +137,9 @@ export default function PieceView({ product }: { product: PieceProduct }) {
 
       {/* ---------------- details */}
       <div className="px-6 pb-36 pt-10 lg:px-14 lg:pt-40">
-        <p className="eyebrow">{product.collection}</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.28em] text-champagne-200">{product.collection}</p>
         <div className="mt-3 flex items-start justify-between gap-4">
-          <h1 className="font-display text-5xl font-light leading-[1.02]">{product.name}</h1>
+          <h1 className="font-display text-[2.6rem] font-medium leading-[1.08] tracking-[-0.01em] sm:text-5xl">{product.name}</h1>
           <button
             onClick={() => toggleWish(product.id)}
             aria-label="Wishlist"
@@ -149,7 +149,8 @@ export default function PieceView({ product }: { product: PieceProduct }) {
             <Heart className={`h-4 w-4 ${mounted && wished ? "fill-champagne-300 text-champagne-300" : ""}`} strokeWidth={1.4} />
           </button>
         </div>
-        <p className="mt-4 font-display text-xl italic text-pearl/70">{product.tagline}</p>
+        <div className="mt-5 h-px w-16 bg-champagne-300" />
+        <p className="mt-4 font-display text-[1.35rem] italic leading-snug text-pearl/85">{product.tagline}</p>
 
         <div className="mt-7">
           {product.price === null ? (
