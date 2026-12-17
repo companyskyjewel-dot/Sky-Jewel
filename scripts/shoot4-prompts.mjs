@@ -44,6 +44,7 @@ export const D = {
   "citrine-halo-pendant": ["necklace", "a chain with a large golden-yellow emerald-cut stone framed by a rectangular halo of round white diamonds in white gold, below a white gold bail", "white gold"],
   "pink-round-halo-pendant": ["necklace", "a chain with a large round pink stone framed by a halo of round white diamonds in white gold, below a white gold bail", "white gold"],
   "pink-emerald-cut-halo-pendant": ["necklace", "a chain with a large pink emerald-cut stone framed by a rectangular halo of round white diamonds in white gold, below a white gold bail", "white gold"],
+  "pink-classic-emerald-cut-pendant": ["necklace", "a chain with a pink emerald-cut stone of classic, short and wide proportions (only a little taller than it is wide, not elongated), its cut corners framed by a rectangular halo of round white diamonds in white gold, hanging from a large polished white gold bail", "white gold"],
   "pink-round-halo-studs": ["pair", "stud earrings: each a round pink stone framed by a halo of round white diamonds in white gold, on a post with a butterfly back", "white gold"],
   "pink-cushion-halo-studs": ["pair", "stud earrings: each a cushion-cut pink stone framed by a halo of round white diamonds in white gold, on a post with a butterfly back", "white gold"],
   "love-knot-studs": ["pair", "stud earrings: each a round white diamond at the centre of a knot of interlacing polished and pavé yellow gold loops, on a post", "yellow gold"],

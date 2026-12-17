@@ -1407,6 +1407,17 @@
     "card": "/products/pink-emerald-cut-halo-pendant/card-look-32e37574.webp",
     "hover": "/products/pink-emerald-cut-halo-pendant/card-look-alt-d1bb6b6b.webp"
   },
+  "pink-classic-emerald-cut-pendant": {
+    "images": [
+      "/products/pink-classic-emerald-cut-pendant/look-1-6bc8d14b.webp",
+      "/products/pink-classic-emerald-cut-pendant/look-2-ec2e882b.webp",
+      "/products/pink-classic-emerald-cut-pendant/look-3-c288bd7a.webp",
+      "/products/pink-classic-emerald-cut-pendant/look-4-9493ebd5.webp",
+      "/products/pink-classic-emerald-cut-pendant/look-5-f6cbba00.webp"
+    ],
+    "card": "/products/pink-classic-emerald-cut-pendant/card-look-2fcea08c.webp",
+    "hover": "/products/pink-classic-emerald-cut-pendant/card-look-alt-08ae2a41.webp"
+  },
   "pink-round-halo-studs": {
     "images": [
       "/products/pink-round-halo-studs/look-1-f63555cf.webp",
