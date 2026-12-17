@@ -37,7 +37,11 @@
                 "DSC08121",
                 "DSC08103",
                 "DSC08122"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "6 g",
+                "Diamond weight": "10/6 ct"
+            }
         },
         {
             "id": "soleil-fringe-necklace",
@@ -197,7 +201,11 @@
                 "DSC08256",
                 "DSC08255",
                 "DSC08262"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "7 g",
+                "Diamond weight": "2.95 ct"
+            }
         },
         {
             "id": "inside-out-hoop-earrings",
@@ -215,7 +223,11 @@
                 "DSC08267",
                 "DSC08270",
                 "DSC08273"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "11.5 g",
+                "Diamond weight": "3.84 ct"
+            }
         },
         {
             "id": "line-drop-earrings",
@@ -233,7 +245,12 @@
                 "DSC08282",
                 "DSC08284",
                 "DSC08279"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "4 g",
+                "Solitaire weight": "2.4/4 ct",
+                "Small diamonds": "0.5 ct total"
+            }
         },
         {
             "id": "tennis-bangle-pair",
@@ -293,7 +310,13 @@
                 "DSC08392",
                 "DSC08395",
                 "DSC08383"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "4 g",
+                "Solitaire weight": "4/8 ct",
+                "Small diamonds": "0.5 ct total",
+                "Gemstone weight": "5.0 ct"
+            }
         },
         {
             "id": "twin-solitaire-drop-earrings",
@@ -311,7 +334,11 @@
                 "DSC08420",
                 "DSC08425",
                 "DSC08416"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "4.176 g",
+                "Diamond weight": "4.22 ct"
+            }
         },
         {
             "id": "rainbow-baguette-huggies",
@@ -329,7 +356,11 @@
                 "DSC08452",
                 "DSC08447",
                 "DSC08449"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "7.464 g",
+                "Gemstone weight": "10.78 ct"
+            }
         },
         {
             "id": "rose-inside-out-hoops",
@@ -347,7 +378,11 @@
                 "DSC08460",
                 "DSC08467",
                 "DSC08461"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "6.534 g",
+                "Diamond weight": "2.28 ct"
+            }
         },
         {
             "id": "clover-pave-studs",
@@ -365,7 +400,11 @@
                 "DSC08491",
                 "DSC08494",
                 "DSC08485"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "3.914 g",
+                "Diamond weight": "1.78 ct"
+            }
         },
         {
             "id": "crescent-swirl-studs",
@@ -383,7 +422,12 @@
                 "DSC08510",
                 "DSC08511",
                 "DSC08504"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "4.358 g",
+                "Solitaire weight": "2/2 ct",
+                "Small diamonds": "0.34 ct total"
+            }
         },
         {
             "id": "hexagon-halo-studs",
@@ -401,7 +445,12 @@
                 "DSC08524",
                 "DSC08517",
                 "DSC08520"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "2.181 g",
+                "Solitaire weight": "2.00/2 ct",
+                "Small diamonds": "0.39 ct total"
+            }
         },
         {
             "id": "baguette-princess-studs",
@@ -419,7 +468,11 @@
                 "DSC08534",
                 "DSC08536",
                 "DSC08528"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "3.118 g",
+                "Solitaire weight": "4.10/4 ct"
+            }
         },
         {
             "id": "flower-cluster-studs",
@@ -437,7 +490,11 @@
                 "DSC08545",
                 "DSC08549",
                 "DSC08537"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "2.3 g",
+                "Diamond weight": "0.5 ct"
+            }
         },
         {
             "id": "elephant-trio-brooch",
@@ -488,7 +545,11 @@
                 "DSC08600",
                 "DSC08604",
                 "DSC08596"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "0.817 g",
+                "Diamond weight": "0.625 ct"
+            }
         },
         {
             "id": "emerald-cut-solitaire-studs",
@@ -506,7 +567,11 @@
                 "DSC08612",
                 "DSC08607",
                 "DSC08610"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "0.72 g",
+                "Diamond weight": "0.654 ct"
+            }
         },
         {
             "id": "marquise-solitaire-studs",
@@ -523,7 +588,11 @@
                 "DSC08618",
                 "DSC08619",
                 "DSC08614"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "0.852 g",
+                "Diamond weight": "0.645 ct"
+            }
         },
         {
             "id": "round-solitaire-studs-white",
@@ -541,7 +610,11 @@
                 "DSC08647",
                 "DSC08654",
                 "DSC08621"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "0.854 g",
+                "Diamond weight": "0.56 ct"
+            }
         },
         {
             "id": "oval-solitaire-studs",
@@ -559,7 +632,11 @@
                 "DSC08630",
                 "DSC08632",
                 "DSC08640"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "0.821 g",
+                "Diamond weight": "0.64 ct"
+            }
         },
         {
             "id": "half-bezel-solitaire-studs",
@@ -577,7 +654,11 @@
                 "DSC08684",
                 "DSC08670",
                 "DSC08672"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "2.26 g",
+                "Diamond weight": "0.8 ct"
+            }
         },
         {
             "id": "bezel-pear-drop-earrings",
@@ -595,7 +676,12 @@
                 "DSC08694",
                 "DSC08704",
                 "DSC08702"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "2.368 g",
+                "Solitaire weight": "1.39/2 ct",
+                "Diamond weight": "0.57/2 ct"
+            }
         },
         {
             "id": "trillion-halo-studs",
@@ -613,7 +699,12 @@
                 "DSC08716",
                 "DSC08709",
                 "DSC08719"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "1.985 g",
+                "Solitaire weight": "1.4/2 ct",
+                "Small diamonds": "0.31 ct total"
+            }
         },
         {
             "id": "emerald-halo-studs",
@@ -631,7 +722,12 @@
                 "DSC08722",
                 "DSC08730",
                 "DSC08731"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "3.30 g",
+                "Solitaire weight": "2.07/2 ct",
+                "Small diamonds": "0.27 ct total"
+            }
         },
         {
             "id": "emerald-illusion-studs",
@@ -649,7 +745,12 @@
                 "DSC08741",
                 "DSC08743",
                 "DSC08735"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "2.63 g",
+                "Solitaire weight": "0.77/2 ct",
+                "Small diamonds": "0.52 ct total"
+            }
         },
         {
             "id": "yellow-inside-out-hoops",
@@ -667,7 +768,11 @@
                 "DSC08753",
                 "DSC08747",
                 "DSC08749"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "7.309 g",
+                "Diamond weight": "3.050 ct"
+            }
         },
         {
             "id": "rainbow-channel-hoops",
@@ -685,7 +790,12 @@
                 "DSC08767",
                 "DSC08758",
                 "DSC08761"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "3.856 g",
+                "Diamond weight": "0.68 ct",
+                "Gemstone weight": "1.89 ct"
+            }
         },
         {
             "id": "graduated-drop-earrings",
@@ -703,7 +813,11 @@
                 "DSC08781",
                 "DSC08773",
                 "DSC08782"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "3.35 g",
+                "Diamond weight": "2.78 ct"
+            }
         },
         {
             "id": "sapphire-halo-ring",
@@ -745,7 +859,11 @@
                 "DSC09785",
                 "DSC09791"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "4.00 g",
+                "Solitaire weight": "4/2 ct"
+            }
         },
         {
             "id": "pear-solitaire-necklace",
@@ -2756,7 +2874,12 @@
                 "DSC09578",
                 "DSC09580"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "6.726 g",
+                "Diamond weight": "1 ct",
+                "Gemstone weight": "18.22 ct"
+            }
         },
         {
             "id": "pink-cushion-halo-studs",
@@ -2775,7 +2898,12 @@
                 "DSC09591",
                 "DSC09593"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "5.728 g",
+                "Diamond weight": "1.48 ct",
+                "Gemstone weight": "18.33 ct"
+            }
         },
         {
             "id": "love-knot-studs",
@@ -2794,7 +2922,12 @@
                 "DSC09603",
                 "DSC09605"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "5.394 g",
+                "Solitaire weight": "3/2 ct",
+                "Small diamonds": "0.48 ct total"
+            }
         },
         {
             "id": "mixed-cluster-studs",
@@ -2813,7 +2946,11 @@
                 "DSC09654",
                 "DSC09657"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "3.6 g",
+                "Diamond weight": "4.1/6 ct"
+            }
         },
         {
             "id": "pink-emerald-cut-halo-studs",
@@ -2832,7 +2969,12 @@
                 "DSC09642",
                 "DSC09646"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "7.5 g",
+                "Diamond weight": "3.21 ct",
+                "Gemstone weight": "21.32 ct"
+            }
         },
         {
             "id": "ruby-heart-halo-studs",
@@ -2851,7 +2993,12 @@
                 "DSC09631",
                 "DSC09635"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "4.9 g",
+                "Diamond weight": "0.9 ct",
+                "Gemstone weight": "10.46 ct"
+            }
         },
         {
             "id": "emerald-pear-drop-earrings",
@@ -2870,7 +3017,12 @@
                 "DSC09671",
                 "DSC09674"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Diamond weight": "1.92 ct",
+                "Gemstone weight": "29.35 ct",
+                "Gold weight": "10.676 g"
+            }
         },
         {
             "id": "sapphire-pear-drop-earrings",
@@ -2889,7 +3041,12 @@
                 "DSC09695",
                 "DSC09699"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Diamond weight": "1.53 ct",
+                "Gemstone weight": "34.45 ct",
+                "Gold weight": "8.584 g"
+            }
         },
         {
             "id": "mint-emerald-cut-drop-earrings",
@@ -2908,7 +3065,12 @@
                 "DSC09714",
                 "DSC09717"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Gold weight": "7.16 g",
+                "Diamond weight": "1.72 ct",
+                "Gemstone weight": "18.05 ct"
+            }
         },
         {
             "id": "sapphire-emerald-cut-drop-earrings",
@@ -2927,7 +3089,12 @@
                 "DSC09730",
                 "DSC09733"
             ],
-            "shoot": 4
+            "shoot": 4,
+            "specs": {
+                "Diamond weight": "1.73 ct",
+                "Gemstone weight": "24.25 ct",
+                "Gold weight": "7.734 g"
+            }
         }
     ]
 }
