@@ -80,7 +80,7 @@ export default function Hero() {
           <div className="mt-[3vw] flex animate-rise flex-wrap gap-[1.4vw] [animation-delay:480ms] max-sm:mx-auto max-sm:mt-8 max-sm:max-w-[22rem] max-sm:flex-col max-sm:gap-3">
             <Link
               href="/collections"
-              className="group inline-flex items-center justify-center gap-4 rounded-[4px] bg-gradient-to-br from-[#f3cd5c] via-[#d9a51f] to-[#b8860b] px-[clamp(1.4rem,2vw,2.2rem)] py-[clamp(0.85rem,1.1vw,1.15rem)] text-[clamp(0.9rem,1.1vw,1.2rem)] font-semibold text-[#0a1426] shadow-[0_14px_40px_-14px_rgba(184,134,11,0.75)] transition-all duration-500 hover:-translate-y-0.5 hover:shadow-[0_20px_50px_-12px_rgba(184,134,11,0.9)] max-sm:py-4"
+              className="group inline-flex items-center justify-center gap-4 rounded-[4px] border border-[#f5f0e6] bg-[#f5f0e6] hover:border-[#e7c48c] hover:bg-white px-[clamp(1.4rem,2vw,2.2rem)] py-[clamp(0.85rem,1.1vw,1.15rem)] text-[clamp(0.9rem,1.1vw,1.2rem)] font-semibold text-[#0a1426] shadow-[0_14px_36px_-16px_rgba(245,240,230,0.45)] transition-all duration-500 hover:-translate-y-0.5 hover:shadow-[0_20px_44px_-14px_rgba(231,196,140,0.6)] max-sm:py-4"
             >
               Explore Collections
               <ArrowRight className="h-5 w-5 transition-transform duration-500 group-hover:translate-x-1" strokeWidth={2} />
