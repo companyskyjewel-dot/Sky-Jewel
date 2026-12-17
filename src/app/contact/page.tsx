@@ -9,7 +9,7 @@ export default function ContactPage() {
     { icon: MessageCircle, title: "WhatsApp a specialist", text: "Fastest replies, 10am – 8pm IST.", href: whatsappLink("Hello SJC!"), cta: "Start chat" },
     { icon: Video, title: "Video consultation", text: "See any design live, on a call.", href: whatsappLink("I'd like to book a video consultation."), cta: "Book a slot" },
     { icon: Phone, title: "Call us", text: SITE.phone, href: `tel:${SITE.phone.replace(/\s/g, "")}`, cta: "Call now" },
-    { icon: Mail, title: "Email", text: SITE.email, href: `mailto:${SITE.email}`, cta: "Write to us" },
+    { icon: Mail, title: SITE.emailLabel, text: SITE.email, href: `mailto:${SITE.email}`, cta: "Write to us" },
   ];
   return (
     <section className="mx-auto max-w-[1300px] px-6 pb-28 pt-44 lg:px-12">

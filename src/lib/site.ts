@@ -5,10 +5,11 @@ export const SITE = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   description:
     "Certified lab-grown diamond jewellery, crafted for a more sustainable tomorrow. Design your ring in real-time 3D.",
-  // TODO(owner): real numbers / email / address
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP ?? "910000000000",
-  phone: "+91 00000 00000",
-  email: "hello@example.com",
+  // WhatsApp + phone: +91 91000 91050 (wa.me needs country code + number, digits only)
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP || "919100091050",
+  phone: "+91 91000 91050",
+  email: "sidhya@skyjewelcompany.com",
+  emailLabel: "SJC enquiries",
   city: "India",
 };
 
