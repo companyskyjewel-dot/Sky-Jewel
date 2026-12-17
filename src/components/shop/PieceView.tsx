@@ -54,7 +54,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
   return (
     <div className="theme-light grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
       {/* ---------------- gallery */}
-      <div className="lg:sticky lg:top-0 lg:h-[100svh] lg:pt-24">
+      <div className="pt-28 lg:sticky lg:top-0 lg:h-[100svh] lg:pt-36">
         <div className="flex h-full flex-col gap-3 lg:flex-row-reverse lg:gap-4 lg:pb-8 lg:pl-8">
           <div
             className="keep-dark relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden bg-navy-950 lg:aspect-auto"
@@ -136,7 +136,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
       </div>
 
       {/* ---------------- details */}
-      <div className="px-6 pb-36 pt-10 lg:px-14 lg:pt-32">
+      <div className="px-6 pb-36 pt-10 lg:px-14 lg:pt-40">
         <p className="eyebrow">{product.collection}</p>
         <div className="mt-3 flex items-start justify-between gap-4">
           <h1 className="font-display text-5xl font-light leading-[1.02]">{product.name}</h1>
