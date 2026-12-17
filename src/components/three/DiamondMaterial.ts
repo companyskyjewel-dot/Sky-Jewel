@@ -164,7 +164,8 @@ const GEMS: Record<string, { ior: number; tint: string; gain?: number }> = {
   black: { ior: 2.42, tint: "#1a1a1e" },
   // third shoot: a pale mint emerald, a soft pink (padparadscha-like) sapphire
   mint: { ior: 1.58, tint: "#3cc49a" },
-  blush: { ior: 1.77, tint: "#e8968c" },
+  // the pink crossover cocktail ring: a light peachy pink (matched to its photos)
+  blush: { ior: 1.77, tint: "#ffc2b8", gain: 1.55 },
   // a soft light rose-pink with a peach cast (the classic pink emerald-cut pendant)
   rosepink: { ior: 1.77, tint: "#ff9cc0", gain: 1.35 }, // pale stones pass more light: a little brighter
 };

@@ -721,7 +721,12 @@
                 "DSC08786",
                 "DSC08787",
                 "DSC08791"
-            ]
+            ],
+            "specs": {
+                "Gold weight": "5.274 g",
+                "Diamond weight": "1.93 ct",
+                "Gemstone weight": "14.30 ct"
+            }
         },
         {
             "id": "oval-drop-huggies",
@@ -778,7 +783,12 @@
                 "DSC09824",
                 "DSC09829"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "5.796 g",
+                "Diamond weight": "1.53 ct",
+                "Gemstone weight": "17.14 ct"
+            }
         },
         {
             "id": "rainbow-sapphire-eternity-ring",
@@ -797,7 +807,12 @@
                 "DSC09843",
                 "DSC09844"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.898 g",
+                "Diamond weight": "1.24 ct",
+                "Gemstone weight": "2.82 ct"
+            }
         },
         {
             "id": "cushion-halo-ring-rose",
@@ -816,7 +831,12 @@
                 "DSC09867",
                 "DSC09874"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.870 g",
+                "Solitaire weight": "1.07 ct",
+                "Small diamonds": "0.68 ct total"
+            }
         },
         {
             "id": "frosted-band-white",
@@ -854,7 +874,11 @@
                 "DSC09925",
                 "DSC09927"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.590 g",
+                "Solitaire weight": "1.50 ct"
+            }
         },
         {
             "id": "yellow-sapphire-baguette-halo-ring",
@@ -873,7 +897,12 @@
                 "DSC09956",
                 "DSC09962"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "4.832 g",
+                "Diamond weight": "2.14 ct",
+                "Gemstone weight": "9.85 ct"
+            }
         },
         {
             "id": "oval-halo-ring-rose",
@@ -892,7 +921,12 @@
                 "DSC09993",
                 "DSC09998"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.986 g",
+                "Solitaire weight": "1.20 ct",
+                "Small diamonds": "0.67 ct total"
+            }
         },
         {
             "id": "emerald-bezel-baguette-ring",
@@ -911,7 +945,12 @@
                 "DSC00039",
                 "DSC00040"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "7.034 g",
+                "Diamond weight": "0.91 ct",
+                "Gemstone weight": "13.27 ct"
+            }
         },
         {
             "id": "sapphire-deco-ring",
@@ -930,7 +969,12 @@
                 "DSC00066",
                 "DSC00071"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "7.686 g",
+                "Diamond weight": "3.14 ct",
+                "Gemstone weight": "22.23 ct"
+            }
         },
         {
             "id": "ruby-halo-ring",
@@ -949,7 +993,12 @@
                 "DSC00112",
                 "DSC00116"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.564 g",
+                "Diamond weight": "1.59 ct",
+                "Gemstone weight": "15.04 ct"
+            }
         },
         {
             "id": "flush-solitaire-band-white",
@@ -968,7 +1017,11 @@
                 "DSC00150",
                 "DSC00153"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.116 g",
+                "Diamond weight": "0.62 ct"
+            }
         },
         {
             "id": "crossover-pave-ring",
@@ -987,7 +1040,11 @@
                 "DSC00190",
                 "DSC00194"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "5.306 g",
+                "Diamond weight": "0.57 ct"
+            }
         },
         {
             "id": "twist-pave-band",
@@ -1006,7 +1063,12 @@
                 "DSC00223",
                 "DSC00228"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "5.768 g",
+                "Solitaire weight": "1.01 ct",
+                "Small diamonds": "0.35 ct total"
+            }
         },
         {
             "id": "twist-solitaire-ring",
@@ -1025,7 +1087,12 @@
                 "DSC00283",
                 "DSC00290"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "5.768 g",
+                "Solitaire weight": "1.01 ct",
+                "Small diamonds": "0.35 ct total"
+            }
         },
         {
             "id": "princess-channel-ring",
@@ -1044,7 +1111,12 @@
                 "DSC00340",
                 "DSC00346"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.882 g",
+                "Small diamonds": "0.41 ct total",
+                "Solitaire weight": "1.09/0.49 ct"
+            }
         },
         {
             "id": "cushion-halo-ring-yellow",
@@ -1063,7 +1135,12 @@
                 "DSC00392",
                 "DSC00403"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "4.506 g",
+                "Solitaire weight": "1.34 ct",
+                "Small diamonds": "0.23 ct total"
+            }
         },
         {
             "id": "rose-solitaire-ring",
@@ -1082,7 +1159,11 @@
                 "DSC00457",
                 "DSC00462"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.076 g",
+                "Solitaire weight": "1.04 ct"
+            }
         },
         {
             "id": "flower-halo-ring",
@@ -1101,7 +1182,12 @@
                 "DSC00508",
                 "DSC00516"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.486 g",
+                "Solitaire weight": "0.54 ct",
+                "Small diamonds": "1.43 ct total"
+            }
         },
         {
             "id": "half-eternity-band-yellow",
@@ -1120,7 +1206,11 @@
                 "DSC00560",
                 "DSC00573"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.041 g",
+                "Small diamonds": "1.13 ct total"
+            }
         },
         {
             "id": "pave-shoulder-solitaire-rose",
@@ -1139,7 +1229,12 @@
                 "DSC00644",
                 "DSC00662"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "4.542 g",
+                "Solitaire weight": "1.58 ct",
+                "Small diamonds": "0.26 ct total"
+            }
         },
         {
             "id": "cushion-pave-solitaire-yellow",
@@ -1158,7 +1253,12 @@
                 "DSC00733",
                 "DSC00753"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.463 g",
+                "Solitaire weight": "1.51 ct",
+                "Small diamonds": "0.70 ct total"
+            }
         },
         {
             "id": "bypass-halo-ring",
@@ -1177,7 +1277,12 @@
                 "DSC00840",
                 "DSC00856"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.762 g",
+                "Solitaire weight": "1.02 ct",
+                "Small diamonds": "0.32 ct total"
+            }
         },
         {
             "id": "yellow-sapphire-three-stone-ring",
@@ -1196,7 +1301,12 @@
                 "DSC00909",
                 "DSC00933"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.595 g",
+                "Solitaire weight": "2.36 ct",
+                "Gemstone weight": "11.94 ct"
+            }
         },
         {
             "id": "sunburst-halo-ring",
@@ -1215,7 +1325,12 @@
                 "DSC00977",
                 "DSC00991"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.721 g",
+                "Solitaire weight": "1.04 ct",
+                "Small diamonds": "0.55 ct total"
+            }
         },
         {
             "id": "triple-row-solitaire-ring",
@@ -1234,7 +1349,12 @@
                 "DSC01051",
                 "DSC01064"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.976 g",
+                "Solitaire weight": "1.02 ct",
+                "Small diamonds": "1.70 ct total"
+            }
         },
         {
             "id": "pink-crossover-cocktail-ring",
@@ -1253,7 +1373,12 @@
                 "DSC01125",
                 "DSC01138"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "11.170 g",
+                "Diamond weight": "1.50 ct",
+                "Small diamonds": "3.79 ct total"
+            }
         },
         {
             "id": "pear-halo-ring-rose",
@@ -1272,7 +1397,12 @@
                 "DSC01197",
                 "DSC01208"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.688 g",
+                "Solitaire weight": "1.13 ct",
+                "Small diamonds": "0.23 ct total"
+            }
         },
         {
             "id": "radiant-vintage-ring",
@@ -1291,7 +1421,12 @@
                 "DSC01256",
                 "DSC01263"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.302 g",
+                "Diamond weight": "2.02 ct",
+                "Small diamonds": "0.38 ct total"
+            }
         },
         {
             "id": "oval-pave-solitaire-yellow",
@@ -1310,7 +1445,12 @@
                 "DSC01304",
                 "DSC01323"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.649 g",
+                "Solitaire weight": "1.34 ct",
+                "Small diamonds": "0.36 ct total"
+            }
         },
         {
             "id": "split-shank-solitaire",
@@ -1329,7 +1469,12 @@
                 "DSC01372",
                 "DSC01383"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.770 g",
+                "Solitaire weight": "1.08 ct",
+                "Small diamonds": "0.52 ct total"
+            }
         },
         {
             "id": "emerald-cut-halo-ring",
@@ -1348,7 +1493,12 @@
                 "DSC01423",
                 "DSC01430"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.742 g",
+                "Solitaire weight": "1.00 ct",
+                "Small diamonds": "0.19 ct total"
+            }
         },
         {
             "id": "sculpted-pave-ring",
@@ -1367,7 +1517,12 @@
                 "DSC01477",
                 "DSC01489"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.150 g",
+                "Solitaire weight": "1.09 ct",
+                "Small diamonds": "1.61 ct total"
+            }
         },
         {
             "id": "classic-solitaire-yellow",
@@ -1386,7 +1541,11 @@
                 "DSC01529",
                 "DSC01535"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.380 g",
+                "Solitaire weight": "1.50 ct"
+            }
         },
         {
             "id": "pave-solitaire-yellow",
@@ -1405,7 +1564,12 @@
                 "DSC01586",
                 "DSC01593"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.052 g",
+                "Solitaire weight": "1.00 ct",
+                "Small diamonds": "0.29 ct total"
+            }
         },
         {
             "id": "marquise-bypass-ring",
@@ -1424,7 +1588,11 @@
                 "DSC01638",
                 "DSC01650"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.532 g",
+                "Solitaire weight": "1.84 ct"
+            }
         },
         {
             "id": "emerald-three-stone-white",
@@ -1443,7 +1611,11 @@
                 "DSC01694",
                 "DSC01700"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.900 g",
+                "Solitaire weight": "0.40 ct"
+            }
         },
         {
             "id": "rainbow-baguette-band",
@@ -1462,7 +1634,12 @@
                 "DSC01733",
                 "DSC01738"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.460 g",
+                "Diamond weight": "0.57 ct",
+                "Gemstone weight": "3.73 ct"
+            }
         },
         {
             "id": "channel-band-rose",
@@ -1481,7 +1658,11 @@
                 "DSC01765",
                 "DSC01773"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "8.412 g",
+                "Diamond weight": "1.11 ct"
+            }
         },
         {
             "id": "x-link-eternity-ring",
@@ -1500,7 +1681,12 @@
                 "DSC01817",
                 "DSC01825"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.268 g",
+                "Solitaire weight": "1.50 ct",
+                "Small diamonds": "0.86 ct total"
+            }
         },
         {
             "id": "twin-halo-split-ring",
@@ -1519,7 +1705,12 @@
                 "DSC01855",
                 "DSC01864"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "4.780 g",
+                "Solitaire weight": "0.98/2 ct",
+                "Small diamonds": "0.53 ct total"
+            }
         },
         {
             "id": "oval-hidden-halo-yellow",
@@ -1538,7 +1729,12 @@
                 "DSC01901",
                 "DSC01913"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "2.784 g",
+                "Solitaire weight": "3.02 ct",
+                "Small diamonds": "0.56 ct total"
+            }
         },
         {
             "id": "east-west-emerald-band",
@@ -1557,7 +1753,11 @@
                 "DSC01954",
                 "DSC01964"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "6.610 g",
+                "Solitaire weight": "2.52 ct"
+            }
         },
         {
             "id": "princess-tension-band-white",
@@ -1576,7 +1776,12 @@
                 "DSC02004",
                 "DSC02012"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "7.186 g",
+                "Solitaire weight": "1.08 ct",
+                "Small diamonds": "0.09 ct total"
+            }
         },
         {
             "id": "toi-et-moi-pear-radiant",
@@ -1595,7 +1800,12 @@
                 "DSC02078",
                 "DSC02090"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "4.092 g",
+                "Radiant diamond": "1.55 ct",
+                "Pear diamond": "1.51 ct"
+            }
         },
         {
             "id": "asscher-pave-ring-white",
@@ -1614,7 +1824,12 @@
                 "DSC02140",
                 "DSC02147"
             ],
-            "shoot": 3
+            "shoot": 3,
+            "specs": {
+                "Gold weight": "3.535 g",
+                "Solitaire weight": "2.57 ct",
+                "Small diamonds": "0.71 ct total"
+            }
         },
         {
             "id": "classic-tennis-bracelet-white",

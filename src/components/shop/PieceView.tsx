@@ -44,8 +44,10 @@ export default function PieceView({ product }: { product: PieceProduct }) {
   const toggleWish = useShop((s) => s.toggleWishlist);
   const match = product.matching ? getProduct(product.matching) : undefined;
 
-  const enquire = whatsappLink(`Hi SJC, I'd love the price and availability of the ${product.name}.`);
-  const videoCall = whatsappLink(`Hi SJC, I'd like to see the ${product.name} on a live video call.`);
+  // every piece is made to order in either gold purity; the choice travels with the enquiry
+  const [karat, setKarat] = useState<"14K" | "18K">("18K");
+  const enquire = whatsappLink(`Hi SJC, I'd love the price and availability of the ${product.name} in ${karat} gold.`);
+  const videoCall = whatsappLink(`Hi SJC, I'd like to see the ${product.name} (${karat} gold) on a live video call.`);
   // every tap is saved as a lead in Supabase (never blocks the chat opening)
   const lead = (kind: "whatsapp" | "video_call") => () => void logEnquiry(kind, product.id, `/product/${product.slug}`).catch(() => {});
 
@@ -161,6 +163,25 @@ export default function PieceView({ product }: { product: PieceProduct }) {
               <span className="text-xs text-mist">incl. GST</span>
             </div>
           )}
+        </div>
+
+        <div className="mt-7">
+          <p className="text-xs uppercase tracking-[0.2em] text-mist">Gold purity</p>
+          <div className="mt-3 flex gap-2" role="radiogroup" aria-label="Gold purity">
+            {(["14K", "18K"] as const).map((k) => (
+              <button
+                key={k}
+                role="radio"
+                aria-checked={karat === k}
+                onClick={() => setKarat(k)}
+                className={`min-w-20 border px-5 py-2.5 text-sm tracking-[0.15em] transition-colors ${
+                  karat === k ? "border-champagne-300 text-champagne-200" : "border-pearl/15 text-pearl/70 hover:border-pearl/40"
+                }`}
+              >
+                {k}
+              </button>
+            ))}
+          </div>
         </div>
 
         <div className="hairline my-9" />

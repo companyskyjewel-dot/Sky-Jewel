@@ -306,10 +306,17 @@ def soleil_fringe():
 
     def spec(w, k):
         return dict(shape="pear", W=2.7, ratio=1.3, claws=3) if k % 2 == 0 else dict(shape="round", W=2.3)
-    fr = J.necklace_row(P, at, L, clasp, spec, gap=0.12, end=end)
-    back = J.necklace_row(P, at, L, clasp, lambda w, k: dict(shape="round", W=1.8), gap=0.06, start=end + 1.0)
-    p, tan, w = at(0.0)
+    # settings nearly touching, hinges hidden underneath (no visible bars between the stones)
+    fr = J.necklace_row(P, at, L, clasp, spec, gap=0.02, end=end)
+    back = J.necklace_row(P, at, L, clasp, lambda w, k: dict(shape="round", W=1.8), gap=0.01, start=end + 0.4)
     J.close_with_clasp(P, at, L, clasp, back, 1.8)
+    # hinge the plain back row onto both ends of the fringe, so the two rows read as one necklace
+    front_s = sorted(fr, key=lambda f: f[3])
+    left = max((f for f in back if f[3] < L / 2), key=lambda f: f[3])
+    right = min((f for f in back if f[3] > L / 2), key=lambda f: f[3])
+    for a, b in ((left, front_s[0]), (front_s[-1], right)):
+        J.link(P.bm, a[0], a[1], b[0], b[1], 0.11 * min(a[2], b[2]))
+    P.flush(force=True)
     n = max(k for k, _ in ranked(fr, L))
     for k, (F, e, W, sc) in ranked(fr, L):
         t = k / max(1, n)
