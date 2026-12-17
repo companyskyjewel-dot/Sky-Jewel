@@ -45,9 +45,9 @@ export default function Configurator({ product: initial, atelier = false }: { pr
   };
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
+    <div className="theme-light grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
       {/* ---------------- viewer */}
-      <div className="relative h-[62svh] bg-[radial-gradient(ellipse_at_50%_40%,#17306a_0%,#08142f_55%,#030817_100%)] lg:sticky lg:top-0 lg:h-[100svh]">
+      <div className="keep-dark relative h-[62svh] bg-[radial-gradient(ellipse_at_50%_40%,#17306a_0%,#08142f_55%,#030817_100%)] lg:sticky lg:top-0 lg:h-[100svh]">
         <ProductViewerLazy productId={product.id} shape={config.shape} metal={config.metal} carat={config.carat} />
         <div className="pointer-events-none absolute bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap text-[11px] uppercase tracking-[0.25em] text-pearl/50">
           <Rotate3d className="h-4 w-4" strokeWidth={1.2} /> Drag to rotate · <span className="pointer-coarse:hidden">Scroll</span><span className="hidden pointer-coarse:inline">Pinch</span> to zoom

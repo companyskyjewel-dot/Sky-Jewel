@@ -89,6 +89,7 @@ async function ProductContent({ params }: { params: PageProps<"/product/[slug]">
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       {product.kind === "piece" ? <PieceView product={product} /> : <Configurator product={product} />}
+      <div className="theme-light">
       <section className="mx-auto max-w-[1500px] border-t border-pearl/8 px-6 py-24 lg:px-12">
         <Reveal>
           <p className="eyebrow">You may also love</p>
@@ -100,6 +101,7 @@ async function ProductContent({ params }: { params: PageProps<"/product/[slug]">
           ))}
         </div>
       </section>
+      </div>
     </>
   );
 }

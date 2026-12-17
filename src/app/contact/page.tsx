@@ -12,6 +12,7 @@ export default function ContactPage() {
     { icon: Mail, title: SITE.emailLabel, text: SITE.email, href: `mailto:${SITE.email}`, cta: "Write to us" },
   ];
   return (
+    <div className="theme-light">
     <section className="mx-auto max-w-[1300px] px-6 pb-28 pt-44 lg:px-12">
       <p className="eyebrow">Contact</p>
       <h1 className="mt-4 max-w-3xl font-display text-6xl font-light leading-[1.02]">
@@ -28,5 +29,6 @@ export default function ContactPage() {
         ))}
       </div>
     </section>
+    </div>
   );
 }

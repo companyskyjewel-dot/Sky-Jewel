@@ -52,12 +52,12 @@ export default function PieceView({ product }: { product: PieceProduct }) {
   const lead = (kind: "whatsapp" | "video_call") => () => void logEnquiry(kind, product.id, `/product/${product.slug}`).catch(() => {});
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
+    <div className="theme-light grid grid-cols-1 lg:grid-cols-[1.25fr_1fr]">
       {/* ---------------- gallery */}
       <div className="lg:sticky lg:top-0 lg:h-[100svh] lg:pt-24">
         <div className="flex h-full flex-col gap-3 lg:flex-row-reverse lg:gap-4 lg:pb-8 lg:pl-8">
           <div
-            className="relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden bg-navy-950 lg:aspect-auto"
+            className="keep-dark relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden bg-navy-950 lg:aspect-auto"
             onMouseMove={(e) => {
               const r = e.currentTarget.getBoundingClientRect();
               setZoom({ x: ((e.clientX - r.left) / r.width) * 100, y: ((e.clientY - r.top) / r.height) * 100 });
@@ -123,7 +123,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
                 onClick={() => setActive(-1)}
                 aria-label="View in 3D"
                 aria-pressed={active === -1}
-                className={`flex aspect-square w-16 shrink-0 flex-col items-center justify-center gap-1 border bg-navy-900 text-[10px] tracking-[0.18em] text-champagne-200 transition-all lg:w-full ${
+                className={`keep-dark flex aspect-square w-16 shrink-0 flex-col items-center justify-center gap-1 border bg-navy-900 text-[10px] tracking-[0.18em] text-champagne-200 transition-all lg:w-full ${
                   active === -1 ? "border-champagne-300" : "border-pearl/15 opacity-80 hover:opacity-100"
                 }`}
               >

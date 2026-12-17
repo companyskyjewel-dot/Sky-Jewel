@@ -25,7 +25,7 @@ export default function ProductCard({ product, fromPrice, index = 0 }: { product
   return (
     <article className="group relative">
       <Link href={`/product/${product.slug}`} className="block">
-        <div className="relative aspect-[4/5] overflow-hidden bg-navy-900">
+        <div className="keep-dark relative aspect-[4/5] overflow-hidden bg-navy-900">
           <Image
             src={product.thumbnail}
             alt={`${product.name}, ${NOUN[product.category]}`}

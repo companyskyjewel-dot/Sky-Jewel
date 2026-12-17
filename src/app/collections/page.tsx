@@ -20,9 +20,11 @@ export default function CollectionsPage() {
           Necklaces, earrings and bangles handcrafted in lab-grown diamonds — and rings you can design in live 3D.
         </p>
       </section>
-      <Suspense fallback={<div className="h-[60vh]" />}>
-        <CollectionBrowser />
-      </Suspense>
+      <div className="theme-light pt-4">
+        <Suspense fallback={<div className="h-[60vh]" />}>
+          <CollectionBrowser />
+        </Suspense>
+      </div>
     </>
   );
 }

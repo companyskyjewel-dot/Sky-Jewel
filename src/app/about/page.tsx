@@ -16,6 +16,7 @@ export default function AboutPage() {
           Brilliance, <em className="text-gold">without compromise.</em>
         </h1>
       </section>
+      <div className="theme-light pb-px">
       <section className="mx-auto max-w-3xl space-y-8 px-6 py-20 text-lg leading-relaxed text-pearl/75">
         <Reveal>
           <p>
@@ -46,6 +47,7 @@ export default function AboutPage() {
       <section className="px-6 py-28 text-center">
         <Link href="/custom" className="btn-gold">Design Your Piece</Link>
       </section>
+      </div>
     </>
   );
 }

@@ -183,3 +183,54 @@ html.lenis, html.lenis body { height: auto; }
   /* product pages: the bar itself opens WhatsApp, so the floating button would only cover things */
   body:has([data-sticky-cta="whatsapp"]) [data-whatsapp-float] { display: none; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Navy + white mix (client, 2026-12-17): .theme-light sections swap   */
+/* the palette (cream background, navy text, deeper gold). .keep-dark  */
+/* restores navy inside them (photos, 3D viewers, image overlays).     */
+/* ------------------------------------------------------------------ */
+.theme-light {
+  --color-navy-950: #fbf9f5;
+  --color-navy-900: #f3efe7;
+  --color-navy-800: #e7e1d5;
+  --color-navy-700: #d8cfbf;
+  --color-navy-600: #c4b9a5;
+  --color-pearl: #0b1a3a;
+  --color-ivory: #1d2b4d;
+  --color-silver: #56617a;
+  --color-mist: #5b6580;
+  --color-champagne-200: #8f652c;
+  --color-champagne-300: #a3763b;
+  --color-champagne-400: #8a6232;
+  color-scheme: light;
+  background: var(--color-navy-950);
+  color: var(--color-pearl);
+}
+.theme-light .btn-gold { color: #050c22; }
+.theme-light .btn-ghost { border-color: rgb(11 26 58 / 0.28); }
+.theme-light .hairline { background: linear-gradient(90deg, transparent, rgb(11 26 58 / 0.2), transparent); }
+.theme-light .glass {
+  background: #ffffff;
+  border: 1px solid rgb(11 26 58 / 0.1);
+  box-shadow: 0 14px 34px -22px rgb(11 26 58 / 0.35);
+  backdrop-filter: none;
+}
+.theme-light .text-gold {
+  background-image: linear-gradient(100deg, #a3763b 0%, #7a5526 35%, #c29152 50%, #7a5526 65%, #a3763b 100%);
+}
+.theme-light ::selection { background: #0b1a3a; color: #fbf9f5; }
+.keep-dark {
+  --color-navy-950: #050c22;
+  --color-navy-900: #08142f;
+  --color-navy-800: #0c1d43;
+  --color-navy-700: #132a5c;
+  --color-navy-600: #1d3a78;
+  --color-pearl: #f5f2ec;
+  --color-ivory: #ece6da;
+  --color-silver: #c9ced6;
+  --color-mist: #8d97ab;
+  --color-champagne-200: #f1d9ae;
+  --color-champagne-300: #e7c48c;
+  --color-champagne-400: #d9ab6c;
+  color-scheme: dark;
+}

@@ -40,6 +40,7 @@ export default async function Home() {
       </div>
 
       {/* ------------------------------------------------------------ SIGNATURE */}
+      <div className="theme-light">
       <section className="mx-auto max-w-[1500px] px-6 py-28 lg:px-12">
         <Reveal className="flex flex-wrap items-end justify-between gap-6">
           <div>
@@ -60,11 +61,13 @@ export default async function Home() {
           ))}
         </div>
       </section>
+      </div>
 
       {/* ------------------------------------------------------------ CREATE YOUR PIECE */}
       <CreateTeaser />
 
       {/* ------------------------------------------------------------ WHY LAB-GROWN */}
+      <div className="theme-light">
       <section className="mx-auto max-w-[1500px] px-6 py-32 lg:px-12" id="lab-grown">
         <div className="grid gap-16 lg:grid-cols-[1fr_1.2fr]">
           <Reveal>
@@ -94,6 +97,7 @@ export default async function Home() {
           </div>
         </div>
       </section>
+      </div>
 
       {/* ------------------------------------------------------------ PROCESS */}
       <section className="relative overflow-hidden border-y border-pearl/8 bg-navy-900/50 py-28">
@@ -120,6 +124,7 @@ export default async function Home() {
       </section>
 
       {/* ------------------------------------------------------------ PROMISE */}
+      <div className="theme-light">
       <section className="mx-auto max-w-[1500px] px-6 py-28 lg:px-12" id="promise">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {[
@@ -142,7 +147,7 @@ export default async function Home() {
 
       {/* ------------------------------------------------------------ CONSULT CTA */}
       <section className="relative overflow-hidden px-6 pb-32 lg:px-12">
-        <Reveal className="relative mx-auto max-w-[1500px] overflow-hidden border border-champagne-300/20 bg-[radial-gradient(ellipse_at_top,#1d3a78_0%,#08142f_70%)] px-8 py-24 text-center">
+        <Reveal className="keep-dark relative mx-auto max-w-[1500px] overflow-hidden border border-champagne-300/20 text-pearl bg-[radial-gradient(ellipse_at_top,#1d3a78_0%,#08142f_70%)] px-8 py-24 text-center">
           <p className="eyebrow">Private appointment</p>
           <h2 className="mx-auto mt-5 max-w-3xl font-display text-5xl font-light leading-[1.05] sm:text-6xl">
             Not sure where to begin? <em className="text-gold">Let us guide you.</em>
@@ -161,6 +166,7 @@ export default async function Home() {
           </div>
         </Reveal>
       </section>
+      </div>
     </>
   );
 }

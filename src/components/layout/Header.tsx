@@ -44,7 +44,7 @@ export default function Header() {
     <>
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-700 ease-[var(--ease-lux)] ${
-        scrolled ? "bg-navy-950/75 py-3 backdrop-blur-xl shadow-[0_1px_0_rgb(201_206_214/0.08)]" : "py-6"
+        scrolled ? "bg-navy-950/90 py-3 backdrop-blur-xl shadow-[0_1px_0_rgb(201_206_214/0.08)]" : pathname === "/" ? "py-6" : "bg-navy-950 py-6"
       }`}
     >
       <div className="flex items-center justify-between px-6 lg:px-[5.4vw]">
