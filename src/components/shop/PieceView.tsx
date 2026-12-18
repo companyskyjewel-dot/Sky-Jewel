@@ -4,7 +4,7 @@ import { Gem, Heart, MessageCircle, Rotate3d, ShieldCheck, Truck, Video } from "
 import { PieceViewerLazy } from "@/components/three/Lazy";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { logEnquiry } from "@/app/actions";
 import { getProduct, type PieceProduct } from "@/lib/catalog";
 import { useHydrated } from "@/lib/hooks";
@@ -39,6 +39,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
     return () => clearTimeout(t);
   }, [modelUrl, worn, firstShown]);
   const [zoom, setZoom] = useState<{ x: number; y: number } | null>(null);
+  const swipe = useRef<{ x: number; y: number } | null>(null);
   const mounted = useHydrated();
   const wished = useShop((s) => s.wishlist.includes(product.id));
   const toggleWish = useShop((s) => s.toggleWishlist);
@@ -63,12 +64,31 @@ export default function PieceView({ product }: { product: PieceProduct }) {
       <div className="pt-28 lg:sticky lg:top-0 lg:h-[100svh] lg:pt-36">
         <div className="flex h-full flex-col gap-3 lg:flex-row-reverse lg:gap-4 lg:pb-8 lg:pl-8">
           <div
-            className="keep-dark relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden bg-navy-950 lg:aspect-auto"
-            onMouseMove={(e) => {
+            className={`keep-dark relative aspect-[4/5] flex-1 cursor-zoom-in overflow-hidden bg-navy-950 lg:aspect-auto ${active === -1 ? "" : "touch-pan-y"}`}
+            onPointerMove={(e) => {
+              if (e.pointerType !== "mouse") return; // hover zoom is for a mouse only; a tap must not leave it zoomed
               const r = e.currentTarget.getBoundingClientRect();
               setZoom({ x: ((e.clientX - r.left) / r.width) * 100, y: ((e.clientY - r.top) / r.height) * 100 });
             }}
-            onMouseLeave={() => setZoom(null)}
+            onPointerLeave={() => setZoom(null)}
+            onTouchStart={(e) => {
+              const t = e.touches[0];
+              swipe.current = e.touches.length === 1 && active !== -1 ? { x: t.clientX, y: t.clientY } : null;
+            }}
+            onTouchEnd={(e) => {
+              const s = swipe.current;
+              swipe.current = null;
+              if (!s) return;
+              const t = e.changedTouches[0];
+              const dx = t.clientX - s.x;
+              if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(t.clientY - s.y) * 1.2) return;
+              // photos 0..n-1, then the 3D view (-1) at the end; the 3D view itself uses drags to rotate
+              const order = [...product.images.map((_, i) => i), ...(product.model ? [-1] : [])];
+              const at = order.indexOf(active);
+              const next = order[Math.min(order.length - 1, Math.max(0, at + (dx < 0 ? 1 : -1)))];
+              setFirstShown(true);
+              setActive(next);
+            }}
           >
             {!firstShown && (
               <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[radial-gradient(ellipse_at_50%_40%,#17306a_0%,#08142f_55%,#030817_100%)]">
