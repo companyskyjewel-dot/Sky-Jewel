@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Contact & Consultations" };
 
 export default function ContactPage() {
   const ways = [
-    { icon: MessageCircle, title: "WhatsApp a specialist", text: "Fastest replies, 10am – 8pm IST.", href: whatsappLink("Hello SJC!"), cta: "Start chat" },
+    { icon: MessageCircle, title: "WhatsApp a specialist", text: "Fastest replies, 10am – 8pm IST.", href: whatsappLink("Hey, I would like to get my diamond jewellery customised."), cta: "Start chat" },
     { icon: Video, title: "Video consultation", text: "See any design live, on a call.", href: whatsappLink("I'd like to book a video consultation."), cta: "Book a slot" },
     { icon: Phone, title: "Call us", text: SITE.phone, href: `tel:${SITE.phone.replace(/\s/g, "")}`, cta: "Call now" },
     { icon: Mail, title: SITE.emailLabel, text: SITE.email, href: `mailto:${SITE.email}`, cta: "Write to us" },

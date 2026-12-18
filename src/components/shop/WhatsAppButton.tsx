@@ -7,7 +7,7 @@ export default function WhatsAppButton() {
   return (
     <a
       onClick={() => void logEnquiry("whatsapp", null, window.location.pathname).catch(() => {})}
-      href={whatsappLink("Hello SJC, I'd like help choosing a diamond.")}
+      href={whatsappLink("Hey, I would like to get my diamond jewellery customised.")}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with a diamond expert on WhatsApp"
