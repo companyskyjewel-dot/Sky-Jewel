@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import { Cormorant_Garamond } from "next/font/google";
 import AuthSync from "@/components/layout/AuthSync";
 import CatalogSync from "@/components/layout/CatalogSync";
 import Footer from "@/components/layout/Footer";
@@ -11,18 +11,13 @@ import { loadCatalog } from "@/lib/catalog-db";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
-// headings: Cormorant Garamond (client, 2026-12-17: matches the second SJC site; Bodoni's hairlines were too faint)
+// all text: Cormorant Garamond (client, 2026-12-17: matches the second SJC site; Bodoni's hairlines were too faint;
+// 2026-12-18: the client chose it for body text too, replacing Jost)
 const display = Cormorant_Garamond({
   variable: "--font-cormorant-display",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["300", "400", "500", "600", "700"],
   style: ["normal", "italic"],
-});
-
-// body text
-const jost = Jost({
-  variable: "--font-jost",
-  subsets: ["latin"],
 });
 
 // only for the "SJC" text logo, which must stay exactly as designed
@@ -53,7 +48,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-IN" className={`${display.variable} ${jost.variable} ${logoFont.variable} antialiased`}>
+    <html lang="en-IN" className={`${display.variable} ${logoFont.variable} antialiased`}>
       <body className="min-h-dvh">
         <CatalogData />
         <AuthSync />

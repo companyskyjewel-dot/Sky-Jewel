@@ -177,7 +177,7 @@ export default function PieceView({ product }: { product: PieceProduct }) {
       </div>
 
       {/* ---------------- details */}
-      <div className="px-6 pb-36 pt-10 lg:px-14 lg:pt-40">
+      <div className="piece-details px-6 pb-36 pt-10 lg:px-14 lg:pt-40">
         <p className="text-xs font-semibold uppercase tracking-[0.28em] text-champagne-200">{product.collection}</p>
         <div className="mt-3 flex items-start justify-between gap-4">
           <h1 className="font-display text-[2.6rem] font-medium leading-[1.08] tracking-[-0.01em] sm:text-5xl">{product.name}</h1>

@@ -23,7 +23,8 @@
   --color-champagne-700: #8a6232;
 
   --font-display: var(--font-cormorant-display), "Cormorant Garamond", Georgia, serif;
-  --font-sans: var(--font-jost), "Jost", ui-sans-serif, system-ui, sans-serif;
+  /* client choice 2026-12-18 ("Font 1"): the whole site in Cormorant Garamond; Jost is no longer used */
+  --font-sans: var(--font-cormorant-display), "Cormorant Garamond", Georgia, serif;
   --font-logo: var(--font-cormorant-logo), "Cormorant Garamond", Georgia, serif;
 
   --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
@@ -64,6 +65,7 @@ body {
   background: var(--color-navy-950);
   color: var(--color-pearl);
   font-family: var(--font-sans);
+  font-variant-numeric: lining-nums; /* prices and phone numbers in straight, even figures */
   text-rendering: optimizeLegibility;
 }
 
@@ -234,3 +236,13 @@ html.lenis, html.lenis body { height: auto; }
   --color-champagne-400: #d9ab6c;
   color-scheme: dark;
 }
+
+/* Cormorant reads smaller than Jost did, so product details from the price note down are set larger */
+.piece-details .text-sm { font-size: 1.0625rem; }                     /* better-price note, GST, care: 14 -> 17px */
+.piece-details > :not(:first-child) .text-xs { font-size: 0.875rem; } /* gold purity, spec headings: 12 -> 14px */
+.piece-details .text-\[15px\] { font-size: 1.125rem; }               /* purity buttons, spec card: 15 -> 18px */
+.piece-details .text-\[17px\] { font-size: 1.25rem; }                /* description: 17 -> 20px */
+.piece-details .text-\[11px\] { font-size: 0.875rem; }               /* trust badges: 11 -> 14px */
+.piece-details .btn-gold,
+.piece-details .btn-ghost { font-size: 1.0625rem; }
+.piece-details summary { font-size: 1.5rem; }                          /* shipping & care: 20 -> 24px */
