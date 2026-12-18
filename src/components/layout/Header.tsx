@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu, Search, ShoppingBag, X } from "lucide-react";
+import { Heart, Menu, Search, ShoppingBag, User, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -76,10 +76,16 @@ export default function Header() {
           <IconBtn label="Search" onClick={() => setSearch((s) => !s)}>
             <Search className="h-[clamp(1.25rem,1.6vw,1.75rem)] w-[clamp(1.25rem,1.6vw,1.75rem)]" strokeWidth={1.6} />
           </IconBtn>
+          <IconLink label={mounted && wish > 0 ? `Wishlist, ${wish} saved` : "Wishlist"} href="/wishlist">
+            <Heart className="h-[clamp(1.25rem,1.6vw,1.75rem)] w-[clamp(1.25rem,1.6vw,1.75rem)]" strokeWidth={1.6} />
+            {mounted && wish > 0 && <Badge n={wish} />}
+          </IconLink>
+          <IconLink label="My account" href="/account">
+            <User className="h-[clamp(1.25rem,1.6vw,1.75rem)] w-[clamp(1.25rem,1.6vw,1.75rem)]" strokeWidth={1.6} />
+          </IconLink>
           <IconBtn label="Shopping bag" onClick={() => setCartOpen(true)}>
             <ShoppingBag className="h-[clamp(1.25rem,1.6vw,1.75rem)] w-[clamp(1.25rem,1.6vw,1.75rem)]" strokeWidth={1.6} />
             {mounted && count > 0 && <Badge n={count} />}
-            {mounted && wish > 0 && <span className="sr-only">{wish} saved in wishlist</span>}
           </IconBtn>
           <IconBtn label="Menu" className="lg:hidden" onClick={() => setMenu(true)}>
             <Menu className="h-5 w-5" strokeWidth={1.4} />
@@ -144,6 +150,14 @@ function IconBtn({ children, label, onClick, className = "" }: { children: React
     <button aria-label={label} onClick={onClick} className={`relative p-2.5 text-pearl/85 transition-colors hover:text-champagne-200 ${className}`}>
       {children}
     </button>
+  );
+}
+
+function IconLink({ children, label, href }: { children: React.ReactNode; label: string; href: string }) {
+  return (
+    <Link href={href} aria-label={label} className="relative p-2.5 text-pearl/85 transition-colors hover:text-champagne-200">
+      {children}
+    </Link>
   );
 }
 
