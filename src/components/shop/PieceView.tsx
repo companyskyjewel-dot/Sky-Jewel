@@ -14,8 +14,8 @@ import { useShop } from "@/lib/store";
 
 /** Product page for a photographed piece: gallery + enquiry-led purchase. */
 export default function PieceView({ product }: { product: PieceProduct }) {
-  // -1 = the live 3D model. The page opens on the first photo (instant); the 3D view is the last
-  // thumbnail, and its model is fetched quietly once the page is idle so it opens fast when tapped.
+  // -1 = the live 3D model. The page opens on the first photo (instant); the "View in 3D" button on the photo opens
+  // the model, which is fetched quietly once the page is idle so it opens fast when tapped.
   const [active, setActive] = useState(0);
   // the first photo loads alone at top priority; the rest of the gallery waits until it is on screen
   const [firstShown, setFirstShown] = useState(false);
@@ -159,19 +159,6 @@ export default function PieceView({ product }: { product: PieceProduct }) {
                 {firstShown && <Image src={src} alt="" fill sizes="80px" className="object-cover" />}
               </button>
             ))}
-            {product.model && (
-              <button
-                onClick={() => setActive(-1)}
-                aria-label="View in 3D"
-                aria-pressed={active === -1}
-                className={`keep-dark flex aspect-square w-16 shrink-0 flex-col items-center justify-center gap-1 border bg-navy-900 text-[10px] tracking-[0.18em] text-champagne-200 transition-all lg:w-full ${
-                  active === -1 ? "border-champagne-300" : "border-pearl/15 opacity-80 hover:opacity-100"
-                }`}
-              >
-                <Rotate3d className="h-5 w-5" strokeWidth={1.3} />
-                3D
-              </button>
-            )}
           </div>
         </div>
       </div>
