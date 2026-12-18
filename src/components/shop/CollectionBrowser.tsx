@@ -189,7 +189,8 @@ export default function CollectionBrowser() {
 
       <div className="mt-10">
         <div>
-          <div className="mb-8 flex items-center justify-between gap-3">
+          {/* toolbar stays pinned under the header while the grid scrolls */}
+          <div className="sticky top-16 z-30 -mx-6 mb-8 flex items-center justify-between gap-3 border-b border-pearl/8 bg-navy-950/95 px-6 py-3 backdrop-blur-xl lg:top-[67px] lg:-mx-12 lg:px-12">
             <div className="flex min-w-0 items-center gap-2.5 text-xs text-mist sm:gap-5 sm:text-sm">
               <button
                 onClick={() => setFiltersOpen(true)}
