@@ -162,11 +162,13 @@ export default function CollectionBrowser() {
               </FilterGroup>
             )}
             <FilterGroup title="Collection">
+              <Chip active={!collection} onClick={() => update("collection", null)}>All</Chip>
               {getCollections(category ?? undefined).map((c) => (
                 <Chip key={c} active={collection === c} onClick={() => update("collection", c)}>{c}</Chip>
               ))}
             </FilterGroup>
             <FilterGroup title="Starting price">
+              <Chip active={!price} onClick={() => update("price", null)}>All</Chip>
               {PRICE_BANDS.map((b) => (
                 <Chip key={b.id} active={price === b.id} onClick={() => update("price", b.id)}>{b.label}</Chip>
               ))}
