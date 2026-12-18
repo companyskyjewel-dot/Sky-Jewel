@@ -65,6 +65,7 @@ body {
   background: var(--color-navy-950);
   color: var(--color-pearl);
   font-family: var(--font-sans);
+  font-weight: 500; /* Cormorant's 400 is thin for body text; medium reads clearly */
   font-variant-numeric: lining-nums; /* prices and phone numbers in straight, even figures */
   text-rendering: optimizeLegibility;
 }

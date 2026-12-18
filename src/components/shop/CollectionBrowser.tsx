@@ -106,8 +106,8 @@ export default function CollectionBrowser() {
                 }
                 router.replace(`${pathname}?${next.toString()}`, { scroll: false });
               }}
-              className={`relative shrink-0 pb-4 text-sm tracking-[0.12em] transition-colors after:absolute after:inset-x-0 after:-bottom-px after:h-px after:bg-champagne-300 after:transition-transform after:duration-500 ${
-                on ? "text-champagne-200 after:scale-x-100" : "text-pearl/60 after:scale-x-0 hover:text-pearl"
+              className={`relative shrink-0 pb-4 text-[15px] font-bold tracking-[0.12em] transition-colors after:absolute after:inset-x-0 after:-bottom-px after:h-px after:bg-champagne-300 after:transition-transform after:duration-500 ${
+                on ? "text-champagne-200 after:scale-x-100" : "text-pearl/80 after:scale-x-0 hover:text-pearl"
               }`}
             >
               {c.label.toUpperCase()}
@@ -191,11 +191,11 @@ export default function CollectionBrowser() {
         <div>
           {/* toolbar stays pinned under the header while the grid scrolls */}
           <div className="sticky top-16 z-30 -mx-6 mb-8 flex items-center justify-between gap-3 border-b border-pearl/8 bg-navy-950/95 px-6 py-3 backdrop-blur-xl lg:top-[67px] lg:-mx-12 lg:px-12">
-            <div className="flex min-w-0 items-center gap-2.5 text-xs text-mist sm:gap-5 sm:text-sm">
+            <div className="flex min-w-0 items-center gap-2.5 text-sm font-semibold text-pearl/90 sm:gap-5 sm:text-base">
               <button
                 onClick={() => setFiltersOpen(true)}
                 aria-expanded={filtersOpen}
-                className="flex shrink-0 items-center gap-2 border border-pearl/15 px-3 py-2.5 text-sm tracking-[0.1em] text-pearl transition-colors hover:border-champagne-300 sm:gap-2.5 sm:px-4 sm:tracking-[0.12em]"
+                className="flex shrink-0 items-center gap-2 border border-pearl/30 px-3 py-2.5 text-[15px] font-bold tracking-[0.1em] text-pearl transition-colors hover:border-champagne-300 sm:gap-2.5 sm:px-4 sm:tracking-[0.12em]"
               >
                 <SlidersHorizontal className="h-4 w-4" strokeWidth={1.4} /> FILTERS
                 {active.length > 0 && (
@@ -213,7 +213,7 @@ export default function CollectionBrowser() {
               value={sort}
               onChange={(e) => update("sort", e.target.value === "featured" ? null : e.target.value)}
               aria-label="Sort"
-              className="w-[7.5rem] shrink-0 truncate border border-pearl/15 bg-navy-950 px-2.5 py-2.5 text-sm focus:outline-none sm:w-auto sm:px-4"
+              className="w-[7.5rem] shrink-0 truncate border border-pearl/30 bg-navy-950 px-2.5 py-2.5 text-[15px] font-semibold text-pearl focus:outline-none sm:w-auto sm:px-4"
             >
               <option value="featured">Featured</option>
               <option value="price-asc">Price: low to high</option>
