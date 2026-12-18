@@ -96,7 +96,7 @@ export interface PieceProduct extends BaseProduct {
 
 /** pieces that already have a 3D model in public/models/pieces/<id>.glb */
 /** bump when the GLBs are regenerated (busts browser caches) */
-const MODEL_VERSION = 37;
+const MODEL_VERSION = 45;
 const PIECE_MODELS = new Set([
   "classic-tennis-necklace",
   "graduated-riviera-necklace",

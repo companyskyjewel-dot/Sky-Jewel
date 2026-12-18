@@ -12,7 +12,7 @@ bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=src)
 scene = bpy.context.scene
 scene.render.engine = 'BLENDER_WORKBENCH'
-scene.render.resolution_x = scene.render.resolution_y = 700
+scene.render.resolution_x = scene.render.resolution_y = int(argv[3]) if len(argv) > 3 else 700
 sh = scene.display.shading
 sh.light, sh.color_type = 'STUDIO', 'OBJECT'
 cols = dict(white=(0.82, 0.84, 0.88), yellow=(0.95, 0.7, 0.3), rose=(0.93, 0.6, 0.52))

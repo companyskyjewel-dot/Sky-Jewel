@@ -162,7 +162,7 @@ class Blob:
         return sum((q[i] / (self.ax[i] + pad)) ** 2 for i in range(3)) < 1.0
 
 
-def pave_blobs(P, blobs, sw, facing=FRONT, min_dot=0.12, colour=None):
+def pave_blobs(P, blobs, sw, facing=FRONT, min_dot=0.12, colour=None, pitch=1.12):
     """metal ellipsoids paved with round stones on the side that faces the viewer"""
     for b in blobs:
         ellipsoid(P.bm, b.c, b.ax, Matrix(b.R).to_4x4())
@@ -170,7 +170,7 @@ def pave_blobs(P, blobs, sw, facing=FRONT, min_dot=0.12, colour=None):
     for bi, b in enumerate(blobs):
         a, bb, cc = b.ax
         area = 4 * math.pi * ((a * bb) ** 1.6 + (a * cc) ** 1.6 + (bb * cc) ** 1.6) ** (1 / 1.6) / 3 ** (1 / 1.6)
-        N = int(area / (sw * 1.12) ** 2)
+        N = int(area / (sw * pitch) ** 2)
         golden = math.pi * (3 - math.sqrt(5))
         for i in range(N):
             zz = 1 - 2 * (i + 0.5) / N
@@ -185,6 +185,337 @@ def pave_blobs(P, blobs, sw, facing=FRONT, min_dot=0.12, colour=None):
             M = J.frame_from(p + n * 0.12 * sw, n.orthogonal(), n)
             P.stone(M, "round", sw, 1.0, colour)
         P.flush(force=True)
+
+
+def _blob_area(b):
+    a, bb, cc = b.ax
+    return 4 * math.pi * ((a * bb) ** 1.6 + (a * cc) ** 1.6 + (bb * cc) ** 1.6) ** (1 / 1.6) / 3 ** (1 / 1.6)
+
+
+def _on_blob(b, q):
+    """local vector -> (surface point, outward normal) on ellipsoid b"""
+    s = math.sqrt(sum((q[i] / b.ax[i]) ** 2 for i in range(3))) or 1.0
+    q = q / s
+    n = (b.R @ Vector((q[0] / b.ax[0] ** 2, q[1] / b.ax[1] ** 2, q[2] / b.ax[2] ** 2))).normalized()
+    return b.c + b.R @ q, n
+
+
+def pave_pack(P, blobs, sw, facing=FRONT, min_dot=-0.05, colour=None, keep_out=(), fill=(0.78, 0.6, 0.45, 0.34),
+              iters=45, seed=7, metal=True, beads=False):
+    """Close-set pavé: metal ellipsoids covered edge to edge with round stones.
+    Main stones are relaxed into an even, touching layout on each blob; then smaller stones fill
+    every gap left, including the seams where blobs meet. keep_out: (point, radius) to leave clear."""
+    import random
+    from mathutils.kdtree import KDTree
+    rnd = random.Random(seed)
+    if metal:
+        for b in blobs:
+            ellipsoid(P.bm, b.c, b.ax, Matrix(b.R).to_4x4())
+            P.flush()
+    cell = sw
+    grid = {}
+    placed = []
+
+    def key(p):
+        return (int(math.floor(p.x / cell)), int(math.floor(p.y / cell)), int(math.floor(p.z / cell)))
+
+    def free(p, w, tight=0.96):
+        kx, ky, kz = key(p)
+        for i in (-1, 0, 1):
+            for j in (-1, 0, 1):
+                for k in (-1, 0, 1):
+                    for (q, wq) in grid.get((kx + i, ky + j, kz + k), ()):
+                        if (p - q).length < (w + wq) / 2 * tight:
+                            return False
+        return True
+
+    def ok(p, n, bi, shrink=0.0):
+        if n.dot(facing) < min_dot:
+            return False
+        if any(o.inside(p, -0.02) for j, o in enumerate(blobs) if j != bi):
+            return False
+        return not any((p - k[0]).length < k[1] - (shrink if len(k) < 3 or k[2] else 0.0) for k in keep_out)
+
+    def put(p, n, w):
+        grid.setdefault(key(p), []).append((p, w))
+        placed.append((p, n, w))
+
+    def rand_local(b):
+        while True:
+            u = Vector((rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.gauss(0, 1)))
+            if u.length > 1e-6:
+                u.normalize()
+                return Vector((u.x * b.ax[0], u.y * b.ax[1], u.z * b.ax[2]))
+
+    import time
+    _t0 = time.time()
+    _log = lambda m: print("PACK %.1fs %s" % (time.time() - _t0, m), flush=True)
+    order = sorted(range(len(blobs)), key=lambda i: -_blob_area(blobs[i]))
+    d = sw
+    for bi in order:
+        b = blobs[bi]
+        N = max(4, int(0.88 * _blob_area(b) / (math.pi * (sw / 2) ** 2)))
+        pts = [_on_blob(b, rand_local(b))[0] for _ in range(N)]
+        for it in range(iters):
+            kd = KDTree(len(pts))
+            for i, p in enumerate(pts):
+                kd.insert(p, i)
+            kd.balance()
+            new = []
+            for i, p in enumerate(pts):
+                push = Vector()
+                for (co, j, dist) in kd.find_range(p, d):
+                    if j != i and dist > 1e-6:
+                        push += (p - co) / dist * (d - dist) * 0.5
+                new.append(_on_blob(b, b.Ri @ (p + push - b.c))[0])
+            pts = new
+        for p in pts:
+            p, n = _on_blob(b, b.Ri @ (p - b.c))
+            if ok(p, n, bi) and free(p, sw):
+                put(p, n, sw)
+    _log("main %d" % len(placed))
+    # fillers: smaller stones into every gap (also the joints between blobs)
+    cands = []
+    for bi, b in enumerate(blobs):
+        M = int(_blob_area(b) / (0.16 * sw) ** 2)
+        for _ in range(M):
+            p, n = _on_blob(b, rand_local(b))
+            if ok(p, n, bi):
+                cands.append((p, n))
+    for f in fill:
+        w = sw * f
+        rnd.shuffle(cands)
+        for p, n in cands:
+            if free(p, w):
+                put(p, n, w)
+    for p, n, w in placed:
+        M = J.frame_from(p + n * 0.12 * w, n.orthogonal(), n)
+        P.stone(M, "round", w, 1.0, colour)
+    P.flush(force=True)
+    _log("stones %d" % len(placed))
+    if beads:
+        # tiny metal beads in the gaps: one in every triangle of touching stones
+        kd = KDTree(len(placed))
+        for i, (p, n, w) in enumerate(placed):
+            kd.insert(p, i)
+        kd.balance()
+        nb = []
+        for i, (p, n, w) in enumerate(placed):
+            nb.append({j for (co, j, dist) in kd.find_range(p, sw * 1.5)
+                       if j != i and dist < (w + placed[j][2]) / 2 * 1.6})
+        bead_pts = []
+        bgrid = {}
+        for i in range(len(placed)):
+            for j in nb[i]:
+                if j <= i:
+                    continue
+                for k in nb[i] & nb[j]:
+                    if k <= j:
+                        continue
+                    ps = [placed[x] for x in (i, j, k)]
+                    c = sum((q[0] for q in ps), Vector()) / 3
+                    gap = min((c - q[0]).length - q[2] / 2 for q in ps)
+                    if gap < 0.02:
+                        continue
+                    if any((c - k[0]).length < k[1] - (0.4 if len(k) < 3 or k[2] else -0.1) for k in keep_out):
+                        continue
+                    r = max(0.06, min(0.2, gap * 1.05))
+                    kk = (int(c.x / 0.2), int(c.y / 0.2), int(c.z / 0.2))
+                    if any((c - q).length < 0.1 for a in (-1, 0, 1) for b2 in (-1, 0, 1) for d2 in (-1, 0, 1)
+                           for q in bgrid.get((kk[0] + a, kk[1] + b2, kk[2] + d2), ())):
+                        continue
+                    bgrid.setdefault(kk, []).append(c)
+                    nrm = sum((q[1] for q in ps), Vector()).normalized()
+                    bead_pts.append((c + nrm * (0.12 * sum(q[2] for q in ps) / 3 + r * 0.5), r))
+        _log("beads1 %d" % len(bead_pts))
+        for c, r in bead_pts:
+            grid.setdefault(key(c), []).append((c, 2 * r))
+        # second pass: smaller beads into every spot still open (two-stone gaps, edges)
+        n0 = len(bead_pts)
+        cb = []
+        for bi, b in enumerate(blobs):
+            for _ in range(int(_blob_area(b) / (0.14 * sw) ** 2)):
+                p, n = _on_blob(b, rand_local(b))
+                if ok(p, n, bi, shrink=0.4):
+                    cb.append((p, n))
+        _log("cb %d" % len(cb))
+        for r in (0.17, 0.13, 0.1, 0.075, 0.055):
+            _log("pass r=%.3f" % r)
+            rnd.shuffle(cb)
+            for p, n in cb:
+                if free(p, 2 * r, tight=1.0):
+                    grid.setdefault(key(p), []).append((p, 2 * r))
+                    bead_pts.append((p + n * (r * 0.6 + 0.03), r))
+        _log("beads2 %d" % (len(bead_pts) - n0))
+        for bi_, (c, r) in enumerate(bead_pts):
+            bmesh.ops.create_icosphere(P.bm, subdivisions=1, radius=r, matrix=Matrix.Translation(c))
+            if bi_ % 200 == 199:
+                P.flush(force=True)
+        P.flush(force=True)
+        _log("spheres")
+        # wire strips: join neighbouring beads along the channels between the stones
+        skd = KDTree(len(placed))
+        for i, (p, n, w) in enumerate(placed):
+            skd.insert(p, i)
+        skd.balance()
+        bkd = KDTree(len(bead_pts))
+        for i, (c, r) in enumerate(bead_pts):
+            bkd.insert(c, i)
+        bkd.balance()
+
+        def clear(q, rad):
+            if any((q - k[0]).length < k[1] + rad for k in keep_out if len(k) > 2 and not k[2]):
+                return False
+            for (co, j, dist) in skd.find_range(q, sw):
+                if dist < placed[j][2] / 2 * 0.92 + rad:
+                    return False
+            return True
+        wires = 0
+        deg = [0] * len(bead_pts)
+        for i, (c, r) in enumerate(bead_pts):
+            for (co, j, dist) in sorted(bkd.find_range(c, sw * 0.95), key=lambda e: e[2]):
+                if j <= i or dist < 1e-4 or deg[i] >= 3 or deg[j] >= 3:
+                    continue
+                rw = min(r, bead_pts[j][1]) * 0.55
+                rw = max(0.035, min(0.07, rw))
+                if all(clear(c.lerp(co, t), rw * 0.5) for t in (0.25, 0.5, 0.75)):
+                    dv = co - c
+                    Mw = Matrix.Translation((c + co) / 2) @ dv.normalized().to_track_quat('Z', 'Y').to_matrix().to_4x4()
+                    bmesh.ops.create_cone(P.bm, cap_ends=False, cap_tris=False, segments=3, radius1=rw, radius2=rw,
+                                          depth=dv.length, matrix=Mw)
+                    deg[i] += 1
+                    deg[j] += 1
+                    wires += 1
+                    if wires % 200 == 0:
+                        P.flush(force=True)
+        P.flush(force=True)
+        _log("wires %d" % wires)
+        P.flush(force=True)
+        print("BEADS", len(bead_pts))
+    return len(placed)
+
+
+def seg_blobs(pts, r0, r1):
+    """ellipsoids along a polyline (a paved trunk / feather), radius r0 -> r1"""
+    out = []
+    n = max(1, len(pts) - 1)
+    for i, (a, b) in enumerate(zip(pts, pts[1:])):
+        dvec = b - a
+        L = dvec.length
+        if L < 1e-6:
+            continue
+        r = lerp(r0, r1, (i + 0.5) / n)
+        R = dvec.normalized().to_track_quat('X', 'Z').to_matrix()
+        out.append(Blob((a + b) / 2, Vector((L * 0.8, r, r)), R.to_4x4()))
+    return out
+
+
+class Feather:
+    """A flat feather blade in the XZ plane (front = -Y): rounded root, broad body, pointed tip,
+    optionally sweeping sideways. Polished raised rim all round, close-set pavé inside."""
+
+    def __init__(self, root, ang, L, W, y, curve=0.0):
+        a = math.radians(ang)
+        self.d = Vector((math.cos(a), 0, math.sin(a)))
+        self.s = Vector((-math.sin(a), 0, math.cos(a)))
+        self.root, self.L, self.W, self.y, self.curve = Vector((root.x, 0, root.z)), L, W, y, curve
+
+    def half(self, t):
+        rise = math.sqrt(min(1.0, max(t, 0.0) / 0.1)) if t < 0.1 else 1.0
+        fall = ((1 - t) / 0.42) ** 0.75 if t > 0.58 else 1.0
+        return self.W / 2 * max(0.18 if t <= 0 else 0.0, rise * fall)
+
+    def mid(self, t):
+        return self.curve * self.L * t * t
+
+    def at(self, t, v, y=None):
+        return self.root + self.d * (t * self.L) + self.s * (self.mid(t) + v) + Vector((0, self.y if y is None else y, 0))
+
+    def covers(self, p, pad=0.0):
+        r = Vector((p.x, 0, p.z)) - self.root
+        t = r.dot(self.d) / self.L
+        if t < 0 or t > 1:
+            return False
+        return abs(r.dot(self.s) - self.mid(t)) <= self.half(t) + pad
+
+
+def build_feathers(P, feathers, sw, rim=0.2, thick=0.7, fill=(0.78, 0.62, 0.5, 0.4, 0.32, 0.26), hide=(), seed=11):
+    """feathers listed back to front; a stone is skipped when a feather in front (or a hide blob) covers it"""
+    import random
+    rnd = random.Random(seed)
+    TS = 48
+    for f in feathers:
+        ts = [0.985 * i / TS for i in range(TS + 1)]
+        bm = P.bm
+        F = [(bm.verts.new(f.at(t, -f.half(t))), bm.verts.new(f.at(t, f.half(t)))) for t in ts]
+        B = [(bm.verts.new(f.at(t, -f.half(t), f.y + thick)), bm.verts.new(f.at(t, f.half(t), f.y + thick))) for t in ts]
+        for i in range(TS):
+            bm.faces.new((F[i][0], F[i][1], F[i + 1][1], F[i + 1][0]))
+            bm.faces.new((B[i][0], B[i + 1][0], B[i + 1][1], B[i][1]))
+            bm.faces.new((F[i][0], F[i + 1][0], B[i + 1][0], B[i][0]))
+            bm.faces.new((F[i][1], B[i][1], B[i + 1][1], F[i + 1][1]))
+        bm.faces.new((F[0][0], B[0][0], B[0][1], F[0][1]))
+        bm.faces.new((F[-1][0], F[-1][1], B[-1][1], B[-1][0]))
+        P.flush()
+        te, he = ts[-1], f.half(ts[-1])
+        c0 = f.at(te, 0.0, f.y - 0.04)
+        cap = [c0 + f.d * (he * math.sin(math.pi * k / 6)) - f.s * (he * math.cos(math.pi * k / 6)) for k in range(1, 6)]
+        loop = [f.at(t, -f.half(t), f.y - 0.04) for t in ts] + cap + [f.at(t, f.half(t), f.y - 0.04) for t in reversed(ts)]
+        gems.add_loop_tube(P.bm, loop, rim, segments=8, closed=True)
+        P.flush(force=True)
+    placed = []
+    for fi, f in enumerate(feathers):
+        front_of = feathers[fi + 1:]
+        grid, cell = {}, sw
+
+        def key(t, v):
+            return (int(math.floor(t * f.L / cell)), int(math.floor(v / cell)))
+
+        def free(t, v, w):
+            kx, ky = key(t, v)
+            for i in (-1, 0, 1):
+                for j in (-1, 0, 1):
+                    for (t2, v2, w2) in grid.get((kx + i, ky + j), ()):
+                        if math.hypot((t - t2) * f.L, v - v2) < (w + w2) / 2 * 0.97:
+                            return False
+            return True
+
+        def inside(t, v, w):
+            return 0.0 <= t <= 1.0 and abs(v) <= f.half(t) - rim * 1.05 - w / 2
+
+        def put(t, v, w):
+            grid.setdefault(key(t, v), []).append((t, v, w))
+
+        # main stones: rows along the feather, offset every other row (hex), centred across the width
+        pitch_u, pitch_v = sw * 1.0, sw * 0.87
+        nrow = int(f.W / pitch_v) + 2
+        for r in range(-nrow, nrow + 1):
+            v = r * pitch_v
+            u = (sw / 2 if r % 2 else 0.0)
+            while u <= f.L:
+                t = u / f.L
+                if inside(t, v, sw) and free(t, v, sw):
+                    put(t, v, sw)
+                u += pitch_u
+        # fillers: smaller stones into what is left, out to the rim
+        cands = [(rnd.random(), rnd.uniform(-1, 1)) for _ in range(int(f.L * f.W / (0.09 * sw) ** 2))]
+        for k in fill:
+            w = sw * k
+            for t, vv in cands:
+                v = vv * f.half(t)
+                if inside(t, v, w) and free(t, v, w):
+                    put(t, v, w)
+        for cellv in grid.values():
+            for t, v, w in cellv:
+                p = f.at(t, v)
+                if any(g.covers(p, 0.1) for g in front_of) or any(h.inside(p + Vector((0, -0.3, 0)), 0.0) for h in hide):
+                    continue
+                placed.append((p, w))
+    for p, w in placed:
+        M = J.frame_from(p + FRONT * 0.1 * w, X, FRONT)
+        P.stone(M, "round", w, 1.0, None)
+    P.flush(force=True)
+    return len(placed)
 
 
 def bead_ring(P, M, ol, W):
@@ -628,7 +959,6 @@ def elephant(P, ox, oz, s, trunk_up=False):
     ear = Blob(o + Vector((7.0, -3.6, 11.6)) * s, Vector((3.6, 1.1, 4.8)) * s, Ry(-10))
     legs = [Blob(o + Vector((lx, ly, 3.8)) * s, Vector((2.0, 2.0, 4.2)) * s) for lx, ly in ((-5.8, -2.2), (5.4, -2.2), (-3.6, 2.4), (6.8, 2.4))]
     P.use_metal("white")
-    pave_blobs(P, [body, head, ear] + legs, 1.15 * s ** 0.5)
     # trunk: a tapering tube, paved along its front
     if trunk_up:
         pts = [Vector((13.0, -1.2, 13.5)), Vector((15.5, -1.2, 14.0)), Vector((17.0, -1.2, 16.5)), Vector((16.5, -1.2, 18.8))]
@@ -640,15 +970,18 @@ def elephant(P, ox, oz, s, trunk_up=False):
         k = sm.index(a) / max(1, len(sm) - 1)
         gems.add_tube(P.bm, a, b, lerp(1.6, 0.8, k) * s, lerp(1.6, 0.8, k + 1 / len(sm)) * s, segments=12)
     P.flush(force=True)
-    tr = J.Path(lambda t: (sm[min(len(sm) - 1, int(t * (len(sm) - 1)))].lerp(sm[min(len(sm) - 1, int(t * (len(sm) - 1)) + 1)], t * (len(sm) - 1) % 1) + Vector((0, -1.1, 0)) * s, FRONT), n=400)
-    pave_row(P, tr, 0.9 * s, gap=0.1, taper=lambda u: lerp(1.0, 0.7, u) * s)
+    # ruby eye: sits ON the head surface, facing out, with a clear ring round it
+    pe, ne = _on_blob(head, head.Ri @ (o + Vector((11.4, -4.0, 13.8)) * s - head.c))
+    ew = 1.75 * s
+    eye = pe + ne * 0.25 * s
+    trunk = seg_blobs(sm[::2] + [sm[-1]], 1.6 * s, 0.85 * s)
+    pave_pack(P, [body, head, ear] + legs + trunk, 0.72 * s ** 0.5, beads=True, keep_out=[(pe, ew / 2 + 0.25 * s, False)])
     # tusk + tail + ruby eye
     gems.add_tube(P.bm, o + Vector((12.2, -2.8, 9.8)) * s, o + Vector((15.0, -3.0, 9.0)) * s, 0.55 * s, 0.25 * s, segments=10)
     gems.add_tube(P.bm, o + Vector((-9.0, 0, 11.0)) * s, o + Vector((-10.8, -0.4, 6.5)) * s, 0.4 * s, 0.25 * s, segments=8)
     P.flush(force=True)
-    eye = o + Vector((11.4, -4.0, 13.8)) * s
-    M = J.frame_from(eye, X, Vector((0.35, -1, 0.15)).normalized())
-    solitaire(P, M, "round", 1.3 * s, colour="ruby", mount="bezel")
+    M = J.frame_from(eye, ne.orthogonal(), ne)
+    solitaire(P, M, "round", ew, colour="ruby", mount="bezel")
 
 
 def elephant_trio_brooch():
@@ -676,31 +1009,33 @@ def hummingbird_brooch():
     Ry = lambda d: Matrix.Rotation(math.radians(d), 4, 'Y')
     body = Blob(c, Vector((4.6, 3.0, 8.2)), Ry(-28))
     head = Blob(c + Vector((-4.3, -0.3, 7.6)), Vector((3.3, 3.0, 3.3)))
-    pave_blobs(P, [body, head], 0.95)
     gems.add_tube(P.bm, c + Vector((-7.2, -0.6, 8.8)), c + Vector((-17.0, -0.6, 11.2)), 0.75, 0.18, segments=12)
     P.flush(force=True)
     solitaire(P, J.frame_from(c + Vector((-5.2, -3.2, 8.6)), X, Vector((-0.3, -1, 0.1)).normalized()), "round", 1.1, colour="sapphire", mount="bezel")
     solitaire(P, front(c + Vector((-0.6, -3.3, 0.6)), -28), "emerald", 2.6, 1.7)
 
-    def feather(a, b, w0, w1):
-        gems.add_tube(P.bm, a + Vector((0, 0.7, 0)), b + Vector((0, 0.7, 0)), w0 * 0.55, w1 * 0.45, segments=8)
-        P.flush()
-        path = J.Path(lambda t: (a.lerp(b, t), FRONT), n=200)
-        pave_row(P, path, w0, gap=0.12, taper=lambda u: lerp(w0, w1, u))
+    # wings and tail: flat feather blades with polished rims, overlapping like the reference
     sh = c + Vector((2.0, 0, 4.0))
-    for k in range(7):                       # upper wing
-        a = math.radians(lerp(42, 92, k / 6))
-        L = lerp(19, 13, k / 6)
-        feather(sh + Vector((k * 0.5, 0, k * 0.3)), sh + Vector((math.cos(a) * L, 0, math.sin(a) * L)), 1.15, 0.75)
-    sh2 = c + Vector((3.0, 0.8, 1.0))
-    for k in range(6):                       # lower wing, behind
-        a = math.radians(lerp(5, 38, k / 5))
-        L = lerp(13, 16, k / 5)
-        feather(sh2, sh2 + Vector((math.cos(a) * L, 0.5, math.sin(a) * L)), 1.0, 0.7)
+    sh2 = c + Vector((3.0, 0, 1.0))
     tl = c + Vector((3.2, 0, -7.0))
-    for k in range(5):                       # tail
-        a = math.radians(lerp(-112, -62, k / 4))
-        feather(tl, tl + Vector((math.cos(a) * 9.5, 0, math.sin(a) * 9.5)), 0.95, 0.75)
+    fs = []
+    for k in range(5):                       # lower wing, behind everything
+        fs.append(Feather(sh2, lerp(2, 32, k / 4), lerp(12.5, 15.5, k / 4), 2.9, 1.9 - 0.2 * k, curve=0.05))
+    for k in range(3):                       # lower wing coverts
+        fs.append(Feather(sh2 + Vector((-0.4, 0, 0.2)), lerp(8, 28, k / 2), lerp(7.5, 8.5, k / 2), 2.8, 0.7 - 0.2 * k, curve=0.04))
+    for k in range(6):                       # upper wing primaries, the higher one in front
+        fs.append(Feather(sh + Vector((k * 0.35, 0, k * 0.2)), lerp(38, 86, k / 5), lerp(19.5, 14.0, k / 5), lerp(3.3, 2.9, k / 5),
+                          0.5 - 0.22 * k, curve=0.07))
+    for k in range(4):                       # upper wing coverts, on top of the primaries
+        fs.append(Feather(sh + Vector((-0.6, 0, 0.0)), lerp(46, 84, k / 3), lerp(9.5, 7.5, k / 3), 3.0, -1.0 - 0.2 * k, curve=0.05))
+    order = [0, 4, 1, 3, 2]                  # tail: the centre feather in front
+    for n, k in enumerate(order):
+        a = lerp(-112, -62, k / 4)
+        fs.append(Feather(tl, a, lerp(9.5, 10.0, 1 - abs(k - 2) / 2), 2.6, 0.6 - 0.25 * n, curve=0.04 * (k - 2) / 2))
+    build_feathers(P, fs, 0.6, hide=[body, head])
+    pave_pack(P, [body, head], 0.62, beads=True,
+              keep_out=[(c + Vector((-0.6, -3.3, 0.6)) + Vector((0.47, 0, 0.88)) * t, 1.45) for t in (-1.3, -0.45, 0.45, 1.3)]
+              + [(c + Vector((-5.2, -3.2, 8.6)), 0.75)])
     # the drop
     end = tl + Vector((math.cos(math.radians(-87)) * 10.5, 0, math.sin(math.radians(-87)) * 10.5))
     J.jump_ring(P.bm, end, X, 0.6, 0.22)
