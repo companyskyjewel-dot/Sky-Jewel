@@ -189,21 +189,21 @@ export default function CollectionBrowser() {
 
       <div className="mt-10">
         <div>
-          <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-mist">
+          <div className="mb-8 flex items-center justify-between gap-3">
+            <div className="flex min-w-0 items-center gap-2.5 text-xs text-mist sm:gap-5 sm:text-sm">
               <button
                 onClick={() => setFiltersOpen(true)}
                 aria-expanded={filtersOpen}
-                className="flex items-center gap-2.5 border border-pearl/15 px-4 py-2.5 text-sm tracking-[0.12em] text-pearl transition-colors hover:border-champagne-300"
+                className="flex shrink-0 items-center gap-2 border border-pearl/15 px-3 py-2.5 text-sm tracking-[0.1em] text-pearl transition-colors hover:border-champagne-300 sm:gap-2.5 sm:px-4 sm:tracking-[0.12em]"
               >
                 <SlidersHorizontal className="h-4 w-4" strokeWidth={1.4} /> FILTERS
                 {active.length > 0 && (
                   <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-champagne-300 px-1.5 text-[11px] font-semibold text-navy-950">{active.length}</span>
                 )}
               </button>
-              <span>{items.length} {items.length === 1 ? "piece" : "pieces"}</span>
+              <span className="whitespace-nowrap">{items.length}<span className="max-[379px]:hidden"> {items.length === 1 ? "piece" : "pieces"}</span></span>
               {active.length > 0 && (
-                <button onClick={() => router.replace(pathname, { scroll: false })} className="flex items-center gap-1 text-champagne-200">
+                <button onClick={() => router.replace(pathname, { scroll: false })} className="hidden items-center gap-1 whitespace-nowrap text-champagne-200 sm:flex">
                   <X className="h-3.5 w-3.5" /> Clear {active.length} filter{active.length > 1 ? "s" : ""}
                 </button>
               )}
@@ -212,7 +212,7 @@ export default function CollectionBrowser() {
               value={sort}
               onChange={(e) => update("sort", e.target.value === "featured" ? null : e.target.value)}
               aria-label="Sort"
-              className="border border-pearl/15 bg-navy-950 px-4 py-2.5 text-sm focus:outline-none"
+              className="w-[7.5rem] shrink-0 truncate border border-pearl/15 bg-navy-950 px-2.5 py-2.5 text-sm focus:outline-none sm:w-auto sm:px-4"
             >
               <option value="featured">Featured</option>
               <option value="price-asc">Price: low to high</option>
