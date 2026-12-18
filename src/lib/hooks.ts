@@ -17,3 +17,8 @@ export function useRenderQuality(): "high" | "low" {
     () => "high",
   );
 }
+
+/** true on touch-first devices (phones, tablets); false during SSR + hydration. */
+export function useTouchScreen() {
+  return useSyncExternalStore(noopSubscribe, () => window.matchMedia("(pointer: coarse)").matches, () => false);
+}
