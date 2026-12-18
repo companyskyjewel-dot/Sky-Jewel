@@ -2,7 +2,7 @@
 
 import { SlidersHorizontal, X } from "lucide-react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import ProductCard from "@/components/shop/ProductCard";
 import ShapeIcon from "@/components/ui/ShapeIcon";
 import { getCollections, getProducts, SHAPES, SHOP_CATEGORIES, type Category, type ShapeId } from "@/lib/catalog";
@@ -29,6 +29,14 @@ export default function CollectionBrowser() {
   const ringsOnly = Boolean(shape || style);
   const hasRings = getProducts().some((p) => p.kind === "ring");
   const showRingFilters = hasRings && (category === null || category === "rings");
+
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  useEffect(() => {
+    if (!filtersOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setFiltersOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [filtersOpen]);
 
   const update = (k: string, v: string | null) => {
     const next = new URLSearchParams(params.toString());
@@ -126,36 +134,74 @@ export default function CollectionBrowser() {
         </div>
       )}
 
-      <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-[240px_1fr]">
-        <aside className="space-y-9">
-          <p className="flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-mist">
-            <SlidersHorizontal className="h-4 w-4" /> Refine
-          </p>
-          {showRingFilters && (
-            <FilterGroup title="Ring style">
-              {[["solitaire", "Solitaire"], ["halo", "Halo"], ["pave", "Pavé band"]].map(([id, label]) => (
-                <Chip key={id} active={style === id} onClick={() => update("style", id)}>{label}</Chip>
+      {/* filters: one button opens a side panel with every option */}
+      <div className={`fixed inset-0 z-[60] ${filtersOpen ? "" : "pointer-events-none"}`} aria-hidden={!filtersOpen}>
+        <div
+          onClick={() => setFiltersOpen(false)}
+          className={`absolute inset-0 bg-ink/60 backdrop-blur-sm transition-opacity duration-500 ${filtersOpen ? "opacity-100" : "opacity-0"}`}
+        />
+        <aside
+          role="dialog"
+          aria-label="Filters"
+          className={`absolute left-0 top-0 flex h-full w-full max-w-sm flex-col bg-navy-950 shadow-2xl transition-transform duration-500 ease-[var(--ease-lux)] ${filtersOpen ? "translate-x-0" : "-translate-x-full"}`}
+        >
+          <div className="flex items-center justify-between border-b border-pearl/8 px-7 py-6">
+            <h2 className="flex items-center gap-3 font-display text-3xl">
+              <SlidersHorizontal className="h-5 w-5" strokeWidth={1.4} /> Filters
+            </h2>
+            <button aria-label="Close filters" onClick={() => setFiltersOpen(false)} className="p-2 text-pearl/70 hover:text-pearl">
+              <X className="h-5 w-5" strokeWidth={1.3} />
+            </button>
+          </div>
+          <div className="flex-1 space-y-9 overflow-y-auto px-7 py-7" data-lenis-prevent>
+            {showRingFilters && (
+              <FilterGroup title="Ring style">
+                {[["solitaire", "Solitaire"], ["halo", "Halo"], ["pave", "Pavé band"]].map(([id, label]) => (
+                  <Chip key={id} active={style === id} onClick={() => update("style", id)}>{label}</Chip>
+                ))}
+              </FilterGroup>
+            )}
+            <FilterGroup title="Collection">
+              {getCollections(category ?? undefined).map((c) => (
+                <Chip key={c} active={collection === c} onClick={() => update("collection", c)}>{c}</Chip>
               ))}
             </FilterGroup>
-          )}
-          <FilterGroup title="Collection">
-            {getCollections(category ?? undefined).map((c) => (
-              <Chip key={c} active={collection === c} onClick={() => update("collection", c)}>{c}</Chip>
-            ))}
-          </FilterGroup>
-          <FilterGroup title="Starting price">
-            {PRICE_BANDS.map((b) => (
-              <Chip key={b.id} active={price === b.id} onClick={() => update("price", b.id)}>{b.label}</Chip>
-            ))}
-          </FilterGroup>
+            <FilterGroup title="Starting price">
+              {PRICE_BANDS.map((b) => (
+                <Chip key={b.id} active={price === b.id} onClick={() => update("price", b.id)}>{b.label}</Chip>
+              ))}
+            </FilterGroup>
+          </div>
+          <div className="flex gap-3 border-t border-pearl/8 px-7 py-5">
+            {active.length > 0 && (
+              <button onClick={() => router.replace(pathname, { scroll: false })} className="flex-1 border border-pearl/20 px-4 py-3.5 text-sm tracking-[0.12em] text-pearl/80 hover:border-pearl/45">
+                CLEAR ALL
+              </button>
+            )}
+            <button onClick={() => setFiltersOpen(false)} className="btn-gold flex-[2] !px-4">
+              Show {items.length} {items.length === 1 ? "piece" : "pieces"}
+            </button>
+          </div>
         </aside>
+      </div>
 
+      <div className="mt-10">
         <div>
           <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex flex-wrap items-center gap-2 text-sm text-mist">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-mist">
+              <button
+                onClick={() => setFiltersOpen(true)}
+                aria-expanded={filtersOpen}
+                className="flex items-center gap-2.5 border border-pearl/15 px-4 py-2.5 text-sm tracking-[0.12em] text-pearl transition-colors hover:border-champagne-300"
+              >
+                <SlidersHorizontal className="h-4 w-4" strokeWidth={1.4} /> FILTERS
+                {active.length > 0 && (
+                  <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-champagne-300 px-1.5 text-[11px] font-semibold text-navy-950">{active.length}</span>
+                )}
+              </button>
               <span>{items.length} {items.length === 1 ? "piece" : "pieces"}</span>
               {active.length > 0 && (
-                <button onClick={() => router.replace(pathname, { scroll: false })} className="ml-3 flex items-center gap-1 text-champagne-200">
+                <button onClick={() => router.replace(pathname, { scroll: false })} className="flex items-center gap-1 text-champagne-200">
                   <X className="h-3.5 w-3.5" /> Clear {active.length} filter{active.length > 1 ? "s" : ""}
                 </button>
               )}
@@ -178,7 +224,7 @@ export default function CollectionBrowser() {
               <p className="mt-3 text-sm text-mist">Every design can be made bespoke. Try fewer filters or design your own.</p>
             </div>
           ) : (
-            <div className="grid grid-cols-2 gap-x-5 gap-y-14 xl:grid-cols-3">
+            <div className="grid grid-cols-2 gap-x-5 gap-y-14 lg:grid-cols-3 xl:grid-cols-4">
               {items.map(({ p, from }, i) => (
                 <ProductCard key={p.id} product={p} fromPrice={from} index={i} />
               ))}
@@ -194,7 +240,7 @@ function FilterGroup({ title, children }: { title: string; children: React.React
   return (
     <div>
       <h3 className="mb-3 font-display text-xl">{title}</h3>
-      <div className="flex flex-wrap gap-2 lg:flex-col lg:items-start">{children}</div>
+      <div className="flex flex-col items-start gap-3">{children}</div>
     </div>
   );
 }
